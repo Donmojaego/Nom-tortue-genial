@@ -73,10 +73,17 @@ jobs:
             installer/windows/output/*.exe
             TortueGenial-VST3-Windows-*.zip
 
-      - name: Publication (tag v*)
-        if: startsWith(github.ref, 'refs/tags/v')
+      - name: Publication dans Releases
+        if: github.ref == 'refs/heads/main' || startsWith(github.ref, 'refs/tags/v')
         uses: softprops/action-gh-release@v2
         with:
+          tag_name: v${{ steps.v.outputs.version }}
+          name: Tortue Génial ${{ steps.v.outputs.version }} (version de test)
+          prerelease: true
+          target_commitish: ${{ github.sha }}
+          body: |
+            Installeur Windows : télécharger **TortueGenial-Setup-${{ steps.v.outputs.version }}.exe**, l'ouvrir et suivre les étapes.
+            Puis dans FL Studio : Options > Manage plugins > Find installed plugins.
           files: |
             installer/windows/output/*.exe
             TortueGenial-VST3-Windows-*.zip
