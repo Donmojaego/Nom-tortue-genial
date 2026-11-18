@@ -51,6 +51,20 @@ jobs:
       - name: Compilation
         run: cmake --build build --config Release --target TortueGenial_VST3 TortueGenial_Standalone --parallel
 
+      - name: Validation du plugin (pluginval, comme un hôte)
+        id: pv
+        shell: pwsh
+        continue-on-error: true
+        run: |
+          Invoke-WebRequest https://github.com/Tracktion/pluginval/releases/latest/download/pluginval_Windows.zip -OutFile pv.zip
+          Expand-Archive pv.zip -DestinationPath pv -Force
+          $exe = Get-ChildItem pv -Recurse -Filter pluginval.exe | Select-Object -First 1
+          $p = Start-Process $exe.FullName -ArgumentList '--strictness-level 5','--timeout-ms 180000','--output-dir pvlogs','"build\TortueGenial_artefacts\Release\VST3\TortueGenial.vst3"' -NoNewWindow -Wait -PassThru -RedirectStandardOutput pluginval.txt -RedirectStandardError pluginval-err.txt
+          $out = (Get-Content pluginval.txt -Raw) + (Get-Content pluginval-err.txt -Raw)
+          $lines = $out -split "`r?`n" | Where-Object { $_ -ne '' }
+          $tail = ($lines | Select-Object -Last 70) -join '%0A'
+          if ($p.ExitCode -ne 0) { Write-Output "::error title=pluginval::$tail"; exit 1 } else { Write-Output "::notice title=pluginval::OK - $(($lines | Select-Object -Last 3) -join ' | ')" }
+
       - name: Installeur (Inno Setup)
         shell: pwsh
         run: |

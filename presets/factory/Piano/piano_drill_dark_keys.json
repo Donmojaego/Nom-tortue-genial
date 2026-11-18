@@ -1,0 +1,25 @@
+{
+  "name": "Piano - Drill Dark Keys",
+  "category": "Piano",
+  "tags": [
+    "drill",
+    "sombre"
+  ],
+  "sound": {
+    "source": "factory:felt:0",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "amp.attack": 3,
+    "amp.decay": 1800,
+    "amp.sustain": 0.35,
+    "amp.release": 420,
+    "voice.mode": "poly",
+    "filter": 1800,
+    "pitch": -12,
+    "reverb.mix": 0.35,
+    "reverb.size": 0.75,
+    "width": 1.3
+  }
+}

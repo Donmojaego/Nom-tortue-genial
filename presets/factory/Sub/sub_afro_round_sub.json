@@ -1,0 +1,23 @@
+{
+  "name": "Sub - Afro Round Sub",
+  "category": "Sub",
+  "tags": [
+    "afrobeat",
+    "clean"
+  ],
+  "sound": {
+    "source": "factory:sub:1",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "voice.mode": "legato",
+    "glide": 60,
+    "amp.attack": 4,
+    "amp.decay": 400,
+    "amp.sustain": 1,
+    "amp.release": 220,
+    "sample.loop": true,
+    "reverb.on": false
+  }
+}

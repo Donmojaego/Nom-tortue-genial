@@ -1,0 +1,23 @@
+{
+  "name": "Piano - Felt Bedroom",
+  "category": "Piano",
+  "tags": [
+    "feutré",
+    "lo-fi",
+    "pop"
+  ],
+  "sound": {
+    "source": "factory:felt:0",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "amp.attack": 3,
+    "amp.decay": 1800,
+    "amp.sustain": 0.35,
+    "amp.release": 700,
+    "voice.mode": "poly",
+    "filter": 2600,
+    "reverb.mix": 0.25
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Synth - Glass Pluck Afro",
+  "category": "Synth",
+  "tags": [
+    "pluck",
+    "afrobeat"
+  ],
+  "sound": {
+    "source": "factory:pluck:0",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "amp.attack": 1,
+    "amp.decay": 300,
+    "amp.sustain": 0,
+    "amp.release": 150,
+    "chorus.on": true,
+    "chorus.mix": 0.3,
+    "delay.on": true,
+    "delay.time": 0.33,
+    "delay.mix": 0.18
+  }
+}

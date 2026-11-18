@@ -28,8 +28,11 @@ bool TortueGenialProcessor::isBusesLayoutSupported (const BusesLayout& l) const
 
 void TortueGenialProcessor::prepareToPlay (double sr, int block)
 {
-    engine.prepare (sr, block);
-    fx.prepare (sr, block);
+    preparedBlock = juce::jmax (32, block);
+    engine.prepare (sr, preparedBlock);
+    fx.prepare (sr, preparedBlock);
+    monoScratch.setSize (2, preparedBlock);
+    prepared = true;
     if (live != nullptr) engine.setInstrument (live);
 }
 
@@ -104,7 +107,30 @@ tg::FxParams TortueGenialProcessor::readFxParams (const juce::AudioPlayHead::Pos
 void TortueGenialProcessor::processBlock (juce::AudioBuffer<float>& buffer, juce::MidiBuffer& midi)
 {
     juce::ScopedNoDenormals noDenormals;
-    keyboard.processNextMidiBuffer (midi, 0, buffer.getNumSamples(), true);
+    const int total = buffer.getNumSamples();
+    if (! prepared || total <= 0) { buffer.clear(); return; }
+    keyboard.processNextMidiBuffer (midi, 0, total, true);
+
+    // l'hôte peut envoyer un bloc plus grand que celui annoncé : on découpe
+    if (total > preparedBlock)
+    {
+        for (int start = 0; start < total; start += preparedBlock)
+        {
+            const int n = juce::jmin (preparedBlock, total - start);
+            juce::AudioBuffer<float> part (buffer.getArrayOfWritePointers(), buffer.getNumChannels(), start, n);
+            juce::MidiBuffer sub;
+            for (const auto m : midi)
+                if (m.samplePosition >= start && m.samplePosition < start + n)
+                    sub.addEvent (m.getMessage(), m.samplePosition - start);
+            processChunk (part, sub);
+        }
+        return;
+    }
+    processChunk (buffer, midi);
+}
+
+void TortueGenialProcessor::processChunk (juce::AudioBuffer<float>& buffer, juce::MidiBuffer& midi)
+{
 
     juce::Optional<juce::AudioPlayHead::PositionInfo> pos;
     if (auto* ph = getPlayHead()) pos = ph->getPosition();
@@ -114,7 +140,8 @@ void TortueGenialProcessor::processBlock (juce::AudioBuffer<float>& buffer, juce
 
     if (buffer.getNumChannels() < 2)
     {
-        juce::AudioBuffer<float> tmp (2, buffer.getNumSamples());
+        auto& tmp = monoScratch;
+        tmp.setSize (2, buffer.getNumSamples(), false, false, true);
         engine.process (tmp, midi, readVoiceParams());
         fx.process (tmp, fxp);
         buffer.copyFrom (0, 0, tmp, 0, 0, buffer.getNumSamples());
@@ -213,13 +240,11 @@ juce::Array<juce::var> TortueGenialProcessor::liveWave()
 }
 
 // ---------------------------------------------------------------------------
-int TortueGenialProcessor::getNumPrograms() { return juce::jmax (1, (int) presets.all().size()); }
-void TortueGenialProcessor::setCurrentProgram (int index) { loadPreset (index); }
-const juce::String TortueGenialProcessor::getProgramName (int index)
-{
-    auto& all = presets.all();
-    return juce::isPositiveAndBelow (index, (int) all.size()) ? all[(size_t) index].name : juce::String();
-}
+// Les presets sont gérés par l'interface du plugin, pas par la liste de programmes de l'hôte :
+// certains hôtes (FL Studio) changent de programme pendant le chargement de l'état.
+int TortueGenialProcessor::getNumPrograms() { return 1; }
+void TortueGenialProcessor::setCurrentProgram (int) {}
+const juce::String TortueGenialProcessor::getProgramName (int) { return "Tortue Génial"; }
 
 void TortueGenialProcessor::getStateInformation (juce::MemoryBlock& dest)
 {

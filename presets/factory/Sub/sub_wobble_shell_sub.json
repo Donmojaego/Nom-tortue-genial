@@ -1,0 +1,25 @@
+{
+  "name": "Sub - Wobble Shell Sub",
+  "category": "Sub",
+  "tags": [
+    "wobble"
+  ],
+  "sound": {
+    "source": "factory:sub:2",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "voice.mode": "legato",
+    "glide": 90,
+    "amp.attack": 4,
+    "amp.decay": 400,
+    "amp.sustain": 1,
+    "amp.release": 160,
+    "sample.loop": true,
+    "reverb.on": false,
+    "filter": 400,
+    "lfo.rate": 3,
+    "lfo.depth": 0.35
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Suitcase - Afro Wurli Groove",
+  "category": "Suitcase",
+  "tags": [
+    "wurlitzer",
+    "afrobeat"
+  ],
+  "sound": {
+    "source": "factory:wurli:0",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "amp.attack": 3,
+    "amp.decay": 900,
+    "amp.sustain": 0.25,
+    "amp.release": 420,
+    "voice.mode": "poly",
+    "delay.on": true,
+    "delay.time": 0.33,
+    "delay.mix": 0.14
+  }
+}

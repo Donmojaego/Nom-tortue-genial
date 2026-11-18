@@ -1,0 +1,24 @@
+{
+  "name": "808 - Afro Knock",
+  "category": "808",
+  "tags": [
+    "afrobeat",
+    "court"
+  ],
+  "sound": {
+    "source": "factory:808:4",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "voice.mode": "mono",
+    "glide": 120,
+    "amp.attack": 1,
+    "amp.decay": 3000,
+    "amp.sustain": 1,
+    "amp.release": 140,
+    "reverb.on": false,
+    "808.decay": 600,
+    "transient.punch": 5
+  }
+}

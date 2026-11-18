@@ -27,7 +27,7 @@ public:
     double getTailLengthSeconds() const override { return 4.0; }
 
     int getNumPrograms() override;
-    int getCurrentProgram() override { return currentPreset.load(); }
+    int getCurrentProgram() override { return 0; }
     void setCurrentProgram (int index) override;
     const juce::String getProgramName (int index) override;
     void changeProgramName (int, const juce::String&) override {}
@@ -53,6 +53,7 @@ public:
 
 private:
     void timerCallback() override;
+    void processChunk (juce::AudioBuffer<float>&, juce::MidiBuffer&);
     tg::VoiceParams readVoiceParams() const;
     tg::FxParams readFxParams (const juce::AudioPlayHead::PositionInfo* pos) const;
     float f (const char* id) const;
@@ -65,6 +66,9 @@ private:
 
     std::vector<std::pair<tg::InstrumentPtr, juce::uint32>> retired;  // garde les anciens sons en vie quelques secondes
     tg::InstrumentPtr live;
+    int preparedBlock = 512;
+    std::atomic<bool> prepared { false };
+    juce::AudioBuffer<float> monoScratch;
 
     static constexpr int kWave = 8192;
     std::array<float, kWave> waveRing {};

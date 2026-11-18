@@ -1,0 +1,25 @@
+{
+  "name": "Synth - Dream Pad Tortue",
+  "category": "Synth",
+  "tags": [
+    "pad",
+    "ambient"
+  ],
+  "sound": {
+    "source": "factory:pad:0",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "amp.attack": 1200,
+    "amp.sustain": 0.9,
+    "amp.release": 3000,
+    "sample.loop": true,
+    "chorus.on": true,
+    "chorus.mix": 0.4,
+    "reverb.mix": 0.5,
+    "reverb.size": 0.9,
+    "reverb.decay": 5,
+    "width": 1.6
+  }
+}

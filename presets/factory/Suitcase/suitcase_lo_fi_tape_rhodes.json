@@ -1,0 +1,27 @@
+{
+  "name": "Suitcase - Lo-fi Tape Rhodes",
+  "category": "Suitcase",
+  "tags": [
+    "rhodes",
+    "lo-fi"
+  ],
+  "sound": {
+    "source": "factory:ep:0",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "amp.attack": 3,
+    "amp.decay": 1800,
+    "amp.sustain": 0.35,
+    "amp.release": 420,
+    "voice.mode": "poly",
+    "filter": 3000,
+    "lfo.rate": 0.6,
+    "lfo.depth": 0.12,
+    "drive.on": true,
+    "drive.gain": 0.25,
+    "drive.mix": 0.3,
+    "reverb.mix": 0.2
+  }
+}

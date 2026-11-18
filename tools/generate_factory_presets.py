@@ -74,6 +74,30 @@ P += [
  preset("FX - Impact Carapace", "FX", ["impact"], "factory:impact:0", {"reverb.mix": 0.35, "reverb.size": 0.8}),
 ]
 
+# ===== v0.1.1 : +20 presets d'instruments =====
+P += [
+ preset("Suitcase - Neo Soul Rhodes", "Suitcase", ["rhodes", "neo soul", "rnb"], "factory:ep:0", {**KEYS, "filter": 4800, "chorus.on": True, "chorus.rate": 0.5, "chorus.mix": 0.35, "reverb.mix": 0.22, "eq.low": 2}),
+ preset("Suitcase - Lo-fi Tape Rhodes", "Suitcase", ["rhodes", "lo-fi"], "factory:ep:0", {**KEYS, "filter": 3000, "lfo.rate": 0.6, "lfo.depth": 0.12, "drive.on": True, "drive.gain": 0.25, "drive.mix": 0.3, "reverb.mix": 0.2}),
+ preset("Suitcase - Afro Wurli Groove", "Suitcase", ["wurlitzer", "afrobeat"], "factory:wurli:0", {**KEYS, "amp.decay": 900, "amp.sustain": 0.25, "delay.on": True, "delay.time": 0.33, "delay.mix": 0.14}),
+ preset("Piano - Felt Bedroom", "Piano", ["feutré", "lo-fi", "pop"], "factory:felt:0", {**KEYS, "filter": 2600, "amp.release": 700, "reverb.mix": 0.25}),
+ preset("Piano - Trap Bell Piano", "Piano", ["trap", "mélodie"], "factory:felt:0", {**KEYS, "eq.high": 3, "delay.on": True, "delay.time": 0.33, "delay.mix": 0.2, "reverb.mix": 0.3}),
+ preset("Piano - Drill Dark Keys", "Piano", ["drill", "sombre"], "factory:felt:0", {**KEYS, "filter": 1800, "pitch": -12, "reverb.mix": 0.35, "reverb.size": 0.75, "width": 1.3}),
+ preset("Bass - RnB Smooth Finger", "Bass", ["fingered", "rnb"], "factory:fbass:0", {**BASS, "filter": 2400, "glide": 70}),
+ preset("Bass - Funk Pick Punch", "Bass", ["picked", "funk"], "factory:fbass:0", {**BASS, "transient.punch": 6, "transient.attack": 4, "drive.on": True, "drive.gain": 0.2, "drive.mix": 0.25}),
+ preset("Bass - Fretless Lagoon", "Bass", ["fretless", "jazz"], "factory:fbass:0", {**BASS, "voice.mode": "legato", "glide": 160, "filter": 1500, "chorus.on": True, "chorus.mix": 0.2}),
+ preset("Sub - Afro Round Sub", "Sub", ["afrobeat", "clean"], "factory:sub:1", {**SUB, "glide": 60, "amp.release": 220}),
+ preset("Sub - Wobble Shell Sub", "Sub", ["wobble"], "factory:sub:2", {**SUB, "filter": 400, "lfo.rate": 3, "lfo.depth": 0.35}),
+ preset("808 - UK Drill Slide", "808", ["drill", "glide", "long"], "factory:808:1", {**B808, "808.decay": 2600, "glide": 220, "drive.on": True, "drive.gain": 0.25, "drive.mix": 0.3}),
+ preset("808 - Afro Knock", "808", ["afrobeat", "court"], "factory:808:4", {**B808, "voice.mode": "mono", "808.decay": 600, "transient.punch": 5}),
+ preset("808 - Plugg Bounce", "808", ["plugg", "trap"], "factory:808:0", {**B808, "808.decay": 900, "glide": 90, "eq.high": 3}),
+ preset("808 - Rage Distortion", "808", ["rage", "distordu"], "factory:808:3", {**B808, "808.decay": 1800, "drive.on": True, "drive.gain": 0.8, "drive.mix": 0.6, "filter": 7000}),
+ preset("Synth - Glass Pluck Afro", "Synth", ["pluck", "afrobeat"], "factory:pluck:0", {"amp.attack": 1, "amp.decay": 300, "amp.sustain": 0, "amp.release": 150, "chorus.on": True, "chorus.mix": 0.3, "delay.on": True, "delay.time": 0.33, "delay.mix": 0.18}),
+ preset("Synth - Dream Pad Tortue", "Synth", ["pad", "ambient"], "factory:pad:0", {"amp.attack": 1200, "amp.sustain": 0.9, "amp.release": 3000, "sample.loop": True, "chorus.on": True, "chorus.mix": 0.4, "reverb.mix": 0.5, "reverb.size": 0.9, "reverb.decay": 5, "width": 1.6}),
+ preset("Synth - Music Box Bell", "Synth", ["bell", "lo-fi"], "factory:bell:0", {"amp.attack": 1, "amp.decay": 1800, "amp.sustain": 0, "amp.release": 900, "pitch": 12, "reverb.mix": 0.35, "filter": 6000}),
+ preset("Synth - Sawtooth Lead Kame", "Synth", ["lead", "trap"], "factory:lead:0", {"voice.mode": "mono", "glide": 40, "amp.attack": 2, "amp.sustain": 0.85, "sample.loop": True, "drive.on": True, "drive.gain": 0.3, "drive.mix": 0.3, "delay.on": True, "delay.mix": 0.2}),
+ preset("FX - Reverse Shell Swell", "FX", ["reverse", "transition"], "factory:impact:0", {"sample.reverse": True, "reverb.mix": 0.4, "reverb.size": 0.8}),
+]
+
 def slug(s):
     return re.sub(r"[^a-z0-9]+", "_", s.lower()).strip("_")
 

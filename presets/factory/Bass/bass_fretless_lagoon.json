@@ -1,0 +1,25 @@
+{
+  "name": "Bass - Fretless Lagoon",
+  "category": "Bass",
+  "tags": [
+    "fretless",
+    "jazz"
+  ],
+  "sound": {
+    "source": "factory:fbass:0",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "voice.mode": "legato",
+    "glide": 160,
+    "amp.attack": 2,
+    "amp.decay": 900,
+    "amp.sustain": 0.6,
+    "amp.release": 120,
+    "reverb.on": false,
+    "filter": 1500,
+    "chorus.on": true,
+    "chorus.mix": 0.2
+  }
+}

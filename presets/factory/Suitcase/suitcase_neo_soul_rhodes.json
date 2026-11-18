@@ -1,0 +1,27 @@
+{
+  "name": "Suitcase - Neo Soul Rhodes",
+  "category": "Suitcase",
+  "tags": [
+    "rhodes",
+    "neo soul",
+    "rnb"
+  ],
+  "sound": {
+    "source": "factory:ep:0",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "amp.attack": 3,
+    "amp.decay": 1800,
+    "amp.sustain": 0.35,
+    "amp.release": 420,
+    "voice.mode": "poly",
+    "filter": 4800,
+    "chorus.on": true,
+    "chorus.rate": 0.5,
+    "chorus.mix": 0.35,
+    "reverb.mix": 0.22,
+    "eq.low": 2
+  }
+}
