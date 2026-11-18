@@ -10,7 +10,7 @@ namespace tg::params
 {
 struct FloatDef { const char* id; const char* name; float min, max, def, skew; };
 struct BoolDef  { const char* id; const char* name; bool def; };
-struct ChoiceDef { const char* id; const char* name; std::initializer_list<const char*> choices; int def; };
+struct ChoiceDef { const char* id; const char* name; std::vector<const char*> choices; int def; };
 
 inline const std::vector<FloatDef>& floats()
 {

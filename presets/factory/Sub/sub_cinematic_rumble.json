@@ -1,0 +1,24 @@
+{
+  "name": "Sub - Cinematic Rumble",
+  "category": "Sub",
+  "tags": [
+    "cinématique"
+  ],
+  "sound": {
+    "source": "factory:sub:0",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "voice.mode": "legato",
+    "glide": 90,
+    "amp.attack": 400,
+    "amp.decay": 400,
+    "amp.sustain": 1,
+    "amp.release": 2500,
+    "sample.loop": true,
+    "reverb.on": true,
+    "pitch": -12,
+    "reverb.mix": 0.12
+  }
+}

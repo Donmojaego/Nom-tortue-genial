@@ -1,0 +1,19 @@
+{
+  "name": "FX - Riser Sweep Long",
+  "category": "FX",
+  "tags": [
+    "riser",
+    "transition"
+  ],
+  "sound": {
+    "source": "factory:riser:0",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "filter.hp": 200,
+    "delay.on": true,
+    "delay.mix": 0.25,
+    "reverb.mix": 0.4
+  }
+}

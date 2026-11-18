@@ -1,0 +1,23 @@
+{
+  "name": "Synth - Wide Strings Pad",
+  "category": "Synth",
+  "tags": [
+    "pad",
+    "cordes"
+  ],
+  "sound": {
+    "source": "factory:pad:0",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "amp.attack": 700,
+    "amp.sustain": 0.9,
+    "amp.release": 2000,
+    "sample.loop": true,
+    "chorus.on": true,
+    "chorus.mix": 0.45,
+    "width": 1.8,
+    "reverb.mix": 0.35
+  }
+}

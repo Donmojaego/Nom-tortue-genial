@@ -1,0 +1,24 @@
+{
+  "name": "Bass - Synth Pluck Bass",
+  "category": "Bass",
+  "tags": [
+    "synth",
+    "pop"
+  ],
+  "sound": {
+    "source": "factory:pluck:0",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "voice.mode": "mono",
+    "glide": 40,
+    "amp.attack": 2,
+    "amp.decay": 500,
+    "amp.sustain": 0.3,
+    "amp.release": 120,
+    "reverb.on": false,
+    "pitch": -24,
+    "filter": 3000
+  }
+}

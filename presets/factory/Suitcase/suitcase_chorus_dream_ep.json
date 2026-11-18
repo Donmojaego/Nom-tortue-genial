@@ -1,0 +1,26 @@
+{
+  "name": "Suitcase - Chorus Dream EP",
+  "category": "Suitcase",
+  "tags": [
+    "ep",
+    "rnb",
+    "ambient"
+  ],
+  "sound": {
+    "source": "factory:ep:0",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "amp.attack": 3,
+    "amp.decay": 1800,
+    "amp.sustain": 0.35,
+    "amp.release": 420,
+    "voice.mode": "poly",
+    "chorus.on": true,
+    "chorus.depth": 0.7,
+    "chorus.mix": 0.5,
+    "reverb.mix": 0.3,
+    "width": 1.5
+  }
+}

@@ -122,6 +122,30 @@ P += [
  preset("FX - Tape Stop Impact", "FX", ["impact", "transition"], "factory:impact:0", {"pitch": -7, "drive.on": True, "drive.gain": 0.4, "drive.mix": 0.4, "reverb.mix": 0.3}),
 ]
 
+# ===== v0.1.3 : +20 presets d'instruments =====
+P += [
+ preset("Suitcase - Dusty Vinyl Rhodes", "Suitcase", ["rhodes", "lo-fi", "boom bap"], "factory:ep:0", {**KEYS, "filter": 2600, "filter.hp": 120, "drive.on": True, "drive.gain": 0.3, "drive.mix": 0.35, "reverb.mix": 0.18}),
+ preset("Suitcase - Chorus Dream EP", "Suitcase", ["ep", "rnb", "ambient"], "factory:ep:0", {**KEYS, "chorus.on": True, "chorus.depth": 0.7, "chorus.mix": 0.5, "reverb.mix": 0.3, "width": 1.5}),
+ preset("Suitcase - Wurli Soul Ballad", "Suitcase", ["wurlitzer", "soul"], "factory:wurli:0", {**KEYS, "amp.release": 800, "reverb.mix": 0.28}),
+ preset("Piano - Pop Ballad Felt", "Piano", ["pop", "ballade"], "factory:felt:0", {**KEYS, "filter": 3500, "eq.high": 2, "reverb.mix": 0.3}),
+ preset("Piano - Dark Cinema Low", "Piano", ["cinématique", "sombre"], "factory:felt:0", {**KEYS, "pitch": -24, "amp.release": 3000, "reverb.mix": 0.55, "reverb.decay": 6}),
+ preset("Piano - Amapiano Keys", "Piano", ["amapiano", "afro"], "factory:felt:0", {**KEYS, "eq.mid": 2, "chorus.on": True, "chorus.mix": 0.2, "delay.on": True, "delay.time": 0.33, "delay.mix": 0.15}),
+ preset("Bass - Afrobeat Groove", "Bass", ["afrobeat", "fingered"], "factory:fbass:0", {**BASS, "filter": 2000, "transient.punch": 3}),
+ preset("Bass - Synth Pluck Bass", "Bass", ["synth", "pop"], "factory:pluck:0", {**BASS, "pitch": -24, "filter": 3000, "amp.decay": 500, "amp.sustain": 0.3}),
+ preset("Bass - Fretless Mwah", "Bass", ["fretless"], "factory:fbass:0", {**BASS, "voice.mode": "legato", "glide": 220, "filter": 1100, "filter.res": 0.4}),
+ preset("Sub - Cinematic Rumble", "Sub", ["cinématique"], "factory:sub:0", {**SUB, "pitch": -12, "amp.attack": 400, "amp.release": 2500, "reverb.on": True, "reverb.mix": 0.12}),
+ preset("Sub - Grime Square Sub", "Sub", ["grime", "uk"], "factory:sub:3", {**SUB, "drive.on": True, "drive.gain": 0.35, "drive.mix": 0.4, "filter": 900}),
+ preset("808 - Detroit Hard Slide", "808", ["detroit", "glide"], "factory:808:2", {**B808, "808.decay": 1500, "glide": 70, "drive.on": True, "drive.gain": 0.5, "drive.mix": 0.45}),
+ preset("808 - Sub Clean Long", "808", ["clean", "long"], "factory:808:1", {**B808, "808.decay": 4000}),
+ preset("808 - Afro Swing Short", "808", ["afrobeat", "court"], "factory:808:4", {**B808, "voice.mode": "mono", "808.decay": 500, "eq.high": 2}),
+ preset("808 - Fuzz Rage Glide", "808", ["rage", "distordu", "glide"], "factory:808:3", {**B808, "808.decay": 2200, "glide": 160, "drive.on": True, "drive.gain": 0.9, "drive.mix": 0.65}),
+ preset("Synth - Pluck Island", "Synth", ["pluck", "dancehall"], "factory:pluck:0", {"amp.attack": 1, "amp.decay": 350, "amp.sustain": 0, "amp.release": 200, "pitch": 12, "delay.on": True, "delay.time": 0.33, "delay.mix": 0.2, "reverb.mix": 0.2}),
+ preset("Synth - Wide Strings Pad", "Synth", ["pad", "cordes"], "factory:pad:0", {"amp.attack": 700, "amp.sustain": 0.9, "amp.release": 2000, "sample.loop": True, "chorus.on": True, "chorus.mix": 0.45, "width": 1.8, "reverb.mix": 0.35}),
+ preset("Synth - Chime Bell Trap", "Synth", ["bell", "trap"], "factory:bell:0", {"amp.attack": 1, "amp.decay": 1500, "amp.sustain": 0, "amp.release": 900, "pitch": 12, "delay.on": True, "delay.time": 0.33, "delay.mix": 0.22}),
+ preset("Synth - Square Lead Retro", "Synth", ["lead", "retro"], "factory:lead:0", {"voice.mode": "mono", "glide": 30, "amp.sustain": 0.9, "sample.loop": True, "filter": 5000, "chorus.on": True, "chorus.mix": 0.25}),
+ preset("FX - Riser Sweep Long", "FX", ["riser", "transition"], "factory:riser:0", {"filter.hp": 200, "delay.on": True, "delay.mix": 0.25, "reverb.mix": 0.4}),
+]
+
 def slug(s):
     return re.sub(r"[^a-z0-9]+", "_", s.lower()).strip("_")
 

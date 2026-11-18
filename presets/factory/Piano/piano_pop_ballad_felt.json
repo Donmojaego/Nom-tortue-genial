@@ -1,0 +1,23 @@
+{
+  "name": "Piano - Pop Ballad Felt",
+  "category": "Piano",
+  "tags": [
+    "pop",
+    "ballade"
+  ],
+  "sound": {
+    "source": "factory:felt:0",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "amp.attack": 3,
+    "amp.decay": 1800,
+    "amp.sustain": 0.35,
+    "amp.release": 420,
+    "voice.mode": "poly",
+    "filter": 3500,
+    "eq.high": 2,
+    "reverb.mix": 0.3
+  }
+}

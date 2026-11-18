@@ -1,0 +1,23 @@
+{
+  "name": "Synth - Chime Bell Trap",
+  "category": "Synth",
+  "tags": [
+    "bell",
+    "trap"
+  ],
+  "sound": {
+    "source": "factory:bell:0",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "amp.attack": 1,
+    "amp.decay": 1500,
+    "amp.sustain": 0,
+    "amp.release": 900,
+    "pitch": 12,
+    "delay.on": true,
+    "delay.time": 0.33,
+    "delay.mix": 0.22
+  }
+}

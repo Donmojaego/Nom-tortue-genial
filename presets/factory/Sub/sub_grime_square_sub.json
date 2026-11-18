@@ -1,0 +1,27 @@
+{
+  "name": "Sub - Grime Square Sub",
+  "category": "Sub",
+  "tags": [
+    "grime",
+    "uk"
+  ],
+  "sound": {
+    "source": "factory:sub:3",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "voice.mode": "legato",
+    "glide": 90,
+    "amp.attack": 4,
+    "amp.decay": 400,
+    "amp.sustain": 1,
+    "amp.release": 160,
+    "sample.loop": true,
+    "reverb.on": false,
+    "drive.on": true,
+    "drive.gain": 0.35,
+    "drive.mix": 0.4,
+    "filter": 900
+  }
+}

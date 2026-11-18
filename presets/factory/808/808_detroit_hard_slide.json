@@ -1,0 +1,26 @@
+{
+  "name": "808 - Detroit Hard Slide",
+  "category": "808",
+  "tags": [
+    "detroit",
+    "glide"
+  ],
+  "sound": {
+    "source": "factory:808:2",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "voice.mode": "legato",
+    "glide": 70,
+    "amp.attack": 1,
+    "amp.decay": 3000,
+    "amp.sustain": 1,
+    "amp.release": 140,
+    "reverb.on": false,
+    "808.decay": 1500,
+    "drive.on": true,
+    "drive.gain": 0.5,
+    "drive.mix": 0.45
+  }
+}

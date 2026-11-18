@@ -1,0 +1,22 @@
+{
+  "name": "Synth - Square Lead Retro",
+  "category": "Synth",
+  "tags": [
+    "lead",
+    "retro"
+  ],
+  "sound": {
+    "source": "factory:lead:0",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "voice.mode": "mono",
+    "glide": 30,
+    "amp.sustain": 0.9,
+    "sample.loop": true,
+    "filter": 5000,
+    "chorus.on": true,
+    "chorus.mix": 0.25
+  }
+}
