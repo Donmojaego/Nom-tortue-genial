@@ -1,0 +1,18 @@
+{
+  "name": "Drums - Turtle Trap Kit",
+  "category": "Drums",
+  "tags": [
+    "trap",
+    "kit"
+  ],
+  "sound": {
+    "source": "factory-kit:0",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "amp.attack": 0,
+    "amp.release": 60,
+    "reverb.mix": 0.06
+  }
+}

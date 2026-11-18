@@ -1,0 +1,22 @@
+{
+  "name": "Suitcase - Shell Wurli Warm",
+  "category": "Suitcase",
+  "tags": [
+    "wurlitzer",
+    "warm"
+  ],
+  "sound": {
+    "source": "factory:wurli:0",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "amp.attack": 3,
+    "amp.decay": 1800,
+    "amp.sustain": 0.35,
+    "amp.release": 420,
+    "voice.mode": "poly",
+    "filter": 6000,
+    "reverb.mix": 0.15
+  }
+}

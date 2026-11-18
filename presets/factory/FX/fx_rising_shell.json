@@ -1,0 +1,16 @@
+{
+  "name": "FX - Rising Shell",
+  "category": "FX",
+  "tags": [
+    "riser",
+    "transition"
+  ],
+  "sound": {
+    "source": "factory:riser:0",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "reverb.mix": 0.3
+  }
+}

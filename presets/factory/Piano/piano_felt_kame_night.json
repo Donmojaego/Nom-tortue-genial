@@ -1,0 +1,23 @@
+{
+  "name": "Piano - Felt Kame Night",
+  "category": "Piano",
+  "tags": [
+    "feutré",
+    "lo-fi",
+    "doux"
+  ],
+  "sound": {
+    "source": "factory:felt:0",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "amp.attack": 3,
+    "amp.decay": 1800,
+    "amp.sustain": 0.35,
+    "amp.release": 900,
+    "voice.mode": "poly",
+    "reverb.mix": 0.3,
+    "reverb.size": 0.6
+  }
+}

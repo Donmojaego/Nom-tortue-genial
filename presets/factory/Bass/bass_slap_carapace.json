@@ -1,0 +1,27 @@
+{
+  "name": "Bass - Slap Carapace",
+  "category": "Bass",
+  "tags": [
+    "slap",
+    "funk"
+  ],
+  "sound": {
+    "source": "factory:fbass:0",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "voice.mode": "mono",
+    "glide": 40,
+    "amp.attack": 2,
+    "amp.decay": 900,
+    "amp.sustain": 0.6,
+    "amp.release": 120,
+    "reverb.on": false,
+    "transient.punch": 9,
+    "transient.attack": 3,
+    "transient.hold": 25,
+    "eq.mid": -3,
+    "eq.high": 4
+  }
+}

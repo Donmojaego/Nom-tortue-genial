@@ -1,0 +1,9 @@
+Tortue Génial — © 2026 Room Labs. Tous droits réservés.
+
+Illustrations, interface et sons d'usine : Room Labs.
+
+Ce logiciel utilise le framework JUCE (https://juce.com), distribué selon
+les conditions de la licence JUCE 8 choisie par Room Labs.
+VST est une marque déposée de Steinberg Media Technologies GmbH.
+
+Les licences des banques de sons tierces éventuelles seront listées ici.

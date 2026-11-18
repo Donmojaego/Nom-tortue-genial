@@ -1,0 +1,22 @@
+TORTUE GÉNIAL — by Room Labs © 2026
+====================================
+
+Version d'essai 0.1 (pré-version).
+
+Où sont les fichiers ?
+- Plugin VST3 : C:\Program Files\Common Files\VST3\TortueGenial.vst3
+- Presets     : C:\Program Files\TortueGenial\Presets
+- Samples     : C:\Program Files\TortueGenial\Samples
+- Vos presets : Documents\Room Labs\Tortue Genial\Presets
+
+Dans FL Studio :
+1. Options > Manage plugins > Find installed plugins (Rescan).
+2. Ajouter un canal > Tortue Génial.
+
+Clavier de l'ordinateur (dans la fenêtre du plugin) :
+- Session / Pads : rangées A Z E R et Q S D F (AZERTY) jouent les 8 pads.
+- Notes : rangée W X C V B N (et S D G H J pour les dièses).
+
+Le plugin fonctionne sans Internet et sans compte.
+Version 0.1 : les sons d'usine sont synthétisés (808, sub, synthés, drums, FX)
+et les pianos électriques sont provisoires, en attendant les vrais enregistrements.

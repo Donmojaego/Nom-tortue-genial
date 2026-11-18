@@ -1,0 +1,26 @@
+{
+  "name": "808 - Distorted Lava",
+  "category": "808",
+  "tags": [
+    "distordu"
+  ],
+  "sound": {
+    "source": "factory:808:3",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "voice.mode": "legato",
+    "glide": 120,
+    "amp.attack": 1,
+    "amp.decay": 3000,
+    "amp.sustain": 1,
+    "amp.release": 140,
+    "reverb.on": false,
+    "808.decay": 1600,
+    "drive.on": true,
+    "drive.gain": 0.6,
+    "drive.mix": 0.5,
+    "filter": 9000
+  }
+}

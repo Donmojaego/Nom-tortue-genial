@@ -1,0 +1,24 @@
+{
+  "name": "Bass - Upright Lagoon",
+  "category": "Bass",
+  "tags": [
+    "upright",
+    "jazz"
+  ],
+  "sound": {
+    "source": "factory:fbass:0",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "voice.mode": "mono",
+    "glide": 40,
+    "amp.attack": 2,
+    "amp.decay": 900,
+    "amp.sustain": 0.6,
+    "amp.release": 300,
+    "reverb.on": true,
+    "filter": 1800,
+    "reverb.mix": 0.08
+  }
+}

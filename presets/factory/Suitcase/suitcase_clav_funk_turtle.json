@@ -1,0 +1,21 @@
+{
+  "name": "Suitcase - Clav Funk Turtle",
+  "category": "Suitcase",
+  "tags": [
+    "clavinet",
+    "funk"
+  ],
+  "sound": {
+    "source": "factory:clav:0",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "amp.attack": 3,
+    "amp.decay": 600,
+    "amp.sustain": 0.2,
+    "amp.release": 90,
+    "voice.mode": "poly",
+    "reverb.on": false
+  }
+}

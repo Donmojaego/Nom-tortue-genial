@@ -1,0 +1,24 @@
+{
+  "name": "Sub - Cinematic Abyss",
+  "category": "Sub",
+  "tags": [
+    "cinématique"
+  ],
+  "sound": {
+    "source": "factory:sub:0",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "voice.mode": "legato",
+    "glide": 90,
+    "amp.attack": 250,
+    "amp.decay": 400,
+    "amp.sustain": 1,
+    "amp.release": 1800,
+    "sample.loop": true,
+    "reverb.on": true,
+    "reverb.mix": 0.15,
+    "reverb.decay": 4
+  }
+}

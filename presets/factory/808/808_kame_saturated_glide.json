@@ -1,0 +1,27 @@
+{
+  "name": "808 - Kame Saturated Glide",
+  "category": "808",
+  "tags": [
+    "saturé",
+    "glide",
+    "trap"
+  ],
+  "sound": {
+    "source": "factory:808:2",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "voice.mode": "legato",
+    "glide": 120,
+    "amp.attack": 1,
+    "amp.decay": 3000,
+    "amp.sustain": 1,
+    "amp.release": 140,
+    "reverb.on": false,
+    "808.decay": 1200,
+    "drive.on": true,
+    "drive.gain": 0.3,
+    "drive.mix": 0.35
+  }
+}

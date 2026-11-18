@@ -1,0 +1,25 @@
+{
+  "name": "Suitcase - Roshi Tremolo Rhodes",
+  "category": "Suitcase",
+  "tags": [
+    "rhodes",
+    "tremolo"
+  ],
+  "sound": {
+    "source": "factory:ep:0",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "amp.attack": 3,
+    "amp.decay": 1800,
+    "amp.sustain": 0.35,
+    "amp.release": 420,
+    "voice.mode": "poly",
+    "lfo.rate": 5.5,
+    "lfo.depth": 0.25,
+    "lfo.shape": "sine",
+    "filter": 5200,
+    "reverb.mix": 0.2
+  }
+}

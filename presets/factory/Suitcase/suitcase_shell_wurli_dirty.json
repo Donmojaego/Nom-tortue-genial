@@ -1,0 +1,23 @@
+{
+  "name": "Suitcase - Shell Wurli Dirty",
+  "category": "Suitcase",
+  "tags": [
+    "wurlitzer",
+    "dirty"
+  ],
+  "sound": {
+    "source": "factory:wurli:1",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "amp.attack": 3,
+    "amp.decay": 1800,
+    "amp.sustain": 0.35,
+    "amp.release": 420,
+    "voice.mode": "poly",
+    "drive.on": true,
+    "drive.gain": 0.35,
+    "drive.mix": 0.4
+  }
+}

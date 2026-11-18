@@ -1,0 +1,16 @@
+{
+  "name": "FX - Impact Carapace",
+  "category": "FX",
+  "tags": [
+    "impact"
+  ],
+  "sound": {
+    "source": "factory:impact:0",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "reverb.mix": 0.35,
+    "reverb.size": 0.8
+  }
+}

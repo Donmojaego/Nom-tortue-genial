@@ -1,0 +1,21 @@
+{
+  "name": "Synth - Kame Lead",
+  "category": "Synth",
+  "tags": [
+    "lead"
+  ],
+  "sound": {
+    "source": "factory:lead:0",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "voice.mode": "legato",
+    "glide": 60,
+    "amp.attack": 5,
+    "amp.sustain": 0.9,
+    "sample.loop": true,
+    "delay.on": true,
+    "delay.mix": 0.15
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Synth - Shell Pluck",
+  "category": "Synth",
+  "tags": [
+    "pluck"
+  ],
+  "sound": {
+    "source": "factory:pluck:0",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "amp.attack": 1,
+    "amp.decay": 400,
+    "amp.sustain": 0,
+    "amp.release": 200,
+    "delay.on": true,
+    "delay.time": 0.33,
+    "delay.mix": 0.2
+  }
+}

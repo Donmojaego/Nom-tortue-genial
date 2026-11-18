@@ -1,0 +1,25 @@
+{
+  "name": "Suitcase - Roshi Saturated Rhodes",
+  "category": "Suitcase",
+  "tags": [
+    "rhodes",
+    "saturé",
+    "lo-fi"
+  ],
+  "sound": {
+    "source": "factory:ep:0",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "amp.attack": 3,
+    "amp.decay": 1800,
+    "amp.sustain": 0.35,
+    "amp.release": 420,
+    "voice.mode": "poly",
+    "drive.on": true,
+    "drive.gain": 0.45,
+    "drive.mix": 0.5,
+    "filter": 5000
+  }
+}

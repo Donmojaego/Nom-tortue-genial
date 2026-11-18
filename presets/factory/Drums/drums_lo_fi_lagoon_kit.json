@@ -1,0 +1,22 @@
+{
+  "name": "Drums - Lo-fi Lagoon Kit",
+  "category": "Drums",
+  "tags": [
+    "lo-fi",
+    "kit"
+  ],
+  "sound": {
+    "source": "factory-kit:3",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "amp.attack": 0,
+    "amp.release": 60,
+    "reverb.mix": 0.06,
+    "filter": 5200,
+    "drive.on": true,
+    "drive.gain": 0.3,
+    "drive.mix": 0.3
+  }
+}

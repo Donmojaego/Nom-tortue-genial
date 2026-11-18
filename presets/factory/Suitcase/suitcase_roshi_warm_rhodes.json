@@ -1,0 +1,25 @@
+{
+  "name": "Suitcase - Roshi Warm Rhodes",
+  "category": "Suitcase",
+  "tags": [
+    "rhodes",
+    "warm",
+    "rnb"
+  ],
+  "sound": {
+    "source": "factory:ep:0",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "amp.attack": 3,
+    "amp.decay": 1800,
+    "amp.sustain": 0.35,
+    "amp.release": 420,
+    "voice.mode": "poly",
+    "filter": 6500,
+    "chorus.on": true,
+    "chorus.mix": 0.25,
+    "reverb.mix": 0.18
+  }
+}

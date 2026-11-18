@@ -1,0 +1,19 @@
+{
+  "name": "Synth - Golden Bell",
+  "category": "Synth",
+  "tags": [
+    "bell"
+  ],
+  "sound": {
+    "source": "factory:bell:0",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "amp.attack": 1,
+    "amp.decay": 2500,
+    "amp.sustain": 0,
+    "amp.release": 1200,
+    "reverb.mix": 0.3
+  }
+}

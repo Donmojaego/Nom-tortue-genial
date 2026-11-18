@@ -1,0 +1,41 @@
+#pragma once
+#include "PluginProcessor.h"
+#include <juce_gui_extra/juce_gui_extra.h>
+
+// Préférences d'interface (apparence, taille…) : communes à tous les projets,
+// séparées du son, des presets et de l'automation.
+struct UiPrefs
+{
+    UiPrefs();
+    juce::PropertiesFile& file() { return *props; }
+    juce::var toVar() const;
+private:
+    std::unique_ptr<juce::PropertiesFile> props;
+};
+
+class TortueGenialEditor : public juce::AudioProcessorEditor, private juce::Timer
+{
+public:
+    explicit TortueGenialEditor (TortueGenialProcessor&);
+    ~TortueGenialEditor() override;
+    void resized() override;
+    void paint (juce::Graphics& g) override { g.fillAll (juce::Colour (0xff0d0b0d)); }
+
+    static constexpr int baseW = 1216, baseH = 766;
+
+private:
+    void timerCallback() override;
+    juce::var stateForUi (bool full) const;
+    void setParamFromUi (const juce::String& id, float value);
+    void applyZoom (int percent);
+    std::optional<juce::WebBrowserComponent::Resource> serve (const juce::String& url);
+
+    TortueGenialProcessor& proc;
+    juce::SharedResourcePointer<UiPrefs> prefs;
+    std::map<juce::String, float> sent;          // dernières valeurs envoyées à l'interface
+    std::set<juce::String> inGesture;
+    int liveCountdown = 0;
+    std::unique_ptr<juce::WebBrowserComponent> web;
+
+    JUCE_DECLARE_NON_COPYABLE_WITH_LEAK_DETECTOR (TortueGenialEditor)
+};

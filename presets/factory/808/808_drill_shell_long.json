@@ -1,0 +1,24 @@
+{
+  "name": "808 - Drill Shell Long",
+  "category": "808",
+  "tags": [
+    "long",
+    "drill",
+    "glide"
+  ],
+  "sound": {
+    "source": "factory:808:1",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "voice.mode": "legato",
+    "glide": 180,
+    "amp.attack": 1,
+    "amp.decay": 3000,
+    "amp.sustain": 1,
+    "amp.release": 140,
+    "reverb.on": false,
+    "808.decay": 3200
+  }
+}

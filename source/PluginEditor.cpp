@@ -1,0 +1,215 @@
+#include "PluginEditor.h"
+#include <BinaryData.h>
+
+// ---------------------------------------------------------------------------
+UiPrefs::UiPrefs()
+{
+    juce::PropertiesFile::Options o;
+    o.applicationName = "Tortue Genial";
+    o.folderName = "Room Labs" + juce::File::getSeparatorString() + "Tortue Genial";
+    o.filenameSuffix = "settings";
+    o.osxLibrarySubFolder = "Application Support";
+    props = std::make_unique<juce::PropertiesFile> (o);
+}
+
+juce::var UiPrefs::toVar() const
+{
+    auto* o = new juce::DynamicObject();
+    o->setProperty ("theme", props->getValue ("theme", "rose"));    // Rose au premier lancement
+    o->setProperty ("zoom", props->getIntValue ("zoom", 100));
+    o->setProperty ("tab", props->getValue ("tab", "session"));
+    o->setProperty ("polyphony", props->getIntValue ("polyphony", 32));
+    o->setProperty ("output", props->getValue ("output", "softclip"));
+    return juce::var (o);
+}
+
+// ---------------------------------------------------------------------------
+static const char* mimeFor (const juce::String& path)
+{
+    if (path.endsWith (".html")) return "text/html; charset=utf-8";
+    if (path.endsWith (".js")) return "text/javascript; charset=utf-8";
+    if (path.endsWith (".css")) return "text/css";
+    if (path.endsWith (".webp")) return "image/webp";
+    if (path.endsWith (".png")) return "image/png";
+    if (path.endsWith (".svg")) return "image/svg+xml";
+    if (path.endsWith (".json")) return "application/json";
+    return "application/octet-stream";
+}
+
+std::optional<juce::WebBrowserComponent::Resource> TortueGenialEditor::serve (const juce::String& url)
+{
+    auto path = url.upToFirstOccurrenceOf ("?", false, false);
+    if (path == "/" || path.isEmpty()) path = "/index.html";
+    const auto fileName = path.fromLastOccurrenceOf ("/", false, false);
+    for (int i = 0; i < BinaryData::namedResourceListSize; ++i)
+    {
+        if (fileName != BinaryData::originalFilenames[i]) continue;
+        int size = 0;
+        auto* data = BinaryData::getNamedResource (BinaryData::namedResourceList[i], size);
+        // BOM UTF-8 devant le texte : les accents s'affichent bien avec tous les moteurs web
+        const bool text = path.endsWith (".html") || path.endsWith (".js") || path.endsWith (".css");
+        const size_t off = text ? 3 : 0;
+        std::vector<std::byte> bytes ((size_t) size + off);
+        if (text) { bytes[0] = std::byte { 0xEF }; bytes[1] = std::byte { 0xBB }; bytes[2] = std::byte { 0xBF }; }
+        std::memcpy (bytes.data() + off, data, (size_t) size);
+        return juce::WebBrowserComponent::Resource { std::move (bytes), mimeFor (path) };
+    }
+    return std::nullopt;
+}
+
+// ---------------------------------------------------------------------------
+TortueGenialEditor::TortueGenialEditor (TortueGenialProcessor& p)
+    : AudioProcessorEditor (p), proc (p)
+{
+    proc.polyphony = prefs->file().getIntValue ("polyphony", 32);
+
+    using WBC = juce::WebBrowserComponent;
+    auto opts = WBC::Options{}
+        .withBackend (WBC::Options::Backend::webview2)
+        .withWinWebView2Options (WBC::Options::WinWebView2{}
+            .withUserDataFolder (juce::File::getSpecialLocation (juce::File::tempDirectory).getChildFile ("RoomLabs_TortueGenial"))
+            .withStatusBarDisabled())
+        .withKeepPageLoadedWhenBrowserIsHidden()
+        .withNativeIntegrationEnabled()
+        .withInitialisationData ("prefs", prefs->toVar())
+        .withInitialisationData ("version", TG_VERSION_STRING)
+        .withResourceProvider ([this] (const juce::String& url) { return serve (url); })
+        .withNativeFunction ("getState", [this] (const juce::Array<juce::var>&, WBC::NativeFunctionCompletion done)
+        {
+            done (stateForUi (true));
+        })
+        .withNativeFunction ("setParam", [this] (const juce::Array<juce::var>& a, WBC::NativeFunctionCompletion done)
+        {
+            if (a.size() >= 2) setParamFromUi (a[0].toString(), (float) (double) a[1]);
+            done ({});
+        })
+        .withNativeFunction ("gesture", [this] (const juce::Array<juce::var>& a, WBC::NativeFunctionCompletion done)
+        {
+            if (a.size() >= 2)
+                if (auto* prm = proc.state.getParameter (a[0].toString()))
+                {
+                    const auto id = a[0].toString();
+                    if ((bool) a[1] && ! inGesture.count (id)) { inGesture.insert (id); prm->beginChangeGesture(); }
+                    else if (! (bool) a[1] && inGesture.count (id)) { inGesture.erase (id); prm->endChangeGesture(); }
+                }
+            done ({});
+        })
+        .withNativeFunction ("noteOn", [this] (const juce::Array<juce::var>& a, WBC::NativeFunctionCompletion done)
+        {
+            proc.keyboard.noteOn (1, juce::jlimit (0, 127, (int) a[0]), juce::jlimit (0.05f, 1.f, (float) (double) a[1]));
+            liveCountdown = 60;
+            done ({});
+        })
+        .withNativeFunction ("noteOff", [this] (const juce::Array<juce::var>& a, WBC::NativeFunctionCompletion done)
+        {
+            proc.keyboard.noteOff (1, juce::jlimit (0, 127, (int) a[0]), 0.f);
+            done ({});
+        })
+        .withNativeFunction ("loadPreset", [this] (const juce::Array<juce::var>& a, WBC::NativeFunctionCompletion done)
+        {
+            proc.loadPreset ((int) a[0]);
+            done (stateForUi (false));
+        })
+        .withNativeFunction ("setPref", [this] (const juce::Array<juce::var>& a, WBC::NativeFunctionCompletion done)
+        {
+            const auto key = a[0].toString();
+            prefs->file().setValue (key, a[1]);
+            prefs->file().saveIfNeeded();
+            if (key == "zoom") applyZoom ((int) a[1]);
+            if (key == "polyphony") proc.polyphony = juce::jlimit (1, 64, (int) a[1]);
+            done ({});
+        });
+
+    web = std::make_unique<WBC> (opts);
+    addAndMakeVisible (*web);
+
+    setResizable (true, true);
+    if (auto* c = getConstrainer()) c->setFixedAspectRatio ((double) baseW / baseH);
+    setResizeLimits (baseW / 2, baseH / 2, baseW * 2, baseH * 2);
+    applyZoom (prefs->file().getIntValue ("zoom", 100));
+
+    web->goToURL (WBC::getResourceProviderRoot());
+    startTimerHz (30);
+}
+
+TortueGenialEditor::~TortueGenialEditor()
+{
+    stopTimer();
+    for (auto& id : inGesture)
+        if (auto* prm = proc.state.getParameter (id)) prm->endChangeGesture();
+}
+
+void TortueGenialEditor::applyZoom (int percent)
+{
+    percent = juce::jlimit (50, 200, percent);
+    setSize (baseW * percent / 100, baseH * percent / 100);
+}
+
+void TortueGenialEditor::resized() { if (web) web->setBounds (getLocalBounds()); }
+
+void TortueGenialEditor::setParamFromUi (const juce::String& id, float value)
+{
+    auto* prm = dynamic_cast<juce::RangedAudioParameter*> (proc.state.getParameter (id));
+    if (prm == nullptr) return;
+    const float norm = prm->convertTo0to1 (value);
+    const bool own = ! inGesture.count (id);
+    if (own) prm->beginChangeGesture();
+    prm->setValueNotifyingHost (norm);
+    if (own) prm->endChangeGesture();
+    sent[id] = prm->convertFrom0to1 (prm->getValue());
+}
+
+juce::var TortueGenialEditor::stateForUi (bool full) const
+{
+    auto* o = new juce::DynamicObject();
+    auto* params = new juce::DynamicObject();
+    for (auto* p : proc.getParameters())
+        if (auto* r = dynamic_cast<juce::RangedAudioParameter*> (p))
+            params->setProperty (r->getParameterID(), r->convertFrom0to1 (r->getValue()));
+    o->setProperty ("params", juce::var (params));
+    o->setProperty ("preset", proc.currentPreset.load());
+    o->setProperty ("overview", proc.soundOverview());
+    o->setProperty ("soundLength", proc.soundLengthSeconds());
+    if (full)
+    {
+        o->setProperty ("presets", proc.presetList());
+        o->setProperty ("sampleRate", proc.currentSampleRate());
+        o->setProperty ("version", TG_VERSION_STRING);
+        o->setProperty ("installFolder", tg::PresetManager::installFolder().getFullPathName());
+    }
+    return juce::var (o);
+}
+
+void TortueGenialEditor::timerCallback()
+{
+    // 1) valeurs changées par l'hôte (automation, preset de projet…) → interface
+    auto* changed = new juce::DynamicObject();
+    for (auto* p : proc.getParameters())
+        if (auto* r = dynamic_cast<juce::RangedAudioParameter*> (p))
+        {
+            const float v = r->convertFrom0to1 (r->getValue());
+            auto it = sent.find (r->getParameterID());
+            if (it == sent.end() || std::abs (it->second - v) > 1e-5f)
+            {
+                sent[r->getParameterID()] = v;
+                changed->setProperty (r->getParameterID(), v);
+            }
+        }
+    juce::var changedVar (changed);
+    if (! changed->getProperties().isEmpty())
+        web->emitEventIfBrowserIsVisible ("params", changedVar);
+
+    // 2) forme d'onde temps réel + diagnostics
+    const int voices = proc.activeVoices();
+    if (voices > 0) liveCountdown = 45;
+    if (liveCountdown > 0)
+    {
+        --liveCountdown;
+        auto* o = new juce::DynamicObject();
+        o->setProperty ("wave", proc.liveWave());
+        o->setProperty ("voices", voices);
+        o->setProperty ("sampleRate", proc.currentSampleRate());
+        o->setProperty ("bpm", proc.hostBpm.load());
+        web->emitEventIfBrowserIsVisible ("live", juce::var (o));
+    }
+}

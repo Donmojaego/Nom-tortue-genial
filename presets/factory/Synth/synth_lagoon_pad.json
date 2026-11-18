@@ -1,0 +1,22 @@
+{
+  "name": "Synth - Lagoon Pad",
+  "category": "Synth",
+  "tags": [
+    "pad"
+  ],
+  "sound": {
+    "source": "factory:pad:0",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "amp.attack": 600,
+    "amp.decay": 1500,
+    "amp.sustain": 0.8,
+    "amp.release": 1800,
+    "sample.loop": true,
+    "chorus.on": true,
+    "reverb.mix": 0.35,
+    "reverb.size": 0.7
+  }
+}
