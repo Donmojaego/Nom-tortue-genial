@@ -1,0 +1,20 @@
+{
+  "name": "FX - Tape Stop Impact",
+  "category": "FX",
+  "tags": [
+    "impact",
+    "transition"
+  ],
+  "sound": {
+    "source": "factory:impact:0",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "pitch": -7,
+    "drive.on": true,
+    "drive.gain": 0.4,
+    "drive.mix": 0.4,
+    "reverb.mix": 0.3
+  }
+}

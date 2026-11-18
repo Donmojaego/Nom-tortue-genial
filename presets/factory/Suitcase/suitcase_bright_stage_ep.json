@@ -1,0 +1,23 @@
+{
+  "name": "Suitcase - Bright Stage EP",
+  "category": "Suitcase",
+  "tags": [
+    "ep",
+    "pop"
+  ],
+  "sound": {
+    "source": "factory:ep:0",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "amp.attack": 3,
+    "amp.decay": 1800,
+    "amp.sustain": 0.35,
+    "amp.release": 420,
+    "voice.mode": "poly",
+    "eq.high": 4,
+    "eq.mid": 1,
+    "reverb.mix": 0.15
+  }
+}

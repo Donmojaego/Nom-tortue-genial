@@ -1,0 +1,24 @@
+{
+  "name": "Piano - Epic Octave Grand",
+  "category": "Piano",
+  "tags": [
+    "cinématique",
+    "épique"
+  ],
+  "sound": {
+    "source": "factory:felt:0",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "amp.attack": 3,
+    "amp.decay": 1800,
+    "amp.sustain": 0.35,
+    "amp.release": 2500,
+    "voice.mode": "poly",
+    "pitch": -12,
+    "reverb.mix": 0.5,
+    "reverb.decay": 5,
+    "width": 1.5
+  }
+}

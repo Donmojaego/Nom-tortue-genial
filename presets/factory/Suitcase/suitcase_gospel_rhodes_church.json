@@ -1,0 +1,24 @@
+{
+  "name": "Suitcase - Gospel Rhodes Church",
+  "category": "Suitcase",
+  "tags": [
+    "rhodes",
+    "gospel"
+  ],
+  "sound": {
+    "source": "factory:ep:0",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "amp.attack": 3,
+    "amp.decay": 1800,
+    "amp.sustain": 0.35,
+    "amp.release": 900,
+    "voice.mode": "poly",
+    "chorus.on": true,
+    "chorus.mix": 0.3,
+    "reverb.mix": 0.35,
+    "reverb.size": 0.7
+  }
+}

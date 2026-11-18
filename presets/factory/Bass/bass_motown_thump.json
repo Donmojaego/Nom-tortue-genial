@@ -1,0 +1,23 @@
+{
+  "name": "Bass - Motown Thump",
+  "category": "Bass",
+  "tags": [
+    "fingered",
+    "soul"
+  ],
+  "sound": {
+    "source": "factory:fbass:0",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "voice.mode": "mono",
+    "glide": 40,
+    "amp.attack": 2,
+    "amp.decay": 600,
+    "amp.sustain": 0.4,
+    "amp.release": 120,
+    "reverb.on": false,
+    "filter": 1200
+  }
+}

@@ -98,6 +98,30 @@ P += [
  preset("FX - Reverse Shell Swell", "FX", ["reverse", "transition"], "factory:impact:0", {"sample.reverse": True, "reverb.mix": 0.4, "reverb.size": 0.8}),
 ]
 
+# ===== v0.1.2 : +20 presets d'instruments =====
+P += [
+ preset("Suitcase - Gospel Rhodes Church", "Suitcase", ["rhodes", "gospel"], "factory:ep:0", {**KEYS, "amp.release": 900, "chorus.on": True, "chorus.mix": 0.3, "reverb.mix": 0.35, "reverb.size": 0.7}),
+ preset("Suitcase - Bright Stage EP", "Suitcase", ["ep", "pop"], "factory:ep:0", {**KEYS, "eq.high": 4, "eq.mid": 1, "reverb.mix": 0.15}),
+ preset("Suitcase - Wurli Phaser Funk", "Suitcase", ["wurlitzer", "funk"], "factory:wurli:0", {**KEYS, "flanger.on": True, "flanger.rate": 0.3, "flanger.mix": 0.35}),
+ preset("Suitcase - Clav Wah Kame", "Suitcase", ["clavinet", "funk"], "factory:clav:0", {**KEYS, "amp.decay": 500, "amp.sustain": 0.2, "amp.release": 80, "lfo.rate": 4, "lfo.depth": 0.4, "filter": 2500, "filter.res": 0.5, "reverb.on": False}),
+ preset("Piano - Soft Lullaby", "Piano", ["feutré", "doux"], "factory:felt:0", {**KEYS, "amp.attack": 15, "filter": 2200, "reverb.mix": 0.4, "reverb.size": 0.7}),
+ preset("Piano - Afro Highlife Keys", "Piano", ["afrobeat", "highlife"], "factory:felt:0", {**KEYS, "eq.high": 2, "delay.on": True, "delay.time": 0.33, "delay.mix": 0.12}),
+ preset("Piano - Epic Octave Grand", "Piano", ["cinématique", "épique"], "factory:felt:0", {**KEYS, "pitch": -12, "amp.release": 2500, "reverb.mix": 0.5, "reverb.decay": 5, "width": 1.5}),
+ preset("Bass - Motown Thump", "Bass", ["fingered", "soul"], "factory:fbass:0", {**BASS, "filter": 1200, "amp.decay": 600, "amp.sustain": 0.4}),
+ preset("Bass - Slap Pop Bright", "Bass", ["slap"], "factory:fbass:0", {**BASS, "transient.punch": 10, "transient.attack": 2, "transient.hold": 20, "eq.high": 5, "eq.mid": -4}),
+ preset("Bass - Upright Walking", "Bass", ["upright", "jazz"], "factory:fbass:0", {**BASS, "voice.mode": "poly", "filter": 1400, "amp.decay": 700, "amp.sustain": 0.2, "amp.release": 250}),
+ preset("Sub - Drill Pressure Sub", "Sub", ["drill", "dark"], "factory:sub:0", {**SUB, "glide": 140, "drive.on": True, "drive.gain": 0.15, "drive.mix": 0.2}),
+ preset("Sub - Pure Sine 30Hz", "Sub", ["clean", "sine"], "factory:sub:1", {**SUB, "filter": 160}),
+ preset("808 - Long Cloud Trap", "808", ["long", "trap"], "factory:808:1", {**B808, "808.decay": 3800, "reverb.on": True, "reverb.mix": 0.08}),
+ preset("808 - Punchy Drill Short", "808", ["drill", "court"], "factory:808:4", {**B808, "808.decay": 350, "transient.punch": 7}),
+ preset("808 - Saturated Jersey", "808", ["jersey", "saturé"], "factory:808:2", {**B808, "808.decay": 700, "drive.on": True, "drive.gain": 0.45, "drive.mix": 0.45}),
+ preset("Synth - Afro Log Drum Pluck", "Synth", ["afrobeat", "amapiano", "pluck"], "factory:pluck:0", {"pitch": -12, "amp.attack": 1, "amp.decay": 250, "amp.sustain": 0, "amp.release": 120, "filter": 1800, "filter.res": 0.4}),
+ preset("Synth - Warm Analog Pad", "Synth", ["pad", "analog"], "factory:pad:0", {"amp.attack": 400, "amp.sustain": 0.85, "amp.release": 1500, "sample.loop": True, "filter": 3000, "lfo.rate": 0.3, "lfo.depth": 0.15, "reverb.mix": 0.3}),
+ preset("Synth - Arp Bell Space", "Synth", ["bell", "ambient"], "factory:bell:0", {"amp.attack": 1, "amp.decay": 2000, "amp.sustain": 0, "amp.release": 1500, "delay.on": True, "delay.time": 0.33, "delay.mix": 0.3, "reverb.mix": 0.4}),
+ preset("Synth - Stutter Lead Rhythm", "Synth", ["lead", "stutter"], "factory:lead:0", {"voice.mode": "mono", "amp.sustain": 0.9, "sample.loop": True, "stutter.on": True, "stutter.division": "1/16", "stutter.mix": 0.7}),
+ preset("FX - Tape Stop Impact", "FX", ["impact", "transition"], "factory:impact:0", {"pitch": -7, "drive.on": True, "drive.gain": 0.4, "drive.mix": 0.4, "reverb.mix": 0.3}),
+]
+
 def slug(s):
     return re.sub(r"[^a-z0-9]+", "_", s.lower()).strip("_")
 

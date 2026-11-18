@@ -1,0 +1,26 @@
+{
+  "name": "Bass - Slap Pop Bright",
+  "category": "Bass",
+  "tags": [
+    "slap"
+  ],
+  "sound": {
+    "source": "factory:fbass:0",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "voice.mode": "mono",
+    "glide": 40,
+    "amp.attack": 2,
+    "amp.decay": 900,
+    "amp.sustain": 0.6,
+    "amp.release": 120,
+    "reverb.on": false,
+    "transient.punch": 10,
+    "transient.attack": 2,
+    "transient.hold": 20,
+    "eq.high": 5,
+    "eq.mid": -4
+  }
+}

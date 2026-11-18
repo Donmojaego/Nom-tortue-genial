@@ -1,0 +1,24 @@
+{
+  "name": "808 - Long Cloud Trap",
+  "category": "808",
+  "tags": [
+    "long",
+    "trap"
+  ],
+  "sound": {
+    "source": "factory:808:1",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "voice.mode": "legato",
+    "glide": 120,
+    "amp.attack": 1,
+    "amp.decay": 3000,
+    "amp.sustain": 1,
+    "amp.release": 140,
+    "reverb.on": true,
+    "808.decay": 3800,
+    "reverb.mix": 0.08
+  }
+}

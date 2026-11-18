@@ -1,0 +1,23 @@
+{
+  "name": "Suitcase - Wurli Phaser Funk",
+  "category": "Suitcase",
+  "tags": [
+    "wurlitzer",
+    "funk"
+  ],
+  "sound": {
+    "source": "factory:wurli:0",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "amp.attack": 3,
+    "amp.decay": 1800,
+    "amp.sustain": 0.35,
+    "amp.release": 420,
+    "voice.mode": "poly",
+    "flanger.on": true,
+    "flanger.rate": 0.3,
+    "flanger.mix": 0.35
+  }
+}

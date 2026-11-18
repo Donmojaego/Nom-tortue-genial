@@ -1,0 +1,24 @@
+{
+  "name": "Piano - Afro Highlife Keys",
+  "category": "Piano",
+  "tags": [
+    "afrobeat",
+    "highlife"
+  ],
+  "sound": {
+    "source": "factory:felt:0",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "amp.attack": 3,
+    "amp.decay": 1800,
+    "amp.sustain": 0.35,
+    "amp.release": 420,
+    "voice.mode": "poly",
+    "eq.high": 2,
+    "delay.on": true,
+    "delay.time": 0.33,
+    "delay.mix": 0.12
+  }
+}

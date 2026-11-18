@@ -1,0 +1,21 @@
+{
+  "name": "Synth - Stutter Lead Rhythm",
+  "category": "Synth",
+  "tags": [
+    "lead",
+    "stutter"
+  ],
+  "sound": {
+    "source": "factory:lead:0",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "voice.mode": "mono",
+    "amp.sustain": 0.9,
+    "sample.loop": true,
+    "stutter.on": true,
+    "stutter.division": "1/16",
+    "stutter.mix": 0.7
+  }
+}

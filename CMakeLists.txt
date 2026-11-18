@@ -1,6 +1,6 @@
 cmake_minimum_required(VERSION 3.22)
 
-project(TortueGenial VERSION 0.1.1 LANGUAGES C CXX)
+project(TortueGenial VERSION 0.1.2 LANGUAGES C CXX)
 
 set(CMAKE_CXX_STANDARD 20)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
@@ -31,9 +31,9 @@ juce_add_plugin(TortueGenial
     COMPANY_WEBSITE "https://7throomacademy.fr"
     COMPANY_COPYRIGHT "Copyright 2026 Room Labs"
     BUNDLE_ID com.roomlabs.tortuegenial
-    PLUGIN_NAME "Tortue Génial"
+    PLUGIN_NAME "Tortue Genial"
     PRODUCT_NAME "TortueGenial"
-    DESCRIPTION "Tortue Génial - sample player by Room Labs"
+    DESCRIPTION "Tortue Genial - sample player by Room Labs"
     VERSION ${PROJECT_VERSION}
     IS_SYNTH TRUE
     NEEDS_MIDI_INPUT TRUE
@@ -67,6 +67,11 @@ target_sources(TortueGenial PRIVATE
     source/presets/PresetManager.cpp)
 
 target_include_directories(TortueGenial PRIVATE source)
+
+# Sources en UTF-8 (accents corrects avec Visual Studio)
+if(MSVC)
+    target_compile_options(TortueGenial PRIVATE /utf-8)
+endif()
 
 target_compile_definitions(TortueGenial PUBLIC
     JUCE_USE_CURL=0
@@ -102,7 +107,7 @@ if(TG_BUILD_TESTS)
         source/engine/FxRack.cpp
         source/presets/PresetManager.cpp)
     target_include_directories(TortueGenialRenderTest PRIVATE source)
-    target_compile_definitions(TortueGenialRenderTest PRIVATE JUCE_USE_CURL=0 JUCE_WEB_BROWSER=0 TG_HEADLESS=1 TG_VERSION_STRING="${PROJECT_VERSION}")
+    target_compile_definitions(TortueGenialRenderTest PRIVATE JUCE_USE_CURL=0 JUCE_WEB_BROWSER=0 TG_HEADLESS=1 TG_VERSION_STRING="${PROJECT_VERSION}" JucePlugin_Name="Tortue Genial")
     target_link_libraries(TortueGenialRenderTest PRIVATE
         TortueGenialData juce::juce_audio_utils juce::juce_audio_formats juce::juce_dsp
         juce::juce_recommended_config_flags)

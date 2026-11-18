@@ -1,0 +1,23 @@
+{
+  "name": "Synth - Afro Log Drum Pluck",
+  "category": "Synth",
+  "tags": [
+    "afrobeat",
+    "amapiano",
+    "pluck"
+  ],
+  "sound": {
+    "source": "factory:pluck:0",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "pitch": -12,
+    "amp.attack": 1,
+    "amp.decay": 250,
+    "amp.sustain": 0,
+    "amp.release": 120,
+    "filter": 1800,
+    "filter.res": 0.4
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Bass - Upright Walking",
+  "category": "Bass",
+  "tags": [
+    "upright",
+    "jazz"
+  ],
+  "sound": {
+    "source": "factory:fbass:0",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "voice.mode": "poly",
+    "glide": 40,
+    "amp.attack": 2,
+    "amp.decay": 700,
+    "amp.sustain": 0.2,
+    "amp.release": 250,
+    "reverb.on": false,
+    "filter": 1400
+  }
+}

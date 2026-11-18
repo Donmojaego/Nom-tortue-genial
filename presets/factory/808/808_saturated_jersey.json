@@ -1,0 +1,26 @@
+{
+  "name": "808 - Saturated Jersey",
+  "category": "808",
+  "tags": [
+    "jersey",
+    "saturé"
+  ],
+  "sound": {
+    "source": "factory:808:2",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "voice.mode": "legato",
+    "glide": 120,
+    "amp.attack": 1,
+    "amp.decay": 3000,
+    "amp.sustain": 1,
+    "amp.release": 140,
+    "reverb.on": false,
+    "808.decay": 700,
+    "drive.on": true,
+    "drive.gain": 0.45,
+    "drive.mix": 0.45
+  }
+}

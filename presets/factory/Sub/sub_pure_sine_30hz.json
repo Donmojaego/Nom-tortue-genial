@@ -1,0 +1,24 @@
+{
+  "name": "Sub - Pure Sine 30Hz",
+  "category": "Sub",
+  "tags": [
+    "clean",
+    "sine"
+  ],
+  "sound": {
+    "source": "factory:sub:1",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "voice.mode": "legato",
+    "glide": 90,
+    "amp.attack": 4,
+    "amp.decay": 400,
+    "amp.sustain": 1,
+    "amp.release": 160,
+    "sample.loop": true,
+    "reverb.on": false,
+    "filter": 160
+  }
+}

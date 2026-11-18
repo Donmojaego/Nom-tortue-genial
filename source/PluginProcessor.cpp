@@ -244,7 +244,7 @@ juce::Array<juce::var> TortueGenialProcessor::liveWave()
 // certains hôtes (FL Studio) changent de programme pendant le chargement de l'état.
 int TortueGenialProcessor::getNumPrograms() { return 1; }
 void TortueGenialProcessor::setCurrentProgram (int) {}
-const juce::String TortueGenialProcessor::getProgramName (int) { return "Tortue Génial"; }
+const juce::String TortueGenialProcessor::getProgramName (int) { return JucePlugin_Name; }
 
 void TortueGenialProcessor::getStateInformation (juce::MemoryBlock& dest)
 {

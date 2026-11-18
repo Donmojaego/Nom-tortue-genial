@@ -1,0 +1,23 @@
+{
+  "name": "Piano - Soft Lullaby",
+  "category": "Piano",
+  "tags": [
+    "feutré",
+    "doux"
+  ],
+  "sound": {
+    "source": "factory:felt:0",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "amp.attack": 15,
+    "amp.decay": 1800,
+    "amp.sustain": 0.35,
+    "amp.release": 420,
+    "voice.mode": "poly",
+    "filter": 2200,
+    "reverb.mix": 0.4,
+    "reverb.size": 0.7
+  }
+}

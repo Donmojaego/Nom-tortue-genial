@@ -1,0 +1,26 @@
+{
+  "name": "Sub - Drill Pressure Sub",
+  "category": "Sub",
+  "tags": [
+    "drill",
+    "dark"
+  ],
+  "sound": {
+    "source": "factory:sub:0",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "voice.mode": "legato",
+    "glide": 140,
+    "amp.attack": 4,
+    "amp.decay": 400,
+    "amp.sustain": 1,
+    "amp.release": 160,
+    "sample.loop": true,
+    "reverb.on": false,
+    "drive.on": true,
+    "drive.gain": 0.15,
+    "drive.mix": 0.2
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "Suitcase - Clav Wah Kame",
+  "category": "Suitcase",
+  "tags": [
+    "clavinet",
+    "funk"
+  ],
+  "sound": {
+    "source": "factory:clav:0",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "amp.attack": 3,
+    "amp.decay": 500,
+    "amp.sustain": 0.2,
+    "amp.release": 80,
+    "voice.mode": "poly",
+    "lfo.rate": 4,
+    "lfo.depth": 0.4,
+    "filter": 2500,
+    "filter.res": 0.5,
+    "reverb.on": false
+  }
+}

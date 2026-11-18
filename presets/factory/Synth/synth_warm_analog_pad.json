@@ -1,0 +1,23 @@
+{
+  "name": "Synth - Warm Analog Pad",
+  "category": "Synth",
+  "tags": [
+    "pad",
+    "analog"
+  ],
+  "sound": {
+    "source": "factory:pad:0",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "amp.attack": 400,
+    "amp.sustain": 0.85,
+    "amp.release": 1500,
+    "sample.loop": true,
+    "filter": 3000,
+    "lfo.rate": 0.3,
+    "lfo.depth": 0.15,
+    "reverb.mix": 0.3
+  }
+}
