@@ -101,7 +101,7 @@ jobs:
 
   macos:
     name: macOS AU + VST3 + DMG (Apple Silicon et Intel)
-    runs-on: macos-latest
+    runs-on: macos-15-intel
     steps:
       - uses: actions/checkout@v4
 
