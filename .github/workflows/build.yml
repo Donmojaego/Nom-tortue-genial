@@ -14,7 +14,7 @@ env:
 
 jobs:
   windows:
-    name: Windows VST3 + installeur
+    name: Windows VST3 + Standalone + installeur
     runs-on: windows-latest
     steps:
       - uses: actions/checkout@v4
@@ -41,12 +41,32 @@ jobs:
 
       - name: Configuration
         shell: pwsh
-        run: cmake -B build -A x64 -DJUCE_WEBVIEW2_PACKAGE_LOCATION="$env:GITHUB_WORKSPACE/nuget"
+        run: cmake -B build -A x64 -DTG_BUILD_TESTS=ON -DJUCE_WEBVIEW2_PACKAGE_LOCATION="$env:GITHUB_WORKSPACE/nuget"
 
-      - name: Compilation
-        run: cmake --build build --config Release --target TortueGenial_VST3 TortueGenial_Standalone --parallel
+      - name: Compilation Release
+        run: cmake --build build --config Release --target TortueGenial_VST3 TortueGenial_Standalone TortueGenialRenderTest --parallel
 
-      - name: Validation du plugin (pluginval, comme un hôte)
+      - name: Symboles de débogage à part
+        shell: pwsh
+        run: |
+          $rel = "build/TortueGenial_artefacts/Release"
+          New-Item -ItemType Directory -Force symboles | Out-Null
+          Get-ChildItem build -Recurse -Filter *.pdb | Where-Object { $_.Name -like 'TortueGenial*' } | ForEach-Object { Copy-Item $_.FullName symboles/ -Force }
+          Get-ChildItem $rel -Recurse -Filter *.pdb | Remove-Item -Force      # rien de superflu dans le plugin livré
+          Compress-Archive -Path symboles/* -DestinationPath "TortueGenial-Symboles-Windows-${{ steps.v.outputs.version }}.zip" -Force
+          Get-ChildItem symboles | Format-Table Name, Length
+
+      - name: Tests audio (presets, Session, tempo, clics, fréquences, état, banques)
+        id: tests
+        shell: pwsh
+        continue-on-error: true
+        run: |
+          & build/TortueGenialRenderTest_artefacts/Release/TortueGenialRenderTest.exe rendus RAPPORT-TESTS.md
+          $code = $LASTEXITCODE
+          $txt = (Get-Content RAPPORT-TESTS.md -Raw -Encoding UTF8) -replace '%','%25' -replace "`r",'' -replace "`n",'%0A'
+          if ($code -ne 0) { Write-Output "::error title=Tests audio::$txt"; exit 1 } else { Write-Output "::notice title=Tests audio::$txt" }
+
+      - name: Validation du plugin (pluginval, comme un hôte VST3)
         id: pv
         shell: pwsh
         continue-on-error: true
@@ -58,7 +78,35 @@ jobs:
           $out = (Get-Content pluginval.txt -Raw) + (Get-Content pluginval-err.txt -Raw)
           $lines = $out -split "`r?`n" | Where-Object { $_ -ne '' }
           $tail = ($lines | Select-Object -Last 70) -join '%0A'
-          if ($p.ExitCode -ne 0) { Write-Output "::error title=pluginval::$tail"; exit 1 } else { Write-Output "::notice title=pluginval::OK - $(($lines | Select-Object -Last 3) -join ' | ')" }
+          Add-Content RAPPORT-TESTS.md "`n## Hôte VST3 (pluginval, niveau 5)`n"
+          if ($p.ExitCode -ne 0) { Add-Content RAPPORT-TESTS.md "- [ÉCHEC] voir le journal de compilation"; Write-Output "::error title=pluginval::$tail"; exit 1 }
+          Add-Content RAPPORT-TESTS.md "- [OK] chargement, état sauvegardé/rechargé, traitement à plusieurs fréquences et tailles de bloc, ouverture de l'interface"
+          Write-Output "::notice title=pluginval::OK - $(($lines | Select-Object -Last 3) -join ' | ')"
+
+      - name: Captures de toutes les pages (Rose, Brun, Manga, redimensionnement)
+        shell: pwsh
+        continue-on-error: true
+        run: |
+          # préférences : fenêtre à 80 % pour tenir dans l'écran du runner
+          $pref = "$env:APPDATA\Room Labs\Tortue Genial"
+          New-Item -ItemType Directory -Force $pref | Out-Null
+          Set-Content "$pref\Tortue Genial.settings" '<?xml version="1.0" encoding="UTF-8"?><PROPERTIES><VALUE name="zoom" val="80"/><VALUE name="theme" val="rose"/></PROPERTIES>'
+          Add-Type -AssemblyName System.Windows.Forms, System.Drawing
+          $env:TG_UI_TOUR = "1"
+          $app = Start-Process "build\TortueGenial_artefacts\Release\Standalone\TortueGenial.exe" -PassThru
+          New-Item -ItemType Directory -Force captures | Out-Null
+          $b = [System.Windows.Forms.Screen]::PrimaryScreen.Bounds
+          Start-Sleep -Seconds 4
+          for ($k = 0; $k -lt 26; $k++) {
+            $bmp = New-Object System.Drawing.Bitmap $b.Width, $b.Height
+            $g = [System.Drawing.Graphics]::FromImage($bmp)
+            $g.CopyFromScreen($b.Location, [System.Drawing.Point]::Empty, $b.Size)
+            $bmp.Save(("captures\{0:D2}.png" -f $k), [System.Drawing.Imaging.ImageFormat]::Png)
+            $g.Dispose(); $bmp.Dispose()
+            Start-Sleep -Milliseconds 1600
+          }
+          Stop-Process -Id $app.Id -Force -ErrorAction SilentlyContinue
+          Compress-Archive -Path captures/* -DestinationPath "TortueGenial-Captures-Windows-${{ steps.v.outputs.version }}.zip" -Force
 
       - name: Installeur (Inno Setup)
         shell: pwsh
@@ -70,9 +118,28 @@ jobs:
           cd installer/windows
           iscc /DAppVersion=${{ steps.v.outputs.version }} "/DBuildDir=..\..\build\TortueGenial_artefacts\Release" TortueGenial.iss
 
-      - name: Paquet VST3 seul (zip)
+      - name: Dossier de livraison Windows (zip)
         shell: pwsh
-        run: Compress-Archive -Path build/TortueGenial_artefacts/Release/VST3/TortueGenial.vst3 -DestinationPath TortueGenial-VST3-Windows-${{ steps.v.outputs.version }}.zip
+        run: |
+          $v = "${{ steps.v.outputs.version }}"
+          $d = "TortueGenial-Windows-$v"
+          $rel = "build/TortueGenial_artefacts/Release"
+          New-Item -ItemType Directory -Force "$d/Presets/Usine" | Out-Null
+          Copy-Item "$rel/VST3/TortueGenial.vst3" $d -Recurse
+          Copy-Item "$rel/Standalone/TortueGenial.exe" $d
+          Copy-Item presets/factory/* "$d/Presets/Usine" -Recurse
+          (Get-Content docs/LIVRAISON-WINDOWS.md -Raw -Encoding UTF8).Replace('{{VERSION}}', $v) | Set-Content "$d/README.md" -Encoding UTF8
+          Copy-Item docs/A-FAIRE.md, docs/LISEZ-MOI.txt, docs/LICENCES.txt $d
+          if (Test-Path RAPPORT-TESTS.md) { Copy-Item RAPPORT-TESTS.md $d } else { Set-Content "$d/RAPPORT-TESTS.md" "Tests non exécutés" }
+          # contrôle : aucun fichier manquant
+          $need = @("$d/TortueGenial.vst3/Contents/x86_64-win/TortueGenial.vst3", "$d/TortueGenial.exe", "$d/README.md", "$d/RAPPORT-TESTS.md", "$d/A-FAIRE.md")
+          $missing = $need | Where-Object { -not (Test-Path $_) }
+          $presetCount = (Get-ChildItem "$d/Presets/Usine" -Recurse -Filter *.json).Count
+          if ($missing) { Write-Output "::error title=Livraison::Fichiers manquants : $missing"; exit 1 }
+          if ($presetCount -lt 100) { Write-Output "::error title=Livraison::Seulement $presetCount presets"; exit 1 }
+          Write-Output "::notice title=Livraison::$d complet ($presetCount presets, VST3, Standalone, README, rapport, A-FAIRE)"
+          Compress-Archive -Path $d -DestinationPath "$d.zip" -Force
+          Compress-Archive -Path "$rel/VST3/TortueGenial.vst3" -DestinationPath "TortueGenial-VST3-Windows-$v.zip" -Force
 
       - name: Téléchargement
         uses: actions/upload-artifact@v4
@@ -80,7 +147,8 @@ jobs:
           name: TortueGenial-Windows-${{ steps.v.outputs.version }}
           path: |
             installer/windows/output/*.exe
-            TortueGenial-VST3-Windows-*.zip
+            TortueGenial-*.zip
+            RAPPORT-TESTS.md
 
       - name: Publication dans Releases
         if: github.ref == 'refs/heads/main' || startsWith(github.ref, 'refs/tags/v')
@@ -90,14 +158,17 @@ jobs:
           name: Tortue Génial ${{ steps.v.outputs.version }} (version de test)
           prerelease: true
           target_commitish: ${{ github.sha }}
-          body: |
-            Installeur Windows : télécharger **TortueGenial-Setup-${{ steps.v.outputs.version }}.exe**, l'ouvrir et suivre les étapes.
-            Puis dans FL Studio : Options > Manage plugins > Find installed plugins.
-
-            Mac (Apple Silicon et Intel, macOS 11+) : télécharger **TortueGenial-macOS-${{ steps.v.outputs.version }}.dmg**, l'ouvrir, puis clic droit > Ouvrir sur « Installer Tortue Genial.pkg ».
+          body_path: RAPPORT-TESTS.md
           files: |
             installer/windows/output/*.exe
+            TortueGenial-Windows-*.zip
             TortueGenial-VST3-Windows-*.zip
+            TortueGenial-Symboles-Windows-*.zip
+            TortueGenial-Captures-Windows-*.zip
+
+      - name: Échec si un test a échoué
+        if: steps.tests.outcome == 'failure' || steps.pv.outcome == 'failure'
+        run: exit 1
 
   macos:
     name: macOS AU + VST3 + DMG (Apple Silicon et Intel)

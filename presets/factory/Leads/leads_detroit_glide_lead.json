@@ -1,0 +1,26 @@
+{
+  "name": "Leads - Detroit Glide Lead",
+  "category": "Leads",
+  "tags": [
+    "lead",
+    "glide",
+    "detroit"
+  ],
+  "sound": {
+    "source": "factory:lead:0",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "voice.mode": "legato",
+    "glide": 140,
+    "amp.attack": 3,
+    "amp.decay": 600,
+    "amp.sustain": 0.85,
+    "amp.release": 250,
+    "sample.loop": true,
+    "drive.on": true,
+    "drive.gain": 0.35,
+    "drive.mix": 0.35
+  }
+}

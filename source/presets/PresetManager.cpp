@@ -58,7 +58,25 @@ void PresetManager::scan()
             for (auto& f : dir.findChildFiles (juce::File::findFiles, true, "*.json"))
                 addFromJson (f.loadFileAsString(), f);
 
-    static const juce::StringArray order { "Suitcase", "Piano", "Strings", "Brass", "Winds", "Mallets", "Bass", "Sub", "808", "Drums", "Synth", "FX" };
+    // banques importées
+    bankList.clear();
+    int factoryCount = (int) presets.size();
+    bankList.push_back ({ "Banque d'usine", {}, factoryCount, true });
+    for (auto& path : loadBankFolders())
+    {
+        juce::File folder (path);
+        const auto before = presets.size();
+        if (folder.isDirectory()) scanBank (folder);
+        BankInfo info;
+        info.folder = folder;
+        auto manifest = juce::JSON::parse (folder.getChildFile ("bank.json"));
+        info.name = manifest.getProperty ("name", folder.getFileName()).toString();
+        info.count = (int) (presets.size() - before);
+        bankList.push_back (info);
+    }
+
+    static const juce::StringArray order { "Suitcase", "Piano", "Strings", "Brass", "Winds", "Mallets", "Leads", "Pads",
+                                           "Bass", "Sub", "808", "Drums", "Synth", "FX", "Divers" };
     std::stable_sort (presets.begin(), presets.end(), [] (const Preset& a, const Preset& b)
     {
         auto ia = order.indexOf (a.category), ib = order.indexOf (b.category);
@@ -66,6 +84,142 @@ void PresetManager::scan()
         if (ib < 0) ib = 99;
         return ia != ib ? ia < ib : a.name < b.name;
     });
+}
+
+// ---------------------------------------------------------------------------
+// Banques
+// ---------------------------------------------------------------------------
+juce::String PresetManager::categoryFromManifest (const juce::String& v)
+{
+    const auto k = v.trim().toLowerCase();
+    static const std::pair<const char*, const char*> map[] {
+        { "suitcase", "Suitcase" }, { "ep", "Suitcase" }, { "keys", "Suitcase" }, { "piano", "Piano" },
+        { "strings", "Strings" }, { "string", "Strings" }, { "brass", "Brass" }, { "sax", "Brass" },
+        { "winds", "Winds" }, { "flute", "Winds" }, { "mallets", "Mallets" }, { "mallet", "Mallets" },
+        { "lead", "Leads" }, { "leads", "Leads" }, { "pad", "Pads" }, { "pads", "Pads" },
+        { "bass", "Bass" }, { "sub", "Sub" }, { "808", "808" }, { "drums", "Drums" }, { "drum", "Drums" },
+        { "synth", "Synth" }, { "fx", "FX" } };
+    for (auto& m : map) if (k == m.first) return m.second;
+    return "Divers";   // catégorie inconnue d'une ancienne banque : le son reste utilisable
+}
+
+int PresetManager::noteFromName (const juce::String& fileName, int fallback)
+{
+    // cherche un nom de note dans le nom du fichier : « Bass_C2 », « 808 F#1 », « Pad-Bb3 »
+    // convention scientifique : C4 = 60 (do central)
+    auto tokens = juce::StringArray::fromTokens (fileName.replaceCharacters ("-.()[]", "      "), "_ ", "");
+    for (int t = tokens.size(); --t >= 0;)
+    {
+        auto tok = tokens[t].trim();
+        if (tok.length() < 2 || tok.length() > 4) continue;
+        const juce::juce_wchar letter = juce::CharacterFunctions::toUpperCase (tok[0]);
+        static const int base[] { 9, 11, 0, 2, 4, 5, 7 };   // A B C D E F G
+        if (letter < 'A' || letter > 'G') continue;
+        int semi = base[letter - 'A'];
+        int idx = 1;
+        if (tok[idx] == '#') { ++semi; ++idx; }
+        else if (tok[idx] == 'b' && tok.length() > 2) { --semi; ++idx; }
+        auto rest = tok.substring (idx);
+        if (rest.isEmpty() || ! rest.containsOnly ("-0123456789") || rest == "-") continue;
+        return juce::jlimit (0, 127, (rest.getIntValue() + 1) * 12 + semi);
+    }
+    return fallback;
+}
+
+juce::StringArray PresetManager::loadBankFolders() const
+{
+    juce::StringArray out;
+    auto v = juce::JSON::parse (userFolder().getChildFile ("banks.json"));
+    if (auto* a = v.getArray()) for (auto& x : *a) out.addIfNotAlreadyThere (x.toString());
+    return out;
+}
+
+void PresetManager::saveBankFolders (const juce::StringArray& list) const
+{
+    juce::Array<juce::var> a;
+    for (auto& s : list) a.add (s);
+    userFolder().createDirectory();
+    userFolder().getChildFile ("banks.json").replaceWithText (juce::JSON::toString (juce::var (a)));
+}
+
+bool PresetManager::importBank (const juce::File& folder)
+{
+    if (! folder.isDirectory()) return false;
+    auto list = loadBankFolders();
+    list.addIfNotAlreadyThere (folder.getFullPathName());
+    saveBankFolders (list);
+    scan();
+    return true;
+}
+
+void PresetManager::removeBank (const juce::File& folder)
+{
+    auto list = loadBankFolders();
+    list.removeString (folder.getFullPathName());
+    saveBankFolders (list);
+    scan();
+}
+
+void PresetManager::scanBank (const juce::File& folder)
+{
+    auto manifest = juce::JSON::parse (folder.getChildFile ("bank.json"));
+    const auto bankName = manifest.getProperty ("name", folder.getFileName()).toString();
+    const auto defaultCat = manifest.hasProperty ("category") ? categoryFromManifest (manifest["category"].toString()) : juce::String();
+
+    auto addSound = [&] (const juce::File& f, juce::String name, juce::String cat, int root, const juce::StringArray& tags)
+    {
+        Preset p;
+        p.name = bankName + " - " + name;
+        p.category = cat;
+        p.tags = tags;
+        p.source = "file-abs:" + f.getFullPathName();
+        p.rootNote = root;
+        p.params = juce::var (new juce::DynamicObject());
+        p.bank = bankName;
+        for (auto& e : presets) if (e.name == p.name) { e = p; return; }
+        presets.push_back (std::move (p));
+    };
+
+    if (auto* sounds = manifest.getProperty ("sounds", {}).getArray())
+    {
+        for (auto& snd : *sounds)
+        {
+            auto f = folder.getChildFile (snd.getProperty ("file", "").toString());
+            if (! f.existsAsFile()) continue;
+            auto cat = snd.hasProperty ("category") ? categoryFromManifest (snd["category"].toString())
+                                                    : (defaultCat.isNotEmpty() ? defaultCat : juce::String ("Divers"));
+            juce::StringArray tags;
+            if (auto* t = snd.getProperty ("tags", {}).getArray()) for (auto& x : *t) tags.add (x.toString());
+            const int fallback = (cat == "Bass" || cat == "Sub" || cat == "808") ? 36 : 60;
+            addSound (f, snd.getProperty ("name", f.getFileNameWithoutExtension()).toString(), cat,
+                      (int) snd.getProperty ("rootNote", noteFromName (f.getFileNameWithoutExtension(), fallback)), tags);
+        }
+        return;
+    }
+
+    // pas de liste dans le manifeste : tous les fichiers audio du dossier
+    for (auto& f : folder.findChildFiles (juce::File::findFiles, true, "*.wav;*.aif;*.aiff;*.flac;*.ogg"))
+    {
+        juce::String cat = defaultCat;
+        if (cat.isEmpty())
+        {
+            // sous-dossier ou nom de fichier
+            const auto hint = (f.getParentDirectory().getFileName() + " " + f.getFileName()).toLowerCase();
+            for (auto* key : { "808", "sub", "bass", "kick", "snare", "hat", "clap", "perc", "drum", "lead", "pad", "piano", "rhodes",
+                               "string", "violin", "brass", "sax", "flute", "marimba", "kalimba", "fx", "riser", "impact" })
+                if (hint.contains (key))
+                {
+                    juce::String k (key);
+                    cat = (k == "kick" || k == "snare" || k == "hat" || k == "clap" || k == "perc" || k == "drum") ? "Drums"
+                        : (k == "rhodes") ? "Suitcase" : (k == "violin") ? "Strings" : (k == "riser" || k == "impact") ? "FX"
+                        : categoryFromManifest (k);
+                    break;
+                }
+            if (cat.isEmpty()) cat = "Divers";
+        }
+        const int fallback = (cat == "Bass" || cat == "Sub" || cat == "808") ? 36 : 60;
+        addSound (f, f.getFileNameWithoutExtension(), cat, noteFromName (f.getFileNameWithoutExtension(), fallback), {});
+    }
 }
 
 int PresetManager::indexOf (const juce::String& name) const
@@ -126,6 +280,17 @@ InstrumentPtr PresetManager::buildInstrument (const Preset& p)
         }
         inst->main = s;
         inst->oneShot = kind == "riser" || kind == "impact" || kind == "kick" || kind == "snare" || kind == "clap" || kind == "hat";
+    }
+    else if (p.source.startsWith ("file-abs:"))
+    {
+        // son d'une banque importée : chargé ici (thread message), jamais dans le thread audio
+        if (auto snd = loadFile (juce::File (p.source.fromFirstOccurrenceOf ("file-abs:", false, false))))
+        {
+            auto copy = std::make_shared<SoundData> (*snd);
+            copy->rootNote = p.rootNote >= 0 ? p.rootNote : 60;
+            inst->main = copy;
+        }
+        inst->oneShot = p.category == "Drums" || p.category == "FX";
     }
     else if (type == "file")
     {

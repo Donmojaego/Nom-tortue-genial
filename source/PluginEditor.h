@@ -29,6 +29,8 @@ public:
 private:
     void timerCallback() override;
     juce::var stateForUi (bool full) const;
+    juce::var mergedPrefs() const;
+    juce::var banksForUi() const;
     void setParamFromUi (const juce::String& id, float value);
     void applyZoom (int percent);
     std::optional<juce::WebBrowserComponent::Resource> serve (const juce::String& url);
@@ -38,6 +40,8 @@ private:
     std::map<juce::String, float> sent;          // dernières valeurs envoyées à l'interface
     std::set<juce::String> inGesture;
     int liveCountdown = 0;
+    int lastSession = -1;
+    std::unique_ptr<juce::FileChooser> chooser;
     std::unique_ptr<juce::WebBrowserComponent> web;
 
     JUCE_DECLARE_NON_COPYABLE_WITH_LEAK_DETECTOR (TortueGenialEditor)

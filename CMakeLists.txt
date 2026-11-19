@@ -1,12 +1,18 @@
 cmake_minimum_required(VERSION 3.22)
 
-project(TortueGenial VERSION 0.2.1 LANGUAGES C CXX)
+project(TortueGenial VERSION 0.3.0 LANGUAGES C CXX)
 
 set(CMAKE_CXX_STANDARD 20)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 set(CMAKE_OSX_DEPLOYMENT_TARGET "11.0" CACHE STRING "macOS minimum")
 if(APPLE)
     set(CMAKE_OSX_ARCHITECTURES "arm64;x86_64" CACHE STRING "Universal binary")
+endif()
+
+# Visual Studio : symboles de débogage (.pdb) aussi en Release, livrés à part
+if(MSVC)
+    add_compile_options($<$<CONFIG:Release>:/Zi>)
+    add_link_options($<$<CONFIG:Release>:/DEBUG> $<$<CONFIG:Release>:/OPT:REF> $<$<CONFIG:Release>:/OPT:ICF>)
 endif()
 
 # ---------------------------------------------------------------------------
@@ -64,6 +70,7 @@ target_sources(TortueGenial PRIVATE
     source/engine/FactorySounds.cpp
     source/engine/SampleEngine.cpp
     source/engine/FxRack.cpp
+    source/engine/SessionFx.cpp
     source/presets/PresetManager.cpp)
 
 target_include_directories(TortueGenial PRIVATE source)
@@ -105,6 +112,7 @@ if(TG_BUILD_TESTS)
         source/engine/FactorySounds.cpp
         source/engine/SampleEngine.cpp
         source/engine/FxRack.cpp
+        source/engine/SessionFx.cpp
         source/presets/PresetManager.cpp)
     target_include_directories(TortueGenialRenderTest PRIVATE source)
     target_compile_definitions(TortueGenialRenderTest PRIVATE JUCE_USE_CURL=0 JUCE_WEB_BROWSER=0 TG_HEADLESS=1 TG_VERSION_STRING="${PROJECT_VERSION}" JucePlugin_Name="Tortue Genial")

@@ -1,0 +1,26 @@
+{
+  "name": "Leads - Bell Pluck Lead",
+  "category": "Leads",
+  "tags": [
+    "lead",
+    "bell",
+    "trap"
+  ],
+  "sound": {
+    "source": "factory:bell:0",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "voice.mode": "poly",
+    "glide": 50,
+    "amp.attack": 3,
+    "amp.decay": 1200,
+    "amp.sustain": 0,
+    "amp.release": 250,
+    "sample.loop": false,
+    "pitch": 12,
+    "delay.on": true,
+    "delay.mix": 0.2
+  }
+}

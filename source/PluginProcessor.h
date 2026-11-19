@@ -3,10 +3,13 @@
 #include <juce_audio_utils/juce_audio_utils.h>
 #include "engine/SampleEngine.h"
 #include "engine/FxRack.h"
+#include "engine/SessionFx.h"
 #include "presets/PresetManager.h"
 #include <array>
 #include <map>
 #include <vector>
+#include <string>
+#include <cstring>
 
 class TortueGenialProcessor : public juce::AudioProcessor, private juce::Timer
 {
@@ -52,11 +55,23 @@ public:
     juce::Array<juce::var> liveWave();                // forme d'onde de la sortie (affichage temps réel)
     double soundLengthSeconds() const;
     int activeVoices() const { return engine.activeVoices(); }
+
+    // ---- Session / MODULATION
+    void sessionPress (int fx);       // appui (souris, tactile, clavier) depuis l'interface
+    void sessionRelease (int fx);
+    int sessionActive() const noexcept { return sessionEffective.load(); }
+    void flushPendingUpdates();       // applique un « Verrouiller » reçu par MIDI (thread message)
+    std::atomic<int> sessionMidiBase { 0 };   // 8 notes consécutives (par défaut 0 à 7)
+
+    // ---- état d'interface mémorisé dans le projet
+    juce::var getProjectUi() const;
+    void setProjectUi (const juce::String& key, const juce::var& value);
     double currentSampleRate() const { return getSampleRate(); }
 
 private:
     void timerCallback() override;
-    void processChunk (juce::AudioBuffer<float>&, juce::MidiBuffer&);
+    void processChunk (juce::AudioBuffer<float>&, juce::MidiBuffer&, int offset);
+    tg::SessionParams readSessionParams (const tg::FxParams& fxp) const;
     tg::VoiceParams readVoiceParams() const;
     tg::FxParams readFxParams (const juce::AudioPlayHead::PositionInfo* pos) const;
     float f (const char* id) const;
@@ -65,7 +80,14 @@ private:
 
     tg::SampleEngine engine;
     tg::FxRack fx;
-    std::map<juce::String, std::atomic<float>*> raw;
+    tg::SessionFx session;
+    juce::MidiBuffer engineMidi;              // MIDI sans les notes de Session (préalloué)
+    std::atomic<int> uiMomentary { -1 }, midiMomentary { -1 }, midiLatchRequest { -1 };
+    mutable std::atomic<int> sessionEffective { 0 };
+    juce::CriticalSection uiLock;
+    juce::NamedValueSet projectUi;
+    // accès aux paramètres sans allocation (recherche dichotomique sur des chaînes figées)
+    std::vector<std::pair<std::string, std::atomic<float>*>> raw;
 
     std::vector<std::pair<tg::InstrumentPtr, juce::uint32>> retired;  // garde les anciens sons en vie quelques secondes
     tg::InstrumentPtr live;

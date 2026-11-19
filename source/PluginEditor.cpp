@@ -71,8 +71,9 @@ TortueGenialEditor::TortueGenialEditor (TortueGenialProcessor& p)
             .withStatusBarDisabled())
         .withKeepPageLoadedWhenBrowserIsHidden()
         .withNativeIntegrationEnabled()
-        .withInitialisationData ("prefs", prefs->toVar())
+        .withInitialisationData ("prefs", mergedPrefs())
         .withInitialisationData ("version", TG_VERSION_STRING)
+        .withInitialisationData ("tour", juce::SystemStats::getEnvironmentVariable ("TG_UI_TOUR", {}).isNotEmpty())
         .withResourceProvider ([this] (const juce::String& url) { return serve (url); })
         .withNativeFunction ("getState", [this] (const juce::Array<juce::var>&, WBC::NativeFunctionCompletion done)
         {
@@ -113,11 +114,47 @@ TortueGenialEditor::TortueGenialEditor (TortueGenialProcessor& p)
         .withNativeFunction ("setPref", [this] (const juce::Array<juce::var>& a, WBC::NativeFunctionCompletion done)
         {
             const auto key = a[0].toString();
-            prefs->file().setValue (key, a[1]);
+            prefs->file().setValue (key, a[1]);      // préférence globale (nouveaux projets)
             prefs->file().saveIfNeeded();
+            static const juce::StringArray perProject { "theme", "zoom", "category", "tab", "sessionMidiBase" };
+            if (perProject.contains (key)) proc.setProjectUi (key, a[1]);   // et mémorisée dans le projet
             if (key == "zoom") applyZoom ((int) a[1]);
             if (key == "polyphony") proc.polyphony = juce::jlimit (1, 64, (int) a[1]);
             done ({});
+        })
+        .withNativeFunction ("sessionPress", [this] (const juce::Array<juce::var>& a, WBC::NativeFunctionCompletion done)
+        {
+            proc.sessionPress ((int) a[0]);
+            done (proc.sessionActive());
+        })
+        .withNativeFunction ("sessionRelease", [this] (const juce::Array<juce::var>& a, WBC::NativeFunctionCompletion done)
+        {
+            proc.sessionRelease ((int) a[0]);
+            done ({});
+        })
+        .withNativeFunction ("getBanks", [this] (const juce::Array<juce::var>&, WBC::NativeFunctionCompletion done)
+        {
+            done (banksForUi());
+        })
+        .withNativeFunction ("importBank", [this] (const juce::Array<juce::var>&, WBC::NativeFunctionCompletion done)
+        {
+            chooser = std::make_unique<juce::FileChooser> ("Choisir le dossier de la banque de sons",
+                         juce::File::getSpecialLocation (juce::File::userMusicDirectory));
+            chooser->launchAsync (juce::FileBrowserComponent::openMode | juce::FileBrowserComponent::canSelectDirectories,
+                [this, done] (const juce::FileChooser& fc)
+                {
+                    const auto folder = fc.getResult();
+                    const bool ok = folder.isDirectory() && proc.presets.importBank (folder);
+                    if (ok) web->emitEventIfBrowserIsVisible ("presets", stateForUi (true));
+                    done (ok);
+                });
+        })
+        .withNativeFunction ("removeBank", [this] (const juce::Array<juce::var>& a, WBC::NativeFunctionCompletion done)
+        {
+            proc.presets.removeBank (juce::File (a[0].toString()));   // les fichiers restent sur le disque
+            proc.currentPreset = juce::jlimit (0, juce::jmax (0, (int) proc.presets.all().size() - 1), proc.currentPreset.load());
+            web->emitEventIfBrowserIsVisible ("presets", stateForUi (true));
+            done (true);
         });
 
     web = std::make_unique<WBC> (opts);
@@ -126,7 +163,7 @@ TortueGenialEditor::TortueGenialEditor (TortueGenialProcessor& p)
     setResizable (true, true);
     if (auto* c = getConstrainer()) c->setFixedAspectRatio ((double) baseW / baseH);
     setResizeLimits (baseW / 2, baseH / 2, baseW * 2, baseH * 2);
-    applyZoom (prefs->file().getIntValue ("zoom", 100));
+    applyZoom ((int) mergedPrefs().getProperty ("zoom", 100));
 
     web->goToURL (WBC::getResourceProviderRoot());
     startTimerHz (30);
@@ -159,6 +196,32 @@ void TortueGenialEditor::setParamFromUi (const juce::String& id, float value)
     sent[id] = prm->convertFrom0to1 (prm->getValue());
 }
 
+juce::var TortueGenialEditor::mergedPrefs() const
+{
+    auto v = prefs->toVar();
+    auto proj = proc.getProjectUi();
+    if (auto* o = proj.getDynamicObject())
+        for (auto& kv : o->getProperties())
+            v.getDynamicObject()->setProperty (kv.name, kv.value);
+    return v;
+}
+
+juce::var TortueGenialEditor::banksForUi() const
+{
+    juce::Array<juce::var> out;
+    for (auto& b : proc.presets.banks())
+    {
+        auto* o = new juce::DynamicObject();
+        o->setProperty ("name", b.name);
+        o->setProperty ("folder", b.folder.getFullPathName());
+        o->setProperty ("count", b.count);
+        o->setProperty ("factory", b.factory);
+        o->setProperty ("missing", ! b.factory && ! b.folder.isDirectory());
+        out.add (juce::var (o));
+    }
+    return out;
+}
+
 juce::var TortueGenialEditor::stateForUi (bool full) const
 {
     auto* o = new juce::DynamicObject();
@@ -176,7 +239,9 @@ juce::var TortueGenialEditor::stateForUi (bool full) const
         o->setProperty ("sampleRate", proc.currentSampleRate());
         o->setProperty ("version", TG_VERSION_STRING);
         o->setProperty ("installFolder", tg::PresetManager::installFolder().getFullPathName());
+        o->setProperty ("banks", banksForUi());
     }
+    o->setProperty ("session", proc.sessionActive());
     return juce::var (o);
 }
 
@@ -199,7 +264,15 @@ void TortueGenialEditor::timerCallback()
     if (! changed->getProperties().isEmpty())
         web->emitEventIfBrowserIsVisible ("params", changedVar);
 
-    // 2) forme d'onde temps réel + diagnostics
+    // 2) modulation Session effectivement active (souris, MIDI, automation)
+    const int sess = proc.sessionActive();
+    if (sess != lastSession)
+    {
+        lastSession = sess;
+        web->emitEventIfBrowserIsVisible ("session", sess);
+    }
+
+    // 3) forme d'onde temps réel + diagnostics
     const int voices = proc.activeVoices();
     if (voices > 0) liveCountdown = 45;
     if (liveCountdown > 0)

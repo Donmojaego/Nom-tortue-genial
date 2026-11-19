@@ -1,0 +1,25 @@
+{
+  "name": "Pads - Glass Bell Pad",
+  "category": "Pads",
+  "tags": [
+    "pad",
+    "bell",
+    "ambient"
+  ],
+  "sound": {
+    "source": "factory:bell:0",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "voice.mode": "poly",
+    "amp.attack": 600,
+    "amp.decay": 1500,
+    "amp.sustain": 0.5,
+    "amp.release": 2200,
+    "sample.loop": false,
+    "reverb.mix": 0.55,
+    "reverb.size": 0.75,
+    "reverb.decay": 5
+  }
+}

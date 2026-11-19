@@ -1,8 +1,9 @@
 {
-  "name": "Synth - Sawtooth Lead Kame",
-  "category": "Synth",
+  "name": "Leads - Saw Kame Classic",
+  "category": "Leads",
   "tags": [
     "lead",
+    "saw",
     "trap"
   ],
   "sound": {
@@ -12,14 +13,14 @@
   },
   "params": {
     "voice.mode": "mono",
-    "glide": 40,
-    "amp.attack": 2,
+    "glide": 50,
+    "amp.attack": 3,
+    "amp.decay": 600,
     "amp.sustain": 0.85,
+    "amp.release": 250,
     "sample.loop": true,
-    "drive.on": true,
-    "drive.gain": 0.3,
-    "drive.mix": 0.3,
     "delay.on": true,
-    "delay.mix": 0.2
+    "delay.time": 0.33,
+    "delay.mix": 0.15
   }
 }

@@ -15,6 +15,16 @@ struct Preset
     int transpose = 0;
     juce::var params;         // objet { "amp.attack": 2, "delay.on": true, "voice.mode": "legato", ... }
     juce::File file;          // vide pour les presets d'usine embarqués
+    juce::String bank = "Usine";
+};
+
+// Banque importée par l'utilisateur : un dossier de sons, avec un manifeste bank.json facultatif
+struct BankInfo
+{
+    juce::String name;
+    juce::File folder;
+    int count = 0;
+    bool factory = false;
 };
 
 // Lit les presets JSON (embarqués + dossiers locaux) et fabrique les instruments.
@@ -23,7 +33,12 @@ class PresetManager
 public:
     PresetManager();
 
-    void scan();                                     // usine + dossiers locaux
+    void scan();                                     // usine + dossiers locaux + banques importées
+    const std::vector<BankInfo>& banks() const { return bankList; }
+    bool importBank (const juce::File& folder);      // ajoute le dossier à la liste (rien n'est copié)
+    void removeBank (const juce::File& folder);      // retire de la liste, les fichiers restent sur le disque
+    static juce::String categoryFromManifest (const juce::String& value);   // "lead" -> "Leads", inconnu -> "Divers"
+    static int noteFromName (const juce::String& fileName, int fallback);
     const std::vector<Preset>& all() const { return presets; }
     int indexOf (const juce::String& name) const;
 
@@ -38,6 +53,10 @@ private:
     SoundPtr factorySound (const juce::String& kind, int variant);
     SoundPtr loadFile (const juce::File& f);
     void addFromJson (const juce::String& json, const juce::File& file);
+    void scanBank (const juce::File& folder);
+    juce::StringArray loadBankFolders() const;
+    void saveBankFolders (const juce::StringArray&) const;
+    std::vector<BankInfo> bankList;
 
     std::vector<Preset> presets;
     std::map<juce::String, SoundPtr> cache;          // sons déjà chargés (chargement à la demande)

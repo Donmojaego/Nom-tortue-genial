@@ -1,0 +1,25 @@
+{
+  "name": "Leads - Square Retro Chip",
+  "category": "Leads",
+  "tags": [
+    "lead",
+    "retro",
+    "8-bit"
+  ],
+  "sound": {
+    "source": "factory:lead:0",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "voice.mode": "mono",
+    "glide": 20,
+    "amp.attack": 3,
+    "amp.decay": 600,
+    "amp.sustain": 0.85,
+    "amp.release": 250,
+    "sample.loop": true,
+    "filter": 6000,
+    "eq.mid": 2
+  }
+}

@@ -10,12 +10,13 @@ TortueGenialProcessor::TortueGenialProcessor()
 {
     for (auto* p : getParameters())
         if (auto* r = dynamic_cast<juce::RangedAudioParameter*> (p))
-            raw[r->getParameterID()] = state.getRawParameterValue (r->getParameterID());
+            raw.emplace_back (r->getParameterID().toStdString(), state.getRawParameterValue (r->getParameterID()));
+    std::sort (raw.begin(), raw.end(), [] (auto& a, auto& b) { return a.first < b.first; });
 
     presets.scan();
     int start = presets.indexOf ("808 - Kame Saturated Glide");
     loadPreset (start >= 0 ? start : 0);
-    startTimer (1000);
+    startTimer (50);
 }
 
 TortueGenialProcessor::~TortueGenialProcessor() { stopTimer(); }
@@ -31,12 +32,26 @@ void TortueGenialProcessor::prepareToPlay (double sr, int block)
     preparedBlock = juce::jmax (32, block);
     engine.prepare (sr, preparedBlock);
     fx.prepare (sr, preparedBlock);
+    session.prepare (sr, preparedBlock);
+    engineMidi.ensureSize (4096);
     monoScratch.setSize (2, preparedBlock);
     prepared = true;
     if (live != nullptr) engine.setInstrument (live);
 }
 
-float TortueGenialProcessor::f (const char* id) const { auto it = raw.find (id); return it != raw.end() ? it->second->load() : 0.f; }
+float TortueGenialProcessor::f (const char* id) const
+{
+    size_t lo = 0, hi = raw.size();
+    while (lo < hi)
+    {
+        const size_t mid = (lo + hi) / 2;
+        const int cmp = std::strcmp (raw[mid].first.c_str(), id);
+        if (cmp == 0) return raw[mid].second->load();
+        if (cmp < 0) lo = mid + 1; else hi = mid;
+    }
+    jassertfalse;   // identifiant inconnu
+    return 0.f;
+}
 bool TortueGenialProcessor::b (const char* id) const { return f (id) > 0.5f; }
 int TortueGenialProcessor::c (const char* id) const { return (int) std::round (f (id)); }
 
@@ -122,21 +137,44 @@ void TortueGenialProcessor::processBlock (juce::AudioBuffer<float>& buffer, juce
             for (const auto m : midi)
                 if (m.samplePosition >= start && m.samplePosition < start + n)
                     sub.addEvent (m.getMessage(), m.samplePosition - start);
-            processChunk (part, sub);
+            processChunk (part, sub, start);
         }
         return;
     }
-    processChunk (buffer, midi);
+    processChunk (buffer, midi, 0);
 }
 
-void TortueGenialProcessor::processChunk (juce::AudioBuffer<float>& buffer, juce::MidiBuffer& midi)
+void TortueGenialProcessor::processChunk (juce::AudioBuffer<float>& buffer, juce::MidiBuffer& midiIn, int offset)
 {
-
     juce::Optional<juce::AudioPlayHead::PositionInfo> pos;
     if (auto* ph = getPlayHead()) pos = ph->getPosition();
 
     auto fxp = readFxParams (pos.hasValue() ? &*pos : nullptr);
+    if (offset > 0) fxp.ppq += offset * fxp.bpm / 60.0 / getSampleRate();
     hostBpm = fxp.bpm;
+
+    // Notes MIDI de Session : elles pilotent les modulations et ne jouent pas de son
+    engineMidi.clear();
+    const int base = sessionMidiBase.load();
+    const bool latch = c ("sess.behavior") == 1;
+    for (const auto m : midiIn)
+    {
+        const auto msg = m.getMessage();
+        if ((msg.isNoteOn() || msg.isNoteOff()) && msg.getNoteNumber() >= base && msg.getNoteNumber() < base + 8)
+        {
+            const int k = msg.getNoteNumber() - base;
+            if (msg.isNoteOn())
+            {
+                if (k == 0) { midiMomentary = -1; midiLatchRequest = 0; }
+                else if (latch) { midiLatchRequest = k; }
+                else midiMomentary = k;
+            }
+            else if (! latch && midiMomentary.load() == k) midiMomentary = -1;
+            continue;
+        }
+        engineMidi.addEvent (msg, m.samplePosition);
+    }
+    auto& midi = engineMidi;
 
     if (buffer.getNumChannels() < 2)
     {
@@ -144,6 +182,8 @@ void TortueGenialProcessor::processChunk (juce::AudioBuffer<float>& buffer, juce
         tmp.setSize (2, buffer.getNumSamples(), false, false, true);
         engine.process (tmp, midi, readVoiceParams());
         fx.process (tmp, fxp);
+        session.process (tmp, readSessionParams (fxp));
+        fx.protect (tmp, fxp);
         buffer.copyFrom (0, 0, tmp, 0, 0, buffer.getNumSamples());
         buffer.addFrom (0, 0, tmp, 1, 0, buffer.getNumSamples());
         buffer.applyGain (0.5f);
@@ -152,6 +192,8 @@ void TortueGenialProcessor::processChunk (juce::AudioBuffer<float>& buffer, juce
     {
         engine.process (buffer, midi, readVoiceParams());
         fx.process (buffer, fxp);
+        session.process (buffer, readSessionParams (fxp));
+        fx.protect (buffer, fxp);
         for (int ch = 2; ch < buffer.getNumChannels(); ++ch) buffer.clear (ch, 0, buffer.getNumSamples());
     }
 
@@ -161,6 +203,62 @@ void TortueGenialProcessor::processChunk (juce::AudioBuffer<float>& buffer, juce
     const auto* R = buffer.getReadPointer (buffer.getNumChannels() > 1 ? 1 : 0);
     for (int i = 0; i < buffer.getNumSamples(); ++i) { waveRing[(size_t) w] = 0.5f * (L[i] + R[i]); w = (w + 1) % kWave; }
     waveWrite = w;
+}
+
+tg::SessionParams TortueGenialProcessor::readSessionParams (const tg::FxParams& fxp) const
+{
+    tg::SessionParams p;
+    const int ui = uiMomentary.load(), md = midiMomentary.load();
+    p.effect = ui >= 0 ? ui : md >= 0 ? md : c ("sess.effect");
+    sessionEffective = p.effect;
+    p.phaserRate = c ("sess.phaser.rate"); p.phaserDepth = f ("sess.phaser.depth"); p.phaserMix = f ("sess.phaser.mix");
+    p.dblDelayMs = f ("sess.doubler.delay"); p.dblDetune = f ("sess.doubler.detune"); p.dblWidth = f ("sess.doubler.width");
+    p.stutDiv = c ("sess.stutter.division"); p.stutLength = f ("sess.stutter.length"); p.stutMix = f ("sess.stutter.mix");
+    p.chopADiv = c ("sess.chop4.division"); p.chopBDiv = c ("sess.chop8.division");
+    p.chopDepth = f ("sess.chop.depth"); p.chopSmoothMs = f ("sess.chop.smooth");
+    p.pitchRange = f ("sess.pitch.range"); p.pitchTimeMs = f ("sess.pitch.time"); p.pitchCurve = f ("sess.pitch.curve");
+    p.panRate = c ("sess.pan.rate"); p.panDepth = f ("sess.pan.depth"); p.panPhaseDeg = f ("sess.pan.phase");
+    p.bpm = fxp.bpm; p.ppq = fxp.ppq; p.playing = fxp.playing;
+    return p;
+}
+
+static void setParamValue (juce::AudioProcessorValueTreeState& st, const char* id, float plain)
+{
+    if (auto* prm = dynamic_cast<juce::RangedAudioParameter*> (st.getParameter (id)))
+    {
+        prm->beginChangeGesture();
+        prm->setValueNotifyingHost (prm->convertTo0to1 (plain));
+        prm->endChangeGesture();
+    }
+}
+
+void TortueGenialProcessor::sessionPress (int k)
+{
+    k = juce::jlimit (0, 7, k);
+    if (k == 0) { uiMomentary = -1; midiMomentary = -1; setParamValue (state, "sess.effect", 0.f); return; }
+    if (c ("sess.behavior") == 1) { uiMomentary = -1; setParamValue (state, "sess.effect", (float) k); }   // Verrouiller
+    else uiMomentary = k;                                                                                   // Maintenir
+}
+
+void TortueGenialProcessor::sessionRelease (int k)
+{
+    if (uiMomentary.load() == k) uiMomentary = -1;
+}
+
+juce::var TortueGenialProcessor::getProjectUi() const
+{
+    const juce::ScopedLock sl (uiLock);
+    auto* o = new juce::DynamicObject();
+    for (auto& kv : projectUi) o->setProperty (kv.name, kv.value);
+    o->setProperty ("sessionMidiBase", sessionMidiBase.load());
+    return juce::var (o);
+}
+
+void TortueGenialProcessor::setProjectUi (const juce::String& key, const juce::var& value)
+{
+    if (key == "sessionMidiBase") { sessionMidiBase = juce::jlimit (0, 120, (int) value); return; }
+    const juce::ScopedLock sl (uiLock);
+    projectUi.set (key, value);
 }
 
 // ---------------------------------------------------------------------------
@@ -175,15 +273,26 @@ void TortueGenialProcessor::loadPreset (int index)
     if (live != nullptr) retired.push_back ({ live, juce::Time::getMillisecondCounter() });
     live = inst;
     engine.setInstrument (inst);
+    session.requestReset();
     currentPreset = index;
+}
+
+void TortueGenialProcessor::flushPendingUpdates()
+{
+    // une note MIDI en mode Verrouiller met à jour le paramètre (hors thread audio)
+    const int req = midiLatchRequest.exchange (-1);
+    if (req >= 0) setParamValue (state, "sess.effect", (float) req);
 }
 
 void TortueGenialProcessor::timerCallback()
 {
+    flushPendingUpdates();
+
     // libère les anciens sons quand plus aucune voix ne peut les lire
     const auto now = juce::Time::getMillisecondCounter();
-    retired.erase (std::remove_if (retired.begin(), retired.end(),
-                   [now] (auto& r) { return now - r.second > 3000; }), retired.end());
+    if (! retired.empty())
+        retired.erase (std::remove_if (retired.begin(), retired.end(),
+                       [now] (auto& r) { return now - r.second > 3000; }), retired.end());
 }
 
 juce::Array<juce::var> TortueGenialProcessor::presetList() const
@@ -194,6 +303,7 @@ juce::Array<juce::var> TortueGenialProcessor::presetList() const
         auto* o = new juce::DynamicObject();
         o->setProperty ("name", p.name);
         o->setProperty ("category", p.category);
+        o->setProperty ("bank", p.bank);
         o->setProperty ("tags", p.tags.joinIntoString (","));
         out.add (juce::var (o));
     }
@@ -253,6 +363,14 @@ void TortueGenialProcessor::getStateInformation (juce::MemoryBlock& dest)
     const int idx = currentPreset.load();
     s.setProperty ("preset", juce::isPositiveAndBelow (idx, (int) all.size()) ? all[(size_t) idx].name : juce::String(), nullptr);
     s.setProperty ("version", TG_VERSION_STRING, nullptr);
+    {
+        const juce::ScopedLock sl (uiLock);
+        juce::ValueTree ui ("UI");
+        for (auto& kv : projectUi) ui.setProperty (kv.name, kv.value, nullptr);
+        ui.setProperty ("sessionMidiBase", sessionMidiBase.load(), nullptr);
+        s.removeChild (s.getChildWithName ("UI"), nullptr);
+        s.appendChild (ui, nullptr);
+    }
     if (auto xml = s.createXml()) copyXmlToBinary (*xml, dest);
 }
 
@@ -271,7 +389,24 @@ void TortueGenialProcessor::setStateInformation (const void* data, int size)
             engine.setInstrument (inst);
             currentPreset = idx;
         }
+        // interface mémorisée dans le projet (absente des anciens projets : on garde les réglages actuels)
+        auto ui = tree.getChildWithName ("UI");
+        if (ui.isValid())
+        {
+            const juce::ScopedLock sl (uiLock);
+            for (int i = 0; i < ui.getNumProperties(); ++i)
+            {
+                auto name = ui.getPropertyName (i);
+                if (name.toString() == "sessionMidiBase") sessionMidiBase = juce::jlimit (0, 120, (int) ui.getProperty (name));
+                else projectUi.set (name, ui.getProperty (name));
+            }
+            tree.removeChild (ui, nullptr);
+        }
+        uiMomentary = -1; midiMomentary = -1;
+        const bool hadSession = tree.getChildWithProperty ("id", "sess.effect").isValid();
         state.replaceState (tree);   // les valeurs du projet priment sur celles du preset
+        if (! hadSession) setParamValue (state, "sess.effect", 0.f);   // ancien projet : Original
+        session.requestReset();
     }
 }
 

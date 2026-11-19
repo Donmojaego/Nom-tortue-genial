@@ -187,6 +187,14 @@ void FxRack::process (juce::AudioBuffer<float>& buf, const FxParams& p)
         R[i] = (m - s) * vol * juce::jmin (1.f, pr);
     }
 
+}
+
+void FxRack::protect (juce::AudioBuffer<float>& buf, const FxParams& p)
+{
+    const int n = buf.getNumSamples();
+    if (buf.getNumChannels() < 2) return;
+    auto* L = buf.getWritePointer (0);
+    auto* R = buf.getWritePointer (1);
     // ---- Protection de sortie
     if (p.outputMode == 0)
     {

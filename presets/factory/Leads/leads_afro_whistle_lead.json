@@ -1,0 +1,28 @@
+{
+  "name": "Leads - Afro Whistle Lead",
+  "category": "Leads",
+  "tags": [
+    "lead",
+    "afrobeat",
+    "flûte"
+  ],
+  "sound": {
+    "source": "factory:flute:0",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "voice.mode": "mono",
+    "glide": 50,
+    "amp.attack": 3,
+    "amp.decay": 600,
+    "amp.sustain": 0.85,
+    "amp.release": 250,
+    "sample.loop": true,
+    "pitch": 12,
+    "delay.on": true,
+    "delay.time": 0.33,
+    "delay.mix": 0.18,
+    "reverb.mix": 0.25
+  }
+}

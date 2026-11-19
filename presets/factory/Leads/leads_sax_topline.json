@@ -1,0 +1,24 @@
+{
+  "name": "Leads - Sax Topline",
+  "category": "Leads",
+  "tags": [
+    "lead",
+    "saxophone",
+    "rnb"
+  ],
+  "sound": {
+    "source": "factory:sax:0",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "voice.mode": "legato",
+    "glide": 70,
+    "amp.attack": 3,
+    "amp.decay": 600,
+    "amp.sustain": 0.85,
+    "amp.release": 250,
+    "sample.loop": true,
+    "reverb.mix": 0.25
+  }
+}

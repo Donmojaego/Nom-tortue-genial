@@ -42,7 +42,11 @@ Windows : installer le paquet NuGet `Microsoft.Web.WebView2` (voir le workflow).
 
 ## État de la v0.1
 
-Sections : Suitcase, Piano, Strings (cordes), Brass (cuivres et saxophones), Winds (flûtes), Mallets (kalimba, marimba, vibraphone, xylophone, glockenspiel), Bass (basses à cordes pincées), Sub, 808, Drums, Synth, FX.
+Session : mode MODULATION, 8 effets de performance (Original, Phaser, Doubler, Stutter, Chop 1/4, Chop 1/8, Pitch Down, Auto Pan), Maintenir/Verrouiller, notes MIDI configurables, automation `sess.effect`.
+
+Banques : import de dossiers de sons avec `bank.json` facultatif (voir `docs/LIVRAISON-WINDOWS.md`).
+
+Sections : Suitcase, Piano, Strings (cordes), Brass (cuivres et saxophones), Winds (flûtes), Mallets (kalimba, marimba, vibraphone, xylophone, glockenspiel), Leads, Pads, Bass (basses à cordes pincées), Sub, 808, Drums, Synth, FX.
 
 Fait : moteur de lecture (RAM), transposition, mapping kit, poly/mono/legato + glide,
 ADSR, filtres LP/HP + LFO, 808 decay, transient (Attaque), rack d'effets complet avec

@@ -1,0 +1,24 @@
+{
+  "name": "Leads - Violin Hook Lead",
+  "category": "Leads",
+  "tags": [
+    "lead",
+    "violon",
+    "drill"
+  ],
+  "sound": {
+    "source": "factory:violin:0",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "voice.mode": "legato",
+    "glide": 60,
+    "amp.attack": 3,
+    "amp.decay": 600,
+    "amp.sustain": 0.85,
+    "amp.release": 250,
+    "sample.loop": true,
+    "reverb.mix": 0.3
+  }
+}

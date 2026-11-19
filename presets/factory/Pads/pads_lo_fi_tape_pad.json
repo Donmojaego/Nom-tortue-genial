@@ -1,0 +1,29 @@
+{
+  "name": "Pads - Lo-fi Tape Pad",
+  "category": "Pads",
+  "tags": [
+    "pad",
+    "lo-fi"
+  ],
+  "sound": {
+    "source": "factory:pad:0",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "voice.mode": "poly",
+    "amp.attack": 700,
+    "amp.decay": 1500,
+    "amp.sustain": 0.85,
+    "amp.release": 2200,
+    "sample.loop": true,
+    "reverb.mix": 0.4,
+    "reverb.size": 0.75,
+    "filter": 2200,
+    "drive.on": true,
+    "drive.gain": 0.25,
+    "drive.mix": 0.3,
+    "lfo.rate": 0.35,
+    "lfo.depth": 0.15
+  }
+}

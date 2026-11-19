@@ -26,6 +26,7 @@ public:
     void prepare (double sampleRate, int maxBlock);
     void reset();
     void process (juce::AudioBuffer<float>& buffer, const FxParams& p);
+    void protect (juce::AudioBuffer<float>& buffer, const FxParams& p);   // soft-clip / limiteur de sortie
 
 private:
     double sr = 48000;

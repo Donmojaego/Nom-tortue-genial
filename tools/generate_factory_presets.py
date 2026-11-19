@@ -218,6 +218,38 @@ P += [
  preset("Bass - Upright Lo-fi Loop", "Bass", ["upright", "lo-fi", "boom bap"], "factory:ksbass:3", {**BASS, "voice.mode": "poly", "filter": 1200, "drive.on": True, "drive.gain": 0.2, "drive.mix": 0.25}),
 ]
 
+# ===== v0.3.0 : catégories Leads et Pads (+20 presets, sons déjà présents dans le projet) =====
+LEAD = {"voice.mode": "mono", "glide": 50, "amp.attack": 3, "amp.decay": 600, "amp.sustain": 0.85, "amp.release": 250, "sample.loop": True}
+PADS = {"voice.mode": "poly", "amp.attack": 700, "amp.decay": 1500, "amp.sustain": 0.85, "amp.release": 2200, "sample.loop": True, "reverb.mix": 0.4, "reverb.size": 0.75}
+P += [
+ preset("Leads - Saw Kame Classic", "Leads", ["lead", "saw", "trap"], "factory:lead:0", {**LEAD, "delay.on": True, "delay.time": 0.33, "delay.mix": 0.15}),
+ preset("Leads - Detroit Glide Lead", "Leads", ["lead", "glide", "detroit"], "factory:lead:0", {**LEAD, "voice.mode": "legato", "glide": 140, "drive.on": True, "drive.gain": 0.35, "drive.mix": 0.35}),
+ preset("Leads - Afro Whistle Lead", "Leads", ["lead", "afrobeat", "flûte"], "factory:flute:0", {**LEAD, "pitch": 12, "delay.on": True, "delay.time": 0.33, "delay.mix": 0.18, "reverb.mix": 0.25}),
+ preset("Leads - Sax Topline", "Leads", ["lead", "saxophone", "rnb"], "factory:sax:0", {**LEAD, "voice.mode": "legato", "glide": 70, "reverb.mix": 0.25}),
+ preset("Leads - Violin Hook Lead", "Leads", ["lead", "violon", "drill"], "factory:violin:0", {**LEAD, "voice.mode": "legato", "glide": 60, "reverb.mix": 0.3}),
+ preset("Leads - Bell Pluck Lead", "Leads", ["lead", "bell", "trap"], "factory:bell:0", {**LEAD, "voice.mode": "poly", "sample.loop": False, "amp.sustain": 0, "amp.decay": 1200, "pitch": 12, "delay.on": True, "delay.mix": 0.2}),
+ preset("Leads - Square Retro Chip", "Leads", ["lead", "retro", "8-bit"], "factory:lead:0", {**LEAD, "filter": 6000, "glide": 20, "eq.mid": 2}),
+ preset("Leads - Brass Anthem Lead", "Leads", ["lead", "cuivres", "épique"], "factory:brass:1", {**LEAD, "voice.mode": "legato", "glide": 40, "reverb.mix": 0.3}),
+ preset("Leads - Stutter Rhythm Lead", "Leads", ["lead", "stutter"], "factory:lead:0", {**LEAD, "stutter.on": True, "stutter.division": "1/16", "stutter.mix": 0.6}),
+ preset("Leads - Dark Drill Lead", "Leads", ["lead", "drill", "sombre"], "factory:lead:0", {**LEAD, "pitch": -12, "filter": 2500, "filter.res": 0.35, "reverb.mix": 0.3}),
+ preset("Pads - Lagoon Warm Pad", "Pads", ["pad", "chaud"], "factory:pad:0", {**PADS}),
+ preset("Pads - Cinematic Strings Pad", "Pads", ["pad", "cordes", "cinématique"], "factory:strings:1", {**PADS, "amp.attack": 900, "width": 1.6}),
+ preset("Pads - Airy Flute Choir", "Pads", ["pad", "flûte", "ambient"], "factory:flute:0", {**PADS, "chorus.on": True, "chorus.mix": 0.4, "reverb.mix": 0.5}),
+ preset("Pads - Rhodes Dream Pad", "Pads", ["pad", "rhodes", "rnb"], "factory:ep:0", {**PADS, "amp.attack": 400, "chorus.on": True, "chorus.mix": 0.45, "reverb.mix": 0.45}),
+ preset("Pads - Brass Swell Pad", "Pads", ["pad", "cuivres"], "factory:brass:0", {**PADS, "amp.attack": 1200, "filter": 3500}),
+ preset("Pads - Dark Sub Drone", "Pads", ["pad", "drone", "sombre"], "factory:sub:0", {**PADS, "pitch": 12, "filter": 1200, "lfo.rate": 0.2, "lfo.depth": 0.2}),
+ preset("Pads - Wide Chorus Pad", "Pads", ["pad", "large"], "factory:pad:0", {**PADS, "chorus.on": True, "chorus.depth": 0.8, "chorus.mix": 0.5, "width": 1.9}),
+ preset("Pads - Lo-fi Tape Pad", "Pads", ["pad", "lo-fi"], "factory:pad:0", {**PADS, "filter": 2200, "drive.on": True, "drive.gain": 0.25, "drive.mix": 0.3, "lfo.rate": 0.35, "lfo.depth": 0.15}),
+ preset("Pads - Glass Bell Pad", "Pads", ["pad", "bell", "ambient"], "factory:bell:0", {**PADS, "amp.attack": 600, "amp.sustain": 0.5, "sample.loop": False, "reverb.mix": 0.55, "reverb.decay": 5}),
+ preset("Pads - Pulse Chop Pad", "Pads", ["pad", "rythmique"], "factory:pad:0", {**PADS, "amp.attack": 200, "stutter.on": True, "stutter.division": "1/8", "stutter.mix": 0.7}),
+]
+
+# Les pads et leads synthé existants rejoignent leurs nouvelles catégories (noms inchangés : anciens projets OK)
+for _p in P:
+    _kind = _p["sound"]["source"].split(":")[1] if _p["sound"]["source"].startswith("factory:") else ""
+    if _p["category"] == "Synth" and _kind == "pad": _p["category"] = "Pads"
+    if _p["category"] == "Synth" and _kind == "lead": _p["category"] = "Leads"
+
 def slug(s):
     return re.sub(r"[^a-z0-9]+", "_", s.lower()).strip("_")
 

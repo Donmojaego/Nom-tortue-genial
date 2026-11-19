@@ -1,6 +1,6 @@
 {
-  "name": "Synth - Stutter Lead Rhythm",
-  "category": "Synth",
+  "name": "Leads - Stutter Rhythm Lead",
+  "category": "Leads",
   "tags": [
     "lead",
     "stutter"
@@ -12,10 +12,14 @@
   },
   "params": {
     "voice.mode": "mono",
-    "amp.sustain": 0.9,
+    "glide": 50,
+    "amp.attack": 3,
+    "amp.decay": 600,
+    "amp.sustain": 0.85,
+    "amp.release": 250,
     "sample.loop": true,
     "stutter.on": true,
     "stutter.division": "1/16",
-    "stutter.mix": 0.7
+    "stutter.mix": 0.6
   }
 }

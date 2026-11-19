@@ -1,0 +1,27 @@
+{
+  "name": "Leads - Dark Drill Lead",
+  "category": "Leads",
+  "tags": [
+    "lead",
+    "drill",
+    "sombre"
+  ],
+  "sound": {
+    "source": "factory:lead:0",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "voice.mode": "mono",
+    "glide": 50,
+    "amp.attack": 3,
+    "amp.decay": 600,
+    "amp.sustain": 0.85,
+    "amp.release": 250,
+    "sample.loop": true,
+    "pitch": -12,
+    "filter": 2500,
+    "filter.res": 0.35,
+    "reverb.mix": 0.3
+  }
+}

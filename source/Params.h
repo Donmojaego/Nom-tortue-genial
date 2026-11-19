@@ -65,6 +65,21 @@ inline const std::vector<FloatDef>& floats()
         { "macro.space", "Space", 0.f, 1.f, 0.f, 1.f },
         { "macro.grit", "Grit", 0.f, 1.f, 0.f, 1.f },
         { "macro.rhythm", "Rhythm", 0.f, 1.f, 0.f, 1.f },
+        // ---- Session / MODULATION (v0.3)
+        { "sess.phaser.depth", "Session Phaser Depth", 0.f, 1.f, 0.7f, 1.f },
+        { "sess.phaser.mix", "Session Phaser Mix", 0.f, 1.f, 0.5f, 1.f },
+        { "sess.doubler.delay", "Session Doubler Delay", 5.f, 40.f, 18.f, 1.f },
+        { "sess.doubler.detune", "Session Doubler Detune", 0.f, 30.f, 9.f, 1.f },
+        { "sess.doubler.width", "Session Doubler Width", 0.f, 1.f, 0.8f, 1.f },
+        { "sess.stutter.length", "Session Stutter Length", 0.1f, 1.f, 0.8f, 1.f },
+        { "sess.stutter.mix", "Session Stutter Mix", 0.f, 1.f, 1.f, 1.f },
+        { "sess.chop.depth", "Session Chop Depth", 0.f, 1.f, 1.f, 1.f },
+        { "sess.chop.smooth", "Session Chop Smooth", 1.f, 30.f, 4.f, 0.6f },
+        { "sess.pitch.range", "Session Pitch Range", 1.f, 24.f, 12.f, 1.f },
+        { "sess.pitch.time", "Session Pitch Time", 50.f, 2000.f, 450.f, 0.5f },
+        { "sess.pitch.curve", "Session Pitch Curve", 0.f, 1.f, 0.5f, 1.f },
+        { "sess.pan.depth", "Session Auto Pan Depth", 0.f, 1.f, 0.9f, 1.f },
+        { "sess.pan.phase", "Session Auto Pan Phase", 0.f, 360.f, 0.f, 1.f },
     };
     return f;
 }
@@ -87,6 +102,14 @@ inline const std::vector<ChoiceDef>& choices()
         { "voice.mode", "Voice Mode", { "poly", "mono", "legato" }, 0 },
         { "stutter.division", "Stutter Division", { "1/1", "1/2", "1/4", "1/8", "1/16", "1/32" }, 3 },
         { "output.mode", "Output", { "softclip", "limiter", "off" }, 0 },
+        // ---- Session / MODULATION (v0.3)
+        { "sess.effect", "Session Effect", { "original", "phaser", "doubler", "stutter", "chop4", "chop8", "pitchdown", "autopan" }, 0 },
+        { "sess.behavior", "Session Behavior", { "hold", "latch" }, 0 },
+        { "sess.phaser.rate", "Session Phaser Rate", { "4/1", "2/1", "1/1", "1/2", "1/4", "1/8" }, 2 },
+        { "sess.stutter.division", "Session Stutter Division", { "1/4", "1/8", "1/16", "1/32" }, 2 },
+        { "sess.chop4.division", "Session Chop A Division", { "1/2", "1/4", "1/8", "1/16" }, 1 },
+        { "sess.chop8.division", "Session Chop B Division", { "1/2", "1/4", "1/8", "1/16" }, 2 },
+        { "sess.pan.rate", "Session Auto Pan Rate", { "1/1", "1/2", "1/4", "1/8", "1/16" }, 2 },
     };
     return c;
 }

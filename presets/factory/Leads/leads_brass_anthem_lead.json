@@ -1,0 +1,24 @@
+{
+  "name": "Leads - Brass Anthem Lead",
+  "category": "Leads",
+  "tags": [
+    "lead",
+    "cuivres",
+    "épique"
+  ],
+  "sound": {
+    "source": "factory:brass:1",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "voice.mode": "legato",
+    "glide": 40,
+    "amp.attack": 3,
+    "amp.decay": 600,
+    "amp.sustain": 0.85,
+    "amp.release": 250,
+    "sample.loop": true,
+    "reverb.mix": 0.3
+  }
+}
