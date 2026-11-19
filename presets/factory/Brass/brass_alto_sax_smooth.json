@@ -1,0 +1,23 @@
+{
+  "name": "Brass - Alto Sax Smooth",
+  "category": "Brass",
+  "tags": [
+    "saxophone",
+    "rnb",
+    "smooth"
+  ],
+  "sound": {
+    "source": "factory:sax:0",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "amp.attack": 15,
+    "amp.decay": 400,
+    "amp.sustain": 1,
+    "amp.release": 220,
+    "voice.mode": "legato",
+    "reverb.mix": 0.25,
+    "glide": 50
+  }
+}

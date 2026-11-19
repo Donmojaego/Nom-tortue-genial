@@ -20,7 +20,9 @@ int main (int argc, char** argv)
     {
         proc.loadPreset (pi);
         const auto name = proc.presets.all()[(size_t) pi].name;
-        const bool kit = proc.presets.all()[(size_t) pi].category == "Drums";
+        const auto cat = proc.presets.all()[(size_t) pi].category;
+        const bool kit = cat == "Drums";
+        const bool held = cat == "Strings" || cat == "Brass" || cat == "Winds";   // note tenue : teste la boucle de sustain
         const int total = (int) (sr * 4.0);
         juce::AudioBuffer<float> out (2, total), buf (2, block);
         out.clear();
@@ -33,6 +35,7 @@ int main (int argc, char** argv)
             for (int k = 0; k < 4; ++k)
             {
                 int on = (int) (k * sr * 0.6), off = on + (int) (sr * 0.5);
+                if (held) { if (k > 0) continue; off = (int) (sr * 3.8); }
                 if (on >= pos && on < pos + block) midi.addEvent (juce::MidiMessage::noteOn (1, notes[k], (juce::uint8) 100), on - pos);
                 if (off >= pos && off < pos + block) midi.addEvent (juce::MidiMessage::noteOff (1, notes[k]), off - pos);
             }

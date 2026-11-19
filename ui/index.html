@@ -359,7 +359,7 @@ function updateKnob(el){const p=P[el.dataset.param];const n=norm(p);el.querySele
   const v=el.querySelector(".val");if(v)v.textContent=p.f(p.v);el.setAttribute("aria-valuetext",p.f(p.v));el.setAttribute("aria-valuenow",p.v.toFixed(3))}
 
 /* =============== Banque de démonstration (synthétisée dans le navigateur) =============== */
-const CATS=[["Suitcase","Rhodes, Wurli, Clavinet"],["Piano","Feutré, acoustique, cinéma"],["Bass","Fingered, slap, upright"],["Sub","Clean, dark, cinematic"],["808","Courts, longs, glide"],["Drums","Kicks, snares, hats"],["Synth","Pads, plucks, leads, bells"],["FX","Risers, impacts, whooshes"]];
+const CATS=[["Suitcase","Rhodes, Wurli, Clavinet"],["Piano","Feutré, acoustique, cinéma"],["Strings","Violons, ensemble, pizz"],["Brass","Cuivres, trompette, saxophones"],["Winds","Flûtes"],["Mallets","Kalimba, marimba, vibraphone"],["Bass","Finger, pick, slap, upright"],["Sub","Clean, dark, cinematic"],["808","Courts, longs, glide"],["Drums","Kicks, snares, hats"],["Synth","Pads, plucks, leads, bells"],["FX","Risers, impacts, whooshes"]];
 let PRESETS=(window.TG_FACTORY||[]).map(p=>({name:p.name,category:p.category,params:p.params||{},kind:kindOf(p.sound&&p.sound.source)}));
 function kindOf(src){src=src||"";if(src.startsWith("factory-kit"))return "kit";const k=src.split(":")[1]||"ep";return k}
 let curCat="808", curPreset=Math.max(0,PRESETS.findIndex(p=>p.name==="808 - Kame Saturated Glide"));
@@ -422,7 +422,7 @@ listeners.add(()=>applyAll());
 const midiHz=n=>440*Math.pow(2,(n-69)/12);
 let monoVoice=null;
 function env(gn,t,peak,a,d,s,dur,r){gn.gain.setValueAtTime(0,t);gn.gain.linearRampToValueAtTime(peak,t+a);gn.gain.setTargetAtTime(peak*s,t+a,Math.max(.005,d/3));gn.gain.setTargetAtTime(0,t+Math.max(a,dur),Math.max(.01,r/4))}
-function play(kind,note=48,vel=1,dur=.6){
+function play(kind,note=48,vel=1,dur=.6){if(kind==="ksbass")kind="fbass";
   const a=audio(),ctx=a.ctx,t=ctx.currentTime+.005,o=a.g(0);o.connect(a.voice);
   const pv=x=>P[x].v,A_=pv("amp.attack")/1000,D_=pv("amp.decay")/1000,S_=pv("amp.sustain"),R_=pv("amp.release")/1000;
   const pitch=pv("pitch"),f=midiHz(note+pitch),vg=(1-P.velocity.v)+P.velocity.v*vel;
@@ -458,6 +458,19 @@ function play(kind,note=48,vel=1,dur=.6){
     case "pluck":{const x=osc("sawtooth",f),lpf=ctx.createBiquadFilter();lpf.type="lowpass";lpf.frequency.setValueAtTime(6000,t);lpf.frequency.exponentialRampToValueAtTime(300,t+.3);x.connect(lpf);lpf.connect(o);o.gain.setValueAtTime(vg*.4,t);o.gain.exponentialRampToValueAtTime(.001,t+.6);stopAll([x],t+.7);break}
     case "bell":{const c1=osc("sine",f*2),m1=osc("sine",f*2*3.5),mg=a.g(f*4);m1.connect(mg);mg.connect(c1.frequency);c1.connect(o);o.gain.setValueAtTime(vg*.35,t);o.gain.exponentialRampToValueAtTime(.001,t+2.2);stopAll([c1,m1],t+2.3);break}
     case "lead":{const x=osc("square",f),y=osc("sawtooth",f,8);x.connect(o);y.connect(o);env(o,t,vg*.18,A_,D_,S_,dur,R_);stopAll([x,y],t+dur+R_*3+.1);break}
+    case "strings":case "violin":case "cello":case "brass":case "trumpet":case "sax":case "flute":{
+      const ff=kind==="cello"?f/2:f,det=kind==="strings"?[-12,-5,0,6,11]:kind==="brass"?[-6,0,6]:[0];
+      const lpf=ctx.createBiquadFilter();lpf.type="lowpass";lpf.frequency.value=kind==="flute"?5000:kind==="sax"?2600:3200;lpf.connect(o);
+      const vib=osc("sine",5.2),vg2=a.g(ff*.005);vib.connect(vg2);
+      const xs=det.map(d=>{const x=osc(kind==="flute"?"sine":kind==="sax"?"square":"sawtooth",ff,d);vg2.connect(x.frequency);x.connect(lpf);return x});
+      if(kind==="sax"){const bp=ctx.createBiquadFilter();bp.type="bandpass";bp.frequency.value=1500;bp.Q.value=1.5;lpf.disconnect();lpf.connect(bp);bp.connect(o)}
+      if(kind==="brass"||kind==="trumpet"){lpf.frequency.setValueAtTime(600,t);lpf.frequency.linearRampToValueAtTime(3500,t+.08)}
+      const at=kind==="strings"?.3:kind==="violin"||kind==="cello"?.12:.04;
+      env(o,t,vg*.35/Math.sqrt(det.length),Math.max(A_,at),D_,Math.max(S_,.8),dur,Math.max(R_,.25));stopAll([vib,...xs],t+dur+R_*3+.6);break}
+    case "pizz":case "marimba":case "vibes":case "xylo":case "glock":case "kalimba":{
+      const R={pizz:[[1,1,4],[2,.4,8],[3,.2,12]],marimba:[[1,1,2.2],[3.93,.35,9]],vibes:[[1,1,.6],[4,.25,3]],xylo:[[1,1,6],[3,.5,12]],glock:[[2,1,1],[5.52,.4,3]],kalimba:[[2,1,1.4],[11.8,.2,7]]}[kind];
+      const xs=R.map(([r,am,dc])=>{const x=osc("sine",f*r),gg=a.g(0);gg.gain.setValueAtTime(vg*.4*am,t);gg.gain.exponentialRampToValueAtTime(.0001,t+4/dc);x.connect(gg);gg.connect(o);return x});
+      o.gain.setValueAtTime(1,t);stopAll(xs,t+4.5);break}
     case "riser":{const n=noise(),bp=ctx.createBiquadFilter();bp.type="bandpass";bp.Q.value=4;bp.frequency.setValueAtTime(300,t);bp.frequency.exponentialRampToValueAtTime(8000,t+1.8);n.connect(bp);bp.connect(o);o.gain.setValueAtTime(.001,t);o.gain.exponentialRampToValueAtTime(vg*.6,t+1.7);o.gain.linearRampToValueAtTime(0,t+1.95);stopAll([n],t+2);break}
     case "impact":{const x=osc("sine",90);x.frequency.exponentialRampToValueAtTime(30,t+1);x.connect(o);const n=noise();const nl=ctx.createBiquadFilter();nl.type="lowpass";nl.frequency.value=900;n.connect(nl);nl.connect(o);o.gain.setValueAtTime(vg,t);o.gain.exponentialRampToValueAtTime(.001,t+1.6);stopAll([x,n],t+1.7);break}
   }

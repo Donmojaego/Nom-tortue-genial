@@ -1,0 +1,23 @@
+{
+  "name": "Winds - Airy Flute Pad",
+  "category": "Winds",
+  "tags": [
+    "flûte",
+    "pad"
+  ],
+  "sound": {
+    "source": "factory:flute:0",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "amp.attack": 300,
+    "amp.decay": 400,
+    "amp.sustain": 1,
+    "amp.release": 1200,
+    "voice.mode": "poly",
+    "reverb.mix": 0.45,
+    "chorus.on": true,
+    "chorus.mix": 0.35
+  }
+}

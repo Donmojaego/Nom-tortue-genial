@@ -1,0 +1,23 @@
+{
+  "name": "Brass - Kame Section Stabs",
+  "category": "Brass",
+  "tags": [
+    "cuivres",
+    "stab",
+    "funk"
+  ],
+  "sound": {
+    "source": "factory:brass:1",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "amp.attack": 15,
+    "amp.decay": 260,
+    "amp.sustain": 0.2,
+    "amp.release": 160,
+    "voice.mode": "poly",
+    "reverb.mix": 0.18,
+    "transient.punch": 4
+  }
+}

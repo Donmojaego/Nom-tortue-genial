@@ -1,0 +1,25 @@
+{
+  "name": "Bass - Slap Funk Machine",
+  "category": "Bass",
+  "tags": [
+    "slap",
+    "funk"
+  ],
+  "sound": {
+    "source": "factory:ksbass:2",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "voice.mode": "mono",
+    "glide": 40,
+    "amp.attack": 2,
+    "amp.decay": 900,
+    "amp.sustain": 0.6,
+    "amp.release": 120,
+    "reverb.on": false,
+    "transient.punch": 4,
+    "eq.mid": -3,
+    "eq.high": 3
+  }
+}

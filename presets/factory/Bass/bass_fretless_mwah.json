@@ -5,7 +5,7 @@
     "fretless"
   ],
   "sound": {
-    "source": "factory:fbass:0",
+    "source": "factory:ksbass:4",
     "rootNote": -1,
     "transpose": 0
   },

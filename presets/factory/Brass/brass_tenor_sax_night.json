@@ -1,0 +1,25 @@
+{
+  "name": "Brass - Tenor Sax Night",
+  "category": "Brass",
+  "tags": [
+    "saxophone",
+    "jazz",
+    "lo-fi"
+  ],
+  "sound": {
+    "source": "factory:sax:0",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "amp.attack": 15,
+    "amp.decay": 400,
+    "amp.sustain": 1,
+    "amp.release": 220,
+    "voice.mode": "legato",
+    "reverb.mix": 0.3,
+    "pitch": -5,
+    "glide": 60,
+    "filter": 4500
+  }
+}

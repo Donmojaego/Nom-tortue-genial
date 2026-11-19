@@ -42,6 +42,8 @@ Windows : installer le paquet NuGet `Microsoft.Web.WebView2` (voir le workflow).
 
 ## État de la v0.1
 
+Sections : Suitcase, Piano, Strings (cordes), Brass (cuivres et saxophones), Winds (flûtes), Mallets (kalimba, marimba, vibraphone, xylophone, glockenspiel), Bass (basses à cordes pincées), Sub, 808, Drums, Synth, FX.
+
 Fait : moteur de lecture (RAM), transposition, mapping kit, poly/mono/legato + glide,
 ADSR, filtres LP/HP + LFO, 808 decay, transient (Attaque), rack d'effets complet avec
 stutter et delay calés sur le tempo de l'hôte, 5 macros, 32 presets d'usine,

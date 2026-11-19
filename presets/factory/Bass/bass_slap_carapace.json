@@ -6,7 +6,7 @@
     "funk"
   ],
   "sound": {
-    "source": "factory:fbass:0",
+    "source": "factory:ksbass:2",
     "rootNote": -1,
     "transpose": 0
   },

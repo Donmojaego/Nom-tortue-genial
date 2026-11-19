@@ -1,0 +1,23 @@
+{
+  "name": "Strings - Drill Staccato",
+  "category": "Strings",
+  "tags": [
+    "cordes",
+    "drill",
+    "staccato"
+  ],
+  "sound": {
+    "source": "factory:strings:0",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "amp.attack": 8,
+    "amp.decay": 180,
+    "amp.sustain": 0,
+    "amp.release": 120,
+    "voice.mode": "poly",
+    "reverb.mix": 0.2,
+    "reverb.size": 0.65
+  }
+}

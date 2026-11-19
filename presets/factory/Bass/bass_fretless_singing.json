@@ -1,0 +1,23 @@
+{
+  "name": "Bass - Fretless Singing",
+  "category": "Bass",
+  "tags": [
+    "fretless",
+    "jazz",
+    "rnb"
+  ],
+  "sound": {
+    "source": "factory:ksbass:4",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "voice.mode": "legato",
+    "glide": 180,
+    "amp.attack": 2,
+    "amp.decay": 900,
+    "amp.sustain": 0.6,
+    "amp.release": 120,
+    "reverb.on": false
+  }
+}

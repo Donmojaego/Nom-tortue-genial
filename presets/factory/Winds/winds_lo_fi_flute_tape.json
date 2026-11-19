@@ -1,0 +1,27 @@
+{
+  "name": "Winds - Lo-fi Flute Tape",
+  "category": "Winds",
+  "tags": [
+    "flûte",
+    "lo-fi"
+  ],
+  "sound": {
+    "source": "factory:flute:0",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "amp.attack": 15,
+    "amp.decay": 400,
+    "amp.sustain": 1,
+    "amp.release": 220,
+    "voice.mode": "poly",
+    "reverb.mix": 0.18,
+    "filter": 3200,
+    "lfo.rate": 0.5,
+    "lfo.depth": 0.1,
+    "drive.on": true,
+    "drive.gain": 0.2,
+    "drive.mix": 0.25
+  }
+}

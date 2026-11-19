@@ -1,0 +1,24 @@
+{
+  "name": "Bass - Studio Finger P-Bass",
+  "category": "Bass",
+  "tags": [
+    "fingered",
+    "pop",
+    "soul"
+  ],
+  "sound": {
+    "source": "factory:ksbass:0",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "voice.mode": "mono",
+    "glide": 40,
+    "amp.attack": 2,
+    "amp.decay": 900,
+    "amp.sustain": 0.6,
+    "amp.release": 120,
+    "reverb.on": false,
+    "filter": 3500
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Brass - Sax Section Funk",
+  "category": "Brass",
+  "tags": [
+    "saxophone",
+    "funk",
+    "stab"
+  ],
+  "sound": {
+    "source": "factory:sax:0",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "amp.attack": 15,
+    "amp.decay": 250,
+    "amp.sustain": 0.25,
+    "amp.release": 220,
+    "voice.mode": "poly",
+    "reverb.mix": 0.18,
+    "chorus.on": true,
+    "chorus.mix": 0.3
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "Strings - Violin Afro Hook",
+  "category": "Strings",
+  "tags": [
+    "violon",
+    "afrobeat"
+  ],
+  "sound": {
+    "source": "factory:violin:0",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "amp.attack": 40,
+    "amp.decay": 500,
+    "amp.sustain": 1,
+    "amp.release": 450,
+    "voice.mode": "poly",
+    "reverb.mix": 0.28,
+    "reverb.size": 0.65,
+    "delay.on": true,
+    "delay.time": 0.33,
+    "delay.mix": 0.15
+  }
+}

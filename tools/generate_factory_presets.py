@@ -31,10 +31,10 @@ P += [
 # --- Bass
 BASS = {"voice.mode": "mono", "glide": 40, "amp.attack": 2, "amp.decay": 900, "amp.sustain": 0.6, "amp.release": 120, "reverb.on": False}
 P += [
- preset("Bass - Capsule Finger Bass", "Bass", ["fingered", "afro", "rnb"], "factory:fbass:0", {**BASS}),
- preset("Bass - Picked Carapace", "Bass", ["picked"], "factory:fbass:0", {**BASS, "transient.punch": 5, "transient.mix": 1, "filter": 9000}),
- preset("Bass - Slap Carapace", "Bass", ["slap", "funk"], "factory:fbass:0", {**BASS, "transient.punch": 9, "transient.attack": 3, "transient.hold": 25, "eq.mid": -3, "eq.high": 4}),
- preset("Bass - Upright Lagoon", "Bass", ["upright", "jazz"], "factory:fbass:0", {**BASS, "filter": 1800, "amp.release": 300, "reverb.on": True, "reverb.mix": 0.08}),
+ preset("Bass - Capsule Finger Bass", "Bass", ["fingered", "afro", "rnb"], "factory:ksbass:0", {**BASS}),
+ preset("Bass - Picked Carapace", "Bass", ["picked"], "factory:ksbass:1", {**BASS, "transient.punch": 5, "transient.mix": 1, "filter": 9000}),
+ preset("Bass - Slap Carapace", "Bass", ["slap", "funk"], "factory:ksbass:2", {**BASS, "transient.punch": 9, "transient.attack": 3, "transient.hold": 25, "eq.mid": -3, "eq.high": 4}),
+ preset("Bass - Upright Lagoon", "Bass", ["upright", "jazz"], "factory:ksbass:3", {**BASS, "filter": 1800, "amp.release": 300, "reverb.on": True, "reverb.mix": 0.08}),
 ]
 # --- Sub
 SUB = {"voice.mode": "legato", "glide": 90, "amp.attack": 4, "amp.decay": 400, "amp.sustain": 1, "amp.release": 160, "sample.loop": True, "reverb.on": False}
@@ -82,9 +82,9 @@ P += [
  preset("Piano - Felt Bedroom", "Piano", ["feutré", "lo-fi", "pop"], "factory:felt:0", {**KEYS, "filter": 2600, "amp.release": 700, "reverb.mix": 0.25}),
  preset("Piano - Trap Bell Piano", "Piano", ["trap", "mélodie"], "factory:felt:0", {**KEYS, "eq.high": 3, "delay.on": True, "delay.time": 0.33, "delay.mix": 0.2, "reverb.mix": 0.3}),
  preset("Piano - Drill Dark Keys", "Piano", ["drill", "sombre"], "factory:felt:0", {**KEYS, "filter": 1800, "pitch": -12, "reverb.mix": 0.35, "reverb.size": 0.75, "width": 1.3}),
- preset("Bass - RnB Smooth Finger", "Bass", ["fingered", "rnb"], "factory:fbass:0", {**BASS, "filter": 2400, "glide": 70}),
- preset("Bass - Funk Pick Punch", "Bass", ["picked", "funk"], "factory:fbass:0", {**BASS, "transient.punch": 6, "transient.attack": 4, "drive.on": True, "drive.gain": 0.2, "drive.mix": 0.25}),
- preset("Bass - Fretless Lagoon", "Bass", ["fretless", "jazz"], "factory:fbass:0", {**BASS, "voice.mode": "legato", "glide": 160, "filter": 1500, "chorus.on": True, "chorus.mix": 0.2}),
+ preset("Bass - RnB Smooth Finger", "Bass", ["fingered", "rnb"], "factory:ksbass:0", {**BASS, "filter": 2400, "glide": 70}),
+ preset("Bass - Funk Pick Punch", "Bass", ["picked", "funk"], "factory:ksbass:1", {**BASS, "transient.punch": 6, "transient.attack": 4, "drive.on": True, "drive.gain": 0.2, "drive.mix": 0.25}),
+ preset("Bass - Fretless Lagoon", "Bass", ["fretless", "jazz"], "factory:ksbass:4", {**BASS, "voice.mode": "legato", "glide": 160, "filter": 1500, "chorus.on": True, "chorus.mix": 0.2}),
  preset("Sub - Afro Round Sub", "Sub", ["afrobeat", "clean"], "factory:sub:1", {**SUB, "glide": 60, "amp.release": 220}),
  preset("Sub - Wobble Shell Sub", "Sub", ["wobble"], "factory:sub:2", {**SUB, "filter": 400, "lfo.rate": 3, "lfo.depth": 0.35}),
  preset("808 - UK Drill Slide", "808", ["drill", "glide", "long"], "factory:808:1", {**B808, "808.decay": 2600, "glide": 220, "drive.on": True, "drive.gain": 0.25, "drive.mix": 0.3}),
@@ -107,9 +107,9 @@ P += [
  preset("Piano - Soft Lullaby", "Piano", ["feutré", "doux"], "factory:felt:0", {**KEYS, "amp.attack": 15, "filter": 2200, "reverb.mix": 0.4, "reverb.size": 0.7}),
  preset("Piano - Afro Highlife Keys", "Piano", ["afrobeat", "highlife"], "factory:felt:0", {**KEYS, "eq.high": 2, "delay.on": True, "delay.time": 0.33, "delay.mix": 0.12}),
  preset("Piano - Epic Octave Grand", "Piano", ["cinématique", "épique"], "factory:felt:0", {**KEYS, "pitch": -12, "amp.release": 2500, "reverb.mix": 0.5, "reverb.decay": 5, "width": 1.5}),
- preset("Bass - Motown Thump", "Bass", ["fingered", "soul"], "factory:fbass:0", {**BASS, "filter": 1200, "amp.decay": 600, "amp.sustain": 0.4}),
- preset("Bass - Slap Pop Bright", "Bass", ["slap"], "factory:fbass:0", {**BASS, "transient.punch": 10, "transient.attack": 2, "transient.hold": 20, "eq.high": 5, "eq.mid": -4}),
- preset("Bass - Upright Walking", "Bass", ["upright", "jazz"], "factory:fbass:0", {**BASS, "voice.mode": "poly", "filter": 1400, "amp.decay": 700, "amp.sustain": 0.2, "amp.release": 250}),
+ preset("Bass - Motown Thump", "Bass", ["fingered", "soul"], "factory:ksbass:0", {**BASS, "filter": 1200, "amp.decay": 600, "amp.sustain": 0.4}),
+ preset("Bass - Slap Pop Bright", "Bass", ["slap"], "factory:ksbass:2", {**BASS, "transient.punch": 10, "transient.attack": 2, "transient.hold": 20, "eq.high": 5, "eq.mid": -4}),
+ preset("Bass - Upright Walking", "Bass", ["upright", "jazz"], "factory:ksbass:3", {**BASS, "voice.mode": "poly", "filter": 1400, "amp.decay": 700, "amp.sustain": 0.2, "amp.release": 250}),
  preset("Sub - Drill Pressure Sub", "Sub", ["drill", "dark"], "factory:sub:0", {**SUB, "glide": 140, "drive.on": True, "drive.gain": 0.15, "drive.mix": 0.2}),
  preset("Sub - Pure Sine 30Hz", "Sub", ["clean", "sine"], "factory:sub:1", {**SUB, "filter": 160}),
  preset("808 - Long Cloud Trap", "808", ["long", "trap"], "factory:808:1", {**B808, "808.decay": 3800, "reverb.on": True, "reverb.mix": 0.08}),
@@ -130,9 +130,9 @@ P += [
  preset("Piano - Pop Ballad Felt", "Piano", ["pop", "ballade"], "factory:felt:0", {**KEYS, "filter": 3500, "eq.high": 2, "reverb.mix": 0.3}),
  preset("Piano - Dark Cinema Low", "Piano", ["cinématique", "sombre"], "factory:felt:0", {**KEYS, "pitch": -24, "amp.release": 3000, "reverb.mix": 0.55, "reverb.decay": 6}),
  preset("Piano - Amapiano Keys", "Piano", ["amapiano", "afro"], "factory:felt:0", {**KEYS, "eq.mid": 2, "chorus.on": True, "chorus.mix": 0.2, "delay.on": True, "delay.time": 0.33, "delay.mix": 0.15}),
- preset("Bass - Afrobeat Groove", "Bass", ["afrobeat", "fingered"], "factory:fbass:0", {**BASS, "filter": 2000, "transient.punch": 3}),
+ preset("Bass - Afrobeat Groove", "Bass", ["afrobeat", "fingered"], "factory:ksbass:0", {**BASS, "filter": 2000, "transient.punch": 3}),
  preset("Bass - Synth Pluck Bass", "Bass", ["synth", "pop"], "factory:pluck:0", {**BASS, "pitch": -24, "filter": 3000, "amp.decay": 500, "amp.sustain": 0.3}),
- preset("Bass - Fretless Mwah", "Bass", ["fretless"], "factory:fbass:0", {**BASS, "voice.mode": "legato", "glide": 220, "filter": 1100, "filter.res": 0.4}),
+ preset("Bass - Fretless Mwah", "Bass", ["fretless"], "factory:ksbass:4", {**BASS, "voice.mode": "legato", "glide": 220, "filter": 1100, "filter.res": 0.4}),
  preset("Sub - Cinematic Rumble", "Sub", ["cinématique"], "factory:sub:0", {**SUB, "pitch": -12, "amp.attack": 400, "amp.release": 2500, "reverb.on": True, "reverb.mix": 0.12}),
  preset("Sub - Grime Square Sub", "Sub", ["grime", "uk"], "factory:sub:3", {**SUB, "drive.on": True, "drive.gain": 0.35, "drive.mix": 0.4, "filter": 900}),
  preset("808 - Detroit Hard Slide", "808", ["detroit", "glide"], "factory:808:2", {**B808, "808.decay": 1500, "glide": 70, "drive.on": True, "drive.gain": 0.5, "drive.mix": 0.45}),
@@ -144,6 +144,54 @@ P += [
  preset("Synth - Chime Bell Trap", "Synth", ["bell", "trap"], "factory:bell:0", {"amp.attack": 1, "amp.decay": 1500, "amp.sustain": 0, "amp.release": 900, "pitch": 12, "delay.on": True, "delay.time": 0.33, "delay.mix": 0.22}),
  preset("Synth - Square Lead Retro", "Synth", ["lead", "retro"], "factory:lead:0", {"voice.mode": "mono", "glide": 30, "amp.sustain": 0.9, "sample.loop": True, "filter": 5000, "chorus.on": True, "chorus.mix": 0.25}),
  preset("FX - Riser Sweep Long", "FX", ["riser", "transition"], "factory:riser:0", {"filter.hp": 200, "delay.on": True, "delay.mix": 0.25, "reverb.mix": 0.4}),
+]
+
+# ===== v0.2.0 : nouvelles sections — cordes, cuivres & saxophones, flûtes, mallets, vraies basses =====
+BOW = {"amp.attack": 60, "amp.decay": 500, "amp.sustain": 1, "amp.release": 450, "voice.mode": "poly", "reverb.mix": 0.28, "reverb.size": 0.65}
+BLOW = {"amp.attack": 15, "amp.decay": 400, "amp.sustain": 1, "amp.release": 220, "voice.mode": "poly", "reverb.mix": 0.18}
+MAL = {"amp.attack": 0, "amp.decay": 4000, "amp.sustain": 1, "amp.release": 1200, "voice.mode": "poly", "reverb.mix": 0.2}
+P += [
+ # Cordes
+ preset("Strings - Lagoon Ensemble", "Strings", ["cordes", "ensemble", "cinématique"], "factory:strings:0", {**BOW, "amp.attack": 250, "width": 1.5}),
+ preset("Strings - Dark Cinema Section", "Strings", ["cordes", "sombre", "cinématique"], "factory:strings:1", {**BOW, "amp.attack": 400, "amp.release": 1500, "reverb.mix": 0.45, "reverb.decay": 4.5}),
+ preset("Strings - Drill Staccato", "Strings", ["cordes", "drill", "staccato"], "factory:strings:0", {**BOW, "amp.attack": 8, "amp.decay": 180, "amp.sustain": 0, "amp.release": 120, "reverb.mix": 0.2}),
+ preset("Strings - Solo Violin Shell", "Strings", ["violon", "solo"], "factory:violin:0", {**BOW, "amp.attack": 90, "voice.mode": "legato", "glide": 60}),
+ preset("Strings - Violin Afro Hook", "Strings", ["violon", "afrobeat"], "factory:violin:0", {**BOW, "amp.attack": 40, "delay.on": True, "delay.time": 0.33, "delay.mix": 0.15}),
+ preset("Strings - Cello Low Deep", "Strings", ["violoncelle"], "factory:cello:0", {**BOW, "amp.attack": 120, "voice.mode": "legato", "glide": 80}),
+ preset("Strings - Pizzicato Pluck", "Strings", ["pizzicato", "cordes"], "factory:pizz:0", {**MAL, "amp.release": 300, "reverb.mix": 0.22}),
+ preset("Strings - Trap Orchestra Hit", "Strings", ["cordes", "trap", "épique"], "factory:strings:0", {**BOW, "amp.attack": 5, "amp.decay": 400, "amp.sustain": 0.1, "transient.punch": 6, "reverb.mix": 0.35}),
+ # Cuivres & saxophones
+ preset("Brass - Kame Section Stabs", "Brass", ["cuivres", "stab", "funk"], "factory:brass:1", {**BLOW, "amp.decay": 260, "amp.sustain": 0.2, "amp.release": 160, "transient.punch": 4}),
+ preset("Brass - Warm Horn Section", "Brass", ["cuivres", "soul"], "factory:brass:0", {**BLOW, "amp.attack": 40, "reverb.mix": 0.25}),
+ preset("Brass - Trap Epic Brass", "Brass", ["cuivres", "trap", "épique"], "factory:brass:1", {**BLOW, "pitch": -12, "drive.on": True, "drive.gain": 0.25, "drive.mix": 0.3, "reverb.mix": 0.35}),
+ preset("Brass - Solo Trumpet", "Brass", ["trompette", "solo", "jazz"], "factory:trumpet:0", {**BLOW, "voice.mode": "legato", "glide": 40}),
+ preset("Brass - Mariachi Trumpet", "Brass", ["trompette"], "factory:trumpet:0", {**BLOW, "amp.attack": 5, "transient.punch": 3, "reverb.mix": 0.3}),
+ preset("Brass - Alto Sax Smooth", "Brass", ["saxophone", "rnb", "smooth"], "factory:sax:0", {**BLOW, "voice.mode": "legato", "glide": 50, "reverb.mix": 0.25}),
+ preset("Brass - Sax Afro Highlife", "Brass", ["saxophone", "afrobeat", "highlife"], "factory:sax:0", {**BLOW, "voice.mode": "mono", "glide": 25, "delay.on": True, "delay.time": 0.33, "delay.mix": 0.12}),
+ preset("Brass - Tenor Sax Night", "Brass", ["saxophone", "jazz", "lo-fi"], "factory:sax:0", {**BLOW, "pitch": -5, "voice.mode": "legato", "glide": 60, "filter": 4500, "reverb.mix": 0.3}),
+ preset("Brass - Sax Section Funk", "Brass", ["saxophone", "funk", "stab"], "factory:sax:0", {**BLOW, "amp.decay": 250, "amp.sustain": 0.25, "chorus.on": True, "chorus.mix": 0.3}),
+ # Flûtes
+ preset("Winds - Bamboo Flute", "Winds", ["flûte", "afro", "ambient"], "factory:flute:0", {**BLOW, "voice.mode": "legato", "glide": 45, "reverb.mix": 0.3}),
+ preset("Winds - Drill Flute Loop", "Winds", ["flûte", "drill", "trap"], "factory:flute:0", {**BLOW, "voice.mode": "mono", "glide": 30, "delay.on": True, "delay.time": 0.33, "delay.mix": 0.2, "reverb.mix": 0.3}),
+ preset("Winds - Airy Flute Pad", "Winds", ["flûte", "pad"], "factory:flute:0", {**BLOW, "amp.attack": 300, "amp.release": 1200, "chorus.on": True, "chorus.mix": 0.35, "reverb.mix": 0.45}),
+ preset("Winds - Lo-fi Flute Tape", "Winds", ["flûte", "lo-fi"], "factory:flute:0", {**BLOW, "filter": 3200, "lfo.rate": 0.5, "lfo.depth": 0.1, "drive.on": True, "drive.gain": 0.2, "drive.mix": 0.25}),
+ # Mallets
+ preset("Mallets - Kalimba Shell", "Mallets", ["kalimba", "afro"], "factory:kalimba:0", {**MAL, "amp.release": 900}),
+ preset("Mallets - Kalimba Dream Delay", "Mallets", ["kalimba", "ambient"], "factory:kalimba:0", {**MAL, "delay.on": True, "delay.time": 0.33, "delay.mix": 0.25, "reverb.mix": 0.35}),
+ preset("Mallets - Marimba Wood", "Mallets", ["marimba"], "factory:marimba:0", {**MAL, "amp.release": 500}),
+ preset("Mallets - Marimba Afro Pop", "Mallets", ["marimba", "afrobeat", "amapiano"], "factory:marimba:0", {**MAL, "amp.release": 400, "delay.on": True, "delay.time": 0.33, "delay.mix": 0.12}),
+ preset("Mallets - Vibraphone Jazz", "Mallets", ["vibraphone", "jazz"], "factory:vibes:0", {**MAL, "amp.release": 1600, "reverb.mix": 0.25}),
+ preset("Mallets - Vibraphone Motor", "Mallets", ["vibraphone", "tremolo"], "factory:vibes:1", {**MAL, "amp.release": 1600, "reverb.mix": 0.3}),
+ preset("Mallets - Xylophone Bright", "Mallets", ["xylophone"], "factory:xylo:0", {**MAL, "amp.release": 300}),
+ preset("Mallets - Glockenspiel Toy", "Mallets", ["glockenspiel", "lo-fi"], "factory:glock:0", {**MAL, "amp.release": 1400, "reverb.mix": 0.3}),
+ preset("Mallets - Trap Glock Hook", "Mallets", ["glockenspiel", "trap"], "factory:glock:0", {**MAL, "delay.on": True, "delay.time": 0.33, "delay.mix": 0.22, "reverb.mix": 0.3}),
+ # Vraies basses (corde pincée)
+ preset("Bass - Studio Finger P-Bass", "Bass", ["fingered", "pop", "soul"], "factory:ksbass:0", {**BASS, "filter": 3500}),
+ preset("Bass - Picked Rock Bass", "Bass", ["picked", "rock"], "factory:ksbass:1", {**BASS, "drive.on": True, "drive.gain": 0.2, "drive.mix": 0.25}),
+ preset("Bass - Slap Funk Machine", "Bass", ["slap", "funk"], "factory:ksbass:2", {**BASS, "transient.punch": 4, "eq.mid": -3, "eq.high": 3}),
+ preset("Bass - Jazz Upright Club", "Bass", ["upright", "jazz"], "factory:ksbass:3", {**BASS, "voice.mode": "poly", "reverb.on": True, "reverb.mix": 0.12}),
+ preset("Bass - Fretless Singing", "Bass", ["fretless", "jazz", "rnb"], "factory:ksbass:4", {**BASS, "voice.mode": "legato", "glide": 180}),
+ preset("Bass - Afro Highlife Bass", "Bass", ["afrobeat", "highlife", "fingered"], "factory:ksbass:0", {**BASS, "filter": 2600, "eq.low": 2}),
 ]
 
 def slug(s):

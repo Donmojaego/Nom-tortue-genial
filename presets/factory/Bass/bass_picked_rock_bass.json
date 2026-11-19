@@ -1,0 +1,25 @@
+{
+  "name": "Bass - Picked Rock Bass",
+  "category": "Bass",
+  "tags": [
+    "picked",
+    "rock"
+  ],
+  "sound": {
+    "source": "factory:ksbass:1",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "voice.mode": "mono",
+    "glide": 40,
+    "amp.attack": 2,
+    "amp.decay": 900,
+    "amp.sustain": 0.6,
+    "amp.release": 120,
+    "reverb.on": false,
+    "drive.on": true,
+    "drive.gain": 0.2,
+    "drive.mix": 0.25
+  }
+}

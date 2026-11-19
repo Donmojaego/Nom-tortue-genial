@@ -1,0 +1,23 @@
+{
+  "name": "Brass - Solo Trumpet",
+  "category": "Brass",
+  "tags": [
+    "trompette",
+    "solo",
+    "jazz"
+  ],
+  "sound": {
+    "source": "factory:trumpet:0",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "amp.attack": 15,
+    "amp.decay": 400,
+    "amp.sustain": 1,
+    "amp.release": 220,
+    "voice.mode": "legato",
+    "reverb.mix": 0.18,
+    "glide": 40
+  }
+}

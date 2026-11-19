@@ -6,7 +6,7 @@
     "fingered"
   ],
   "sound": {
-    "source": "factory:fbass:0",
+    "source": "factory:ksbass:0",
     "rootNote": -1,
     "transpose": 0
   },

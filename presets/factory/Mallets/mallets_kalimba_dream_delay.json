@@ -1,0 +1,24 @@
+{
+  "name": "Mallets - Kalimba Dream Delay",
+  "category": "Mallets",
+  "tags": [
+    "kalimba",
+    "ambient"
+  ],
+  "sound": {
+    "source": "factory:kalimba:0",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "amp.attack": 0,
+    "amp.decay": 4000,
+    "amp.sustain": 1,
+    "amp.release": 1200,
+    "voice.mode": "poly",
+    "reverb.mix": 0.35,
+    "delay.on": true,
+    "delay.time": 0.33,
+    "delay.mix": 0.25
+  }
+}

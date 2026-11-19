@@ -176,11 +176,12 @@ void SampleEngine::renderVoice (Voice& v, float* L, float* R, int n, const Voice
     const float* dl = a.getReadPointer (0);
     const float* dr = a.getNumChannels() > 1 ? a.getReadPointer (1) : dl;
 
-    const double s0 = juce::jlimit (0.0, (double) len - 2, (double) len * p.start);
-    const double s1 = juce::jlimit (s0 + 1.0, (double) len, (double) len * p.end);
+    const bool sustainLoop = v.sound->loopStart >= 0 && v.sound->loopEnd > v.sound->loopStart + 64 && ! p.reverse;
+    const double s0 = sustainLoop ? (double) v.sound->loopStart : juce::jlimit (0.0, (double) len - 2, (double) len * p.start);
+    const double s1 = sustainLoop ? (double) v.sound->loopEnd : juce::jlimit (s0 + 1.0, (double) len, (double) len * p.end);
     const double loopLen = s1 - s0;
-    const double xf = loopLen * p.crossfade * 0.25;
-    const bool loop = p.loop && ! v.oneShot;
+    const double xf = loopLen * juce::jmax (sustainLoop ? 0.6f : 0.f, p.crossfade) * 0.25;
+    const bool loop = (p.loop || sustainLoop) && ! v.oneShot;
 
     const double glideCoef = p.glideMs > 0.5f ? 1.0 - std::exp (-1.0 / (p.glideMs * 0.001 * sr / 3.0)) : 1.0;
     const float velGain = 0.5f * ((1.f - p.velocitySens) + p.velocitySens * v.vel);   // -6 dB de marge par voix

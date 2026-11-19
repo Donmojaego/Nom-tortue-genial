@@ -1,0 +1,20 @@
+{
+  "name": "Mallets - Xylophone Bright",
+  "category": "Mallets",
+  "tags": [
+    "xylophone"
+  ],
+  "sound": {
+    "source": "factory:xylo:0",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "amp.attack": 0,
+    "amp.decay": 4000,
+    "amp.sustain": 1,
+    "amp.release": 300,
+    "voice.mode": "poly",
+    "reverb.mix": 0.2
+  }
+}

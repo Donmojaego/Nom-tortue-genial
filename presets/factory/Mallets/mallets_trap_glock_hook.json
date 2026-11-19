@@ -1,0 +1,24 @@
+{
+  "name": "Mallets - Trap Glock Hook",
+  "category": "Mallets",
+  "tags": [
+    "glockenspiel",
+    "trap"
+  ],
+  "sound": {
+    "source": "factory:glock:0",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "amp.attack": 0,
+    "amp.decay": 4000,
+    "amp.sustain": 1,
+    "amp.release": 1200,
+    "voice.mode": "poly",
+    "reverb.mix": 0.3,
+    "delay.on": true,
+    "delay.time": 0.33,
+    "delay.mix": 0.22
+  }
+}

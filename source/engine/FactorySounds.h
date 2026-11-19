@@ -13,6 +13,7 @@ struct SoundData
     int rootNote = 60;                // note MIDI d'origine
     bool loopable = false;            // son tenu (pad, sub…) : boucle possible
     bool is808 = false;
+    int loopStart = -1, loopEnd = -1; // boucle de sustain (instruments tenus : cordes, cuivres…)
     juce::String name;
 };
 
@@ -20,7 +21,9 @@ using SoundPtr = std::shared_ptr<const SoundData>;
 
 // Sons de démonstration fabriqués par synthèse au moment du chargement.
 // kind : "kick", "snare", "clap", "hat", "808", "sub", "ep", "wurli", "clav",
-//        "felt", "fbass", "pad", "pluck", "bell", "lead", "riser", "impact"
+//        "felt", "fbass", "pad", "pluck", "bell", "lead", "riser", "impact",
+//        "strings", "violin", "cello", "pizz", "brass", "trumpet", "sax", "flute",
+//        "marimba", "vibes", "xylo", "glock", "kalimba", "ksbass" (variantes 0 finger, 1 pick, 2 slap, 3 upright, 4 fretless)
 namespace factory
 {
     SoundPtr render (const juce::String& kind, double sampleRate = 48000.0, int variant = 0);

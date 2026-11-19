@@ -1,0 +1,24 @@
+{
+  "name": "Strings - Trap Orchestra Hit",
+  "category": "Strings",
+  "tags": [
+    "cordes",
+    "trap",
+    "épique"
+  ],
+  "sound": {
+    "source": "factory:strings:0",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "amp.attack": 5,
+    "amp.decay": 400,
+    "amp.sustain": 0.1,
+    "amp.release": 450,
+    "voice.mode": "poly",
+    "reverb.mix": 0.35,
+    "reverb.size": 0.65,
+    "transient.punch": 6
+  }
+}

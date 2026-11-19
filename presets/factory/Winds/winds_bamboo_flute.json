@@ -1,0 +1,23 @@
+{
+  "name": "Winds - Bamboo Flute",
+  "category": "Winds",
+  "tags": [
+    "flûte",
+    "afro",
+    "ambient"
+  ],
+  "sound": {
+    "source": "factory:flute:0",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "amp.attack": 15,
+    "amp.decay": 400,
+    "amp.sustain": 1,
+    "amp.release": 220,
+    "voice.mode": "legato",
+    "reverb.mix": 0.3,
+    "glide": 45
+  }
+}

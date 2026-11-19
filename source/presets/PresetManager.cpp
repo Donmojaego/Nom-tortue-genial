@@ -58,7 +58,7 @@ void PresetManager::scan()
             for (auto& f : dir.findChildFiles (juce::File::findFiles, true, "*.json"))
                 addFromJson (f.loadFileAsString(), f);
 
-    static const juce::StringArray order { "Suitcase", "Piano", "Bass", "Sub", "808", "Drums", "Synth", "FX" };
+    static const juce::StringArray order { "Suitcase", "Piano", "Strings", "Brass", "Winds", "Mallets", "Bass", "Sub", "808", "Drums", "Synth", "FX" };
     std::stable_sort (presets.begin(), presets.end(), [] (const Preset& a, const Preset& b)
     {
         auto ia = order.indexOf (a.category), ib = order.indexOf (b.category);

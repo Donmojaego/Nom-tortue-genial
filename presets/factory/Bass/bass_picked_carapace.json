@@ -5,7 +5,7 @@
     "picked"
   ],
   "sound": {
-    "source": "factory:fbass:0",
+    "source": "factory:ksbass:1",
     "rootNote": -1,
     "transpose": 0
   },

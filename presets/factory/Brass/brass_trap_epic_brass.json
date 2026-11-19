@@ -1,0 +1,26 @@
+{
+  "name": "Brass - Trap Epic Brass",
+  "category": "Brass",
+  "tags": [
+    "cuivres",
+    "trap",
+    "épique"
+  ],
+  "sound": {
+    "source": "factory:brass:1",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "amp.attack": 15,
+    "amp.decay": 400,
+    "amp.sustain": 1,
+    "amp.release": 220,
+    "voice.mode": "poly",
+    "reverb.mix": 0.35,
+    "pitch": -12,
+    "drive.on": true,
+    "drive.gain": 0.25,
+    "drive.mix": 0.3
+  }
+}

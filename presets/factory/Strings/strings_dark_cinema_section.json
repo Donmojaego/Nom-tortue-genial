@@ -1,0 +1,24 @@
+{
+  "name": "Strings - Dark Cinema Section",
+  "category": "Strings",
+  "tags": [
+    "cordes",
+    "sombre",
+    "cinématique"
+  ],
+  "sound": {
+    "source": "factory:strings:1",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "amp.attack": 400,
+    "amp.decay": 500,
+    "amp.sustain": 1,
+    "amp.release": 1500,
+    "voice.mode": "poly",
+    "reverb.mix": 0.45,
+    "reverb.size": 0.65,
+    "reverb.decay": 4.5
+  }
+}
