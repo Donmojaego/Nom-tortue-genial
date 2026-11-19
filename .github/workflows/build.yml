@@ -166,3 +166,20 @@ jobs:
           name: Kamehameha-macOS-${{ steps.v.outputs.version }}
           path: Kamehameha-macOS-*.dmg
 
+
+  livraison:
+    name: Fichiers livrés (branche kamehameha-sorties)
+    needs: [ windows, macos ]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with: { path: out }
+      - name: Envoi dans la branche kamehameha-sorties
+        run: |
+          mkdir sorties && find out -type f \( -name '*.exe' -o -name '*.zip' -o -name '*.dmg' -o -name 'RAPPORT-TESTS.md' \) -exec cp {} sorties/ \;
+          ls -la sorties
+          cd sorties
+          git init -q -b kamehameha-sorties
+          git config user.name "github-actions"; git config user.email "actions@github.com"
+          git add -A && git commit -qm "Kamehameha : fichiers compilés (${GITHUB_SHA::7})"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" kamehameha-sorties
