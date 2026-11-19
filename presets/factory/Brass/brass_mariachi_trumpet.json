@@ -17,5 +17,6 @@
     "voice.mode": "poly",
     "reverb.mix": 0.3,
     "transient.punch": 3
-  }
+  },
+  "group": "Trompettes"
 }

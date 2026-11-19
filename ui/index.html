@@ -320,10 +320,12 @@ def("sample.start","Start",0,1,0,fmtPos); def("sample.end","End",0,1,1,fmtPos); 
 def("transient.punch","Punch",-12,12,0,fmt.db); def("transient.attack","Attack",.1,50,12,fmt.ms,.5); def("transient.hold","Hold",0,200,80,fmt.ms,.6); def("transient.sustain","Sustain",-12,12,0,fmt.db); def("transient.mix","Mix",0,1,1,fmt.pct);
 def("glide","Glide",0,1000,120,fmt.ms,.4); def("808.decay","808 Decay",50,4000,1200,fmt.ms,.4); def("velocity","Vélocité",0,1,1,fmt.pct);
 def("macro.movement","Movement",0,1,0,fmt.pct); def("macro.space","Space",0,1,0,fmt.pct); def("macro.grit","Grit",0,1,0,fmt.pct); def("macro.rhythm","Rhythm",0,1,0,fmt.pct);
-const TOGGLE_DEFAULTS={ "eq.on":true,"drive.on":false,"chorus.on":false,"flanger.on":false,"stutter.on":false,"delay.on":false,"reverb.on":true,"sample.loop":false,"sample.reverse":false,"tortue.power":false };
+const TOGGLE_DEFAULTS={ "rotary.on":false,"eq.on":true,"drive.on":false,"chorus.on":false,"flanger.on":false,"stutter.on":false,"delay.on":false,"reverb.on":true,"sample.loop":false,"sample.reverse":false,"tortue.power":false };
 const toggles={...TOGGLE_DEFAULTS};
 // paramètres à crans (choix) affichés comme des potards : valeur = index
 function defStep(id,label,labels,d){def(id,label,0,labels.length-1,d,v=>labels[Math.round(v)]);P[id].step=1;P[id].labels=labels}
+def("rotary.mix","Mix",0,1,1,fmt.pct); def("strum","Strum",0,120,0,v=>Math.round(v)+" ms",.6);
+defStep("rotary.speed","Vitesse",["Lente","Rapide"],0);
 defStep("sess.effect","Effet",["Original","Phaser","Doubler","Stutter","Chop 1/4","Chop 1/8","Pitch Down","Auto Pan"],0);
 defStep("sess.behavior","Comportement",["Maintenir","Verrouiller"],0);
 defStep("sess.phaser.rate","Rate",["4/1","2/1","1/1","1/2","1/4","1/8"],2);
@@ -383,8 +385,8 @@ function updateKnob(el){const p=P[el.dataset.param];const n=norm(p);el.querySele
   const v=el.querySelector(".val");if(v)v.textContent=p.f(p.v);el.setAttribute("aria-valuetext",p.f(p.v));el.setAttribute("aria-valuenow",p.v.toFixed(3))}
 
 /* =============== Banque de démonstration (synthétisée dans le navigateur) =============== */
-const CATS=[["Suitcase","Rhodes, Wurli, Clavinet"],["Piano","Feutré, acoustique, cinéma"],["Strings","Violons, ensemble, pizz"],["Brass","Cuivres, trompette, saxophones"],["Winds","Flûtes"],["Mallets","Kalimba, marimba, vibraphone"],["Leads","Leads mélodiques"],["Pads","Nappes et textures"],["Bass","Finger, pick, slap, upright"],["Sub","Clean, dark, cinematic"],["808","Courts, longs, glide"],["Drums","Kicks, snares, hats"],["Synth","Plucks, bells, synthés"],["FX","Risers, impacts, whooshes"],["Divers","Sons de banques sans catégorie"]];
-let PRESETS=(window.TG_FACTORY||[]).map(p=>({name:p.name,category:p.category,params:p.params||{},kind:kindOf(p.sound&&p.sound.source)}));
+const CATS=[["Suitcase","Rhodes, Wurli, Clavinet"],["Piano","Feutré, acoustique, cinéma"],["Organ","Orgues : Hammond, tuyaux, transistor"],["Chords","Harpe, banjo, clavecin, ukulélés"],["Strings","Violons, ensemble, pizz"],["Brass","Cuivres, trompette, saxophones"],["Winds","Flûtes, anches, accordéon, harmonica"],["Mallets","Percussions mélodiques : xylophone, vibraphone…"],["Leads","Leads mélodiques"],["Pads","Nappes et textures"],["Bass","Finger, pick, slap, upright"],["Sub","Clean, dark, cinematic"],["808","Courts, longs, glide"],["Drums","Kicks, snares, hats"],["Synth","Plucks, bells, synthés"],["FX","Risers, impacts, whooshes"],["Divers","Sons de banques sans catégorie"]];
+let PRESETS=(window.TG_FACTORY||[]).map(p=>({name:p.name,category:p.category,group:p.group||"",tags:(p.tags||[]).join(","),params:p.params||{},kind:kindOf(p.sound&&p.sound.source),variant:+(((p.sound&&p.sound.source)||"").split(":")[2]||0)}));
 function kindOf(src){src=src||"";if(src.startsWith("factory-kit"))return "kit";const k=src.split(":")[1]||"ep";return k}
 let curCat="808", curPreset=Math.max(0,PRESETS.findIndex(p=>p.name==="808 - Kame Saturated Glide"));
 let overview=null, liveWave=null, liveAt=0, hostInfo={};
@@ -450,7 +452,10 @@ listeners.add(id=>{if(id==="sess.effect"&&!NATIVE&&previewMomentary<0)setSession
 const midiHz=n=>440*Math.pow(2,(n-69)/12);
 let monoVoice=null;
 function env(gn,t,peak,a,d,s,dur,r){gn.gain.setValueAtTime(0,t);gn.gain.linearRampToValueAtTime(peak,t+a);gn.gain.setTargetAtTime(peak*s,t+a,Math.max(.005,d/3));gn.gain.setTargetAtTime(0,t+Math.max(a,dur),Math.max(.01,r/4))}
-function play(kind,note=48,vel=1,dur=.6){if(kind==="ksbass")kind="fbass";
+const PREVIEW_ALIAS={kspluck:"pizz",softlead:"flute",softpad:"pad",hardpad:"pad",atmopad:"pad",clarinet:"sax",bassoon:"sax",accordion:"sax",harmonica:"sax",
+  recorder:"flute",panflute:"flute",transistor:"lead",trombone:"brass",tuba:"brass",horn:"brass",flugel:"brass",cornet:"trumpet",euphonium:"brass",mutedtpt:"sax",
+  hammond:"organ",pipe:"organ",rhombus:"riser"};
+function play(kind,note=48,vel=1,dur=.6){if(kind==="ksbass")kind="fbass";if(PREVIEW_ALIAS[kind])kind=PREVIEW_ALIAS[kind];
   const a=audio(),ctx=a.ctx,t=ctx.currentTime+.005,o=a.g(0);o.connect(a.voice);
   const pv=x=>P[x].v,A_=pv("amp.attack")/1000,D_=pv("amp.decay")/1000,S_=pv("amp.sustain"),R_=pv("amp.release")/1000;
   const pitch=pv("pitch"),f=midiHz(note+pitch),vg=(1-P.velocity.v)+P.velocity.v*vel;
@@ -499,6 +504,8 @@ function play(kind,note=48,vel=1,dur=.6){if(kind==="ksbass")kind="fbass";
       const R={pizz:[[1,1,4],[2,.4,8],[3,.2,12]],marimba:[[1,1,2.2],[3.93,.35,9]],vibes:[[1,1,.6],[4,.25,3]],xylo:[[1,1,6],[3,.5,12]],glock:[[2,1,1],[5.52,.4,3]],kalimba:[[2,1,1.4],[11.8,.2,7]]}[kind];
       const xs=R.map(([r,am,dc])=>{const x=osc("sine",f*r),gg=a.g(0);gg.gain.setValueAtTime(vg*.4*am,t);gg.gain.exponentialRampToValueAtTime(.0001,t+4/dc);x.connect(gg);gg.connect(o);return x});
       o.gain.setValueAtTime(1,t);stopAll(xs,t+4.5);break}
+    case "organ":{const xs=[[1,.8],[2,.6],[3,.4],[4,.3]].map(([h,am])=>{const x=osc("sine",f*h),gg=a.g(am*.2);x.connect(gg);gg.connect(o);return x});
+      env(o,t,vg,.005,.1,1,dur,.08);stopAll(xs,t+dur+.5);break}
     case "riser":{const n=noise(),bp=ctx.createBiquadFilter();bp.type="bandpass";bp.Q.value=4;bp.frequency.setValueAtTime(300,t);bp.frequency.exponentialRampToValueAtTime(8000,t+1.8);n.connect(bp);bp.connect(o);o.gain.setValueAtTime(.001,t);o.gain.exponentialRampToValueAtTime(vg*.6,t+1.7);o.gain.linearRampToValueAtTime(0,t+1.95);stopAll([n],t+2);break}
     case "impact":{const x=osc("sine",90);x.frequency.exponentialRampToValueAtTime(30,t+1);x.connect(o);const n=noise();const nl=ctx.createBiquadFilter();nl.type="lowpass";nl.frequency.value=900;n.connect(nl);nl.connect(o);o.gain.setValueAtTime(vg,t);o.gain.exponentialRampToValueAtTime(.001,t+1.6);stopAll([x,n],t+1.7);break}
   }
@@ -571,11 +578,30 @@ function abs(el,css){el.style.position="absolute";Object.assign(el.style,css);re
 function toggleBtn(key,label,cls="btn"){const b=btn(label,cls,{"aria-pressed":String(!!toggles[key]),"data-toggle":key});b.onclick=()=>setToggle(key,!toggles[key]);return b}
 
 // Studio
+const GROUP_ORDER=["Flûtes","Bois à anche","Anches libres","Autres vents","Trompettes","Cors & bugles","Trombones & tubas","Sections","Saxophones",
+ "Hammond","Orgue à tuyaux","Orgue transistor","Harpe","Banjo","Clavecin","Ukulélés","Xylophone","Vibraphone","Marimba","Kalimba","Glockenspiel"];
+function groupRank(g){if(!g)return 999;const i=GROUP_ORDER.indexOf(g);return i<0?500:i}
+// synonymes français / anglais pour la recherche
+const SYNONYMS=[["orgue","organ"],["cuivres","cuivre","brass"],["percussions mélodiques","percussion mélodique","mallets","mallet"],
+ ["vents","bois","winds","woodwinds","woodwind"],["anche","anches","reed"],["flûte","flute"],["harpe","harp"],["clavecin","harpsichord"],
+ ["ukulélé","ukulele","uke"],["accordéon","accordion"],["harmonica","harp blues"],["rhombe","rhombus","bullroarer"],["basson","bassoon"],
+ ["clarinette","clarinet"],["trompette","trumpet"],["sourdine","mute","muted"],["cor","horn"],["bugle","flugelhorn","flugel"],["trombone"],["tuba"],
+ ["euphonium"],["cornet"],["saxophone","sax"],["accords","chords","chord"],["nappe","pad","pads"],["lead","leads","solo"],
+ ["cordes","strings","violon","violin"],["basse","bass"],["batterie","drums","kit"],["piano","keys"],["tuyaux","pipe"],["xylophone","xylo"],
+ ["vibraphone","vibes"],["doux","soft"],["mordant","hard"],["atmosphérique","atmospheric","ambient"]];
+function normTxt(t){return t.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"")}
+function expandSearch(q){const nq=normTxt(q);const out=new Set([nq]);SYNONYMS.forEach(g=>{if(g.some(w=>normTxt(w)===nq||normTxt(w).startsWith(nq)&&nq.length>=4))g.forEach(w=>out.add(normTxt(w)))});return [...out]}
+function matchSearch(p,terms){const hay=normTxt([p.name,p.category,p.group||"",p.tags||""].join(" "));const words=hay.split(/[^a-z0-9/]+/);return terms.some(t=>t.length<=3?words.includes(t):hay.includes(t))}
 function buildStudio(){
   const cats=$("#cats");cats.innerHTML="";CATS.filter(([c])=>c!=="Divers"||PRESETS.some(p=>p.category==="Divers")).forEach(([c,sub])=>{const r=document.createElement("div");r.className="row"+(c===curCat?" sel":"");r.tabIndex=0;r.innerHTML=`<svg width="16" height="14" viewBox="0 0 24 20" fill="var(--studio)"><path d="M2 2h7l2 3h11v13H2z"/></svg>${c}<span class="chev">›</span>`;
     r.title=sub;r.onclick=()=>{curCat=c;store.set("category",c);buildStudio()};r.onkeydown=e=>{if(e.key==="Enter")r.click()};cats.appendChild(r)});
-  const q=($("#search").value||"").toLowerCase();const pl=$("#presets");pl.innerHTML="";
-  PRESETS.forEach((p,i)=>{if(q?!(p.name+" "+(p.tags||"")).toLowerCase().includes(q):p.category!==curCat)return;const r=document.createElement("div");r.className="row"+(i===curPreset?" sel":"");r.tabIndex=0;r.textContent=p.name.includes(" - ")?p.name.split(" - ").slice(1).join(" - "):p.name;
+  const q=($("#search").value||"").toLowerCase().trim();const pl=$("#presets");pl.innerHTML="";
+  const terms=q?expandSearch(q):null;
+  let lastGroup=null;
+  const order=PRESETS.map((p,i)=>i).filter(i=>{const p=PRESETS[i];return terms?matchSearch(p,terms):p.category===curCat});
+  if(!terms)order.sort((a,b)=>groupRank(PRESETS[a].group)-groupRank(PRESETS[b].group)||a-b);
+  order.forEach(i=>{const p=PRESETS[i];
+    if(!terms&&p.group&&p.group!==lastGroup){lastGroup=p.group;const h=document.createElement("div");h.className="lbl";h.style.cssText="padding:8px 12px 2px;font-size:10.5px;color:var(--accent);opacity:.9";h.textContent=p.group;pl.appendChild(h)}const r=document.createElement("div");r.className="row"+(i===curPreset?" sel":"");r.tabIndex=0;r.textContent=p.name.includes(" - ")?p.name.split(" - ").slice(1).join(" - "):p.name;
     r.onclick=()=>{selectPreset(i);playPreset(previewNote())};r.onkeydown=e=>{if(e.key==="Enter")r.click()};pl.appendChild(r)});
   if(!pl.children.length)pl.innerHTML=`<div class="row" style="opacity:.6">Aucun son trouvé</div>`;
 }
@@ -694,7 +720,7 @@ function buildCarapace(){
 }
 // Effets
 const FX=[["eq","EQ",["eq.low","eq.mid","eq.high"]],["drive","Drive",["drive.gain","drive.tone","drive.mix"]],["chorus","Chorus",["chorus.rate","chorus.depth","chorus.mix"]],
-  ["flanger","Flanger",["flanger.rate","flanger.feedback","flanger.mix"]],["stutter","Stutter",["stutter.depth","stutter.mix"]],["delay","Delay",["delay.time","delay.feedback","delay.mix"]],["reverb","Reverb",["reverb.size","reverb.decay","reverb.mix"]]];
+  ["flanger","Flanger",["flanger.rate","flanger.feedback","flanger.mix"]],["rotary","Rotary",["rotary.speed","rotary.mix"]],["stutter","Stutter",["stutter.depth","stutter.mix"]],["delay","Delay",["delay.time","delay.feedback","delay.mix"]],["reverb","Reverb",["reverb.size","reverb.decay","reverb.mix"]]];
 function buildFx(){
   const fx=$("#fx");fx.innerHTML="";const W=(1156-264-2*12)/4;
   FX.forEach(([key,name,ids],i)=>{const col=i%4,row=Math.floor(i/4);const b=document.createElement("div");b.className="box fxblock";Object.assign(b.style,{left:(col*(W+8))+"px",top:(row*222)+"px",width:W+"px",height:"212px"});
@@ -704,13 +730,11 @@ function buildFx(){
     if(key==="stutter"){const s=document.createElement("select");s.dataset.choice="stutter.division";s.setAttribute("aria-label","Division du stutter");["1/1","1/2","1/4","1/8","1/16","1/32"].forEach(d=>{const o=document.createElement("option");o.textContent=d;if(d===choice["stutter.division"])o.selected=true;s.appendChild(o)});
       s.onchange=()=>setChoice("stutter.division",s.value);s.style.marginLeft="auto";h.appendChild(s)}
     b.appendChild(h);const kw=(W-24)/ids.length;ids.forEach((id,j)=>place(b,knob(id,54,id.endsWith(".mix")?{label:"Mix"}:{}),12+j*kw+(kw-70)/2,64));fx.appendChild(b)});
-  const g=document.createElement("div");g.className="box fxblock";Object.assign(g.style,{left:3*(W+8)+"px",top:"222px",width:W+"px",height:"212px"});
-  g.innerHTML=`<div class="lbl" style="font-size:14px">Tempo hôte</div><div style="display:flex;align-items:center;gap:8px;margin-top:14px"><input type="range" id="bpm" min="60" max="200" value="${bpm}" style="flex:1" aria-label="Tempo"><b id="bpmv" style="width:66px">${bpm} BPM</b></div>
-    <div style="font-size:12px;opacity:.7;margin-top:10px;line-height:1.5">Dans FL Studio, le tempo vient du projet. Ici tu peux le simuler pour tester le stutter et le delay.</div>`;fx.appendChild(g);
-  g.querySelector("#bpm").oninput=e=>{bpm=+e.target.value;g.querySelector("#bpmv").textContent=bpm+" BPM";applyAll();previewSessionApply()};
   const r=document.createElement("div");r.className="box";Object.assign(r.style,{left:0,right:0,top:"446px",height:"126px"});
   r.innerHTML=`<div class="lbl" style="position:absolute;left:20px;top:18px">Routing</div><select style="position:absolute;left:100px;top:13px" aria-label="Routing"><option>Série</option><option>Parallèle</option></select>
+  <div style="position:absolute;left:230px;top:12px;display:flex;align-items:center;gap:8px;font-size:12px"><span class="lbl">Tempo hôte</span><input type="range" id="bpm" min="60" max="200" value="${bpm}" style="width:160px" aria-label="Tempo"><b id="bpmv" style="width:62px">${bpm} BPM</b><span style="opacity:.6">(dans le plugin : tempo du projet)</span></div>
   <div class="chain" id="chain" style="left:20px;top:60px"></div>`;
+  r.querySelector("#bpm").oninput=e=>{bpm=+e.target.value;r.querySelector("#bpmv").textContent=bpm+" BPM";applyAll();previewSessionApply()};
   const gm=knob("fx.mix",58);gm.style.right="24px";gm.style.top="8px";r.appendChild(gm);fx.appendChild(r);refreshChain();
 }
 function refreshChain(){const c=$("#chain");if(!c)return;c.innerHTML="<b>IN</b>→"+FX.map(([k,n])=>`<b class="${toggles[k+".on"]?"":"off"}">${n}</b>`).join("→")+"→<b>OUT</b>"}
@@ -721,7 +745,7 @@ function buildPhysique(){
   const t=abs(document.createElement("div"),{left:"20px",top:"18px"});t.className="lbl";t.textContent="Voix — 808, sub et basses";v.appendChild(t);
   const modes=abs(document.createElement("div"),{left:"20px",top:"60px",display:"flex",gap:"8px"});
   [["poly","Poly"],["mono","Mono"],["legato","Legato"]].forEach(([m,l])=>{const x=btn(l,"btn",{"aria-pressed":String(choice["voice.mode"]===m),"data-choice":"voice.mode","data-value":m});x.onclick=()=>setChoice("voice.mode",m);modes.appendChild(x)});v.appendChild(modes);
-  [["glide",330],["808.decay",470],["velocity",610],["filter",750],["filter.hp",890],["filter.res",1030]].forEach(([id,x])=>place(v,knob(id,58),x,22));
+  [["glide",330],["strum",450],["808.decay",570],["velocity",690],["filter",810],["filter.hp",930],["filter.res",1050]].forEach(([id,x])=>place(v,knob(id,58),x,22));
   const hint=abs(document.createElement("div"),{left:"20px",top:"112px",fontSize:"12px",opacity:".7",width:"290px",lineHeight:"1.5"});hint.textContent="En Mono/Legato, enchaîne deux notes au clavier (Keys) pour entendre le glide de l'808.";v.appendChild(hint);
 }
 // Attaque
@@ -792,7 +816,7 @@ function applyHostParams(obj){for(const [k,v] of Object.entries(obj||{})){if(k i
   refreshToggles();refreshChoices();refreshChain();redraw()}
 let BANKS=[{name:"Banque d'usine",factory:true,count:0,folder:""}];
 function esc(t){return String(t).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]))}
-function applyHostState(st){if(!st)return;if(st.presets)PRESETS=st.presets.map(p=>({name:p.name,category:p.category,tags:p.tags,bank:p.bank,kind:p.category==="Drums"?"kit":"",params:{}}));
+function applyHostState(st){if(!st)return;if(st.presets)PRESETS=st.presets.map(p=>({name:p.name,category:p.category,tags:p.tags,bank:p.bank,group:p.group||"",kind:p.category==="Drums"?"kit":"",params:{}}));
   if(st.banks)BANKS=st.banks;if(typeof st.session==="number")setSessionActive(st.session);
   if(document.body.dataset.tab==="parametres")buildSettings();
   if(typeof st.preset==="number")curPreset=st.preset;if(st.overview)overview=st.overview;if(st.soundLength)soundLen=st.soundLength;

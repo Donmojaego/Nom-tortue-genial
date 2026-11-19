@@ -6,8 +6,8 @@ import json, os, re, shutil
 
 ROOT = os.path.join(os.path.dirname(__file__), "..", "presets", "factory")
 
-def preset(name, cat, tags, source, params, root=-1, transpose=0):
-    return {"name": name, "category": cat, "tags": tags,
+def preset(name, cat, tags, source, params, root=-1, transpose=0, group=None):
+    return {"name": name, "category": cat, "tags": tags, **({"group": group} if group else {}),
             "sound": {"source": source, "rootNote": root, "transpose": transpose},
             "params": params}
 
@@ -243,6 +243,76 @@ P += [
  preset("Pads - Glass Bell Pad", "Pads", ["pad", "bell", "ambient"], "factory:bell:0", {**PADS, "amp.attack": 600, "amp.sustain": 0.5, "sample.loop": False, "reverb.mix": 0.55, "reverb.decay": 5}),
  preset("Pads - Pulse Chop Pad", "Pads", ["pad", "rythmique"], "factory:pad:0", {**PADS, "amp.attack": 200, "stutter.on": True, "stutter.division": "1/8", "stutter.mix": 0.7}),
 ]
+
+# ===== V2 (v0.4.0) : bibliothèque étendue =====
+CHORD = {"voice.mode": "poly", "amp.attack": 0, "amp.decay": 4000, "amp.sustain": 1, "amp.release": 600, "reverb.mix": 0.18}
+ORG = {"voice.mode": "poly", "amp.attack": 4, "amp.decay": 400, "amp.sustain": 1, "amp.release": 90, "reverb.mix": 0.15}
+WIND = {"voice.mode": "legato", "glide": 45, "amp.attack": 20, "amp.decay": 400, "amp.sustain": 1, "amp.release": 200, "reverb.mix": 0.2}
+BR = {"voice.mode": "legato", "glide": 50, "amp.attack": 15, "amp.decay": 400, "amp.sustain": 1, "amp.release": 220, "reverb.mix": 0.22}
+P += [
+ # Leads
+ preset("Leads - Soft Lead", "Leads", ["lead", "doux", "soft", "mélodie", "melody"], "factory:softlead:0", {**LEAD, "glide": 60, "reverb.mix": 0.25, "delay.on": True, "delay.time": 0.33, "delay.mix": 0.12}),
+ preset("Leads - Soft Lead Airy", "Leads", ["lead", "doux", "soft", "air"], "factory:softlead:0", {**LEAD, "filter": 4000, "chorus.on": True, "chorus.mix": 0.3, "reverb.mix": 0.35}),
+ preset("Leads - Hard Lead", "Leads", ["lead", "mordant", "hard", "solo", "riff"], "factory:lead:0", {**LEAD, "amp.attack": 1, "drive.on": True, "drive.gain": 0.55, "drive.mix": 0.5, "transient.punch": 4, "eq.mid": 2}),
+ preset("Leads - Hard Lead Riff", "Leads", ["lead", "hard", "riff", "rock"], "factory:lead:0", {**LEAD, "voice.mode": "mono", "glide": 15, "drive.on": True, "drive.gain": 0.8, "drive.mix": 0.6, "filter": 9000}),
+ # Pads
+ preset("Pads - Soft Pad", "Pads", ["pad", "nappe", "doux", "soft", "chaud", "warm"], "factory:softpad:0", {**PADS, "amp.attack": 900, "filter": 3500}),
+ preset("Pads - Hard Pad", "Pads", ["pad", "nappe", "hard", "dense", "accords", "chords"], "factory:hardpad:0", {**PADS, "amp.attack": 60, "amp.release": 900, "reverb.mix": 0.25}),
+ preset("Pads - Atmospheric Pad", "Pads", ["pad", "nappe", "atmosphérique", "atmospheric", "ambient"], "factory:atmopad:0", {**PADS, "amp.attack": 1500, "amp.release": 3500, "lfo.rate": 0.12, "lfo.depth": 0.3, "chorus.on": True, "chorus.mix": 0.45, "reverb.mix": 0.55, "reverb.decay": 5.5, "width": 1.8}),
+ preset("Pads - Atmospheric Night", "Pads", ["pad", "atmosphérique", "sombre", "dark"], "factory:atmopad:0", {**PADS, "pitch": -12, "amp.attack": 2000, "filter": 1600, "lfo.rate": 0.08, "lfo.depth": 0.35, "reverb.mix": 0.6, "reverb.decay": 6}),
+ # Chords (instruments joués en accords, avec strum)
+ preset("Chords - Harpe Concert", "Chords", ["harpe", "harp", "accords"], "factory:kspluck:0", {**CHORD, "amp.release": 1500, "reverb.mix": 0.3}, group="Harpe"),
+ preset("Chords - Harpe Glissando", "Chords", ["harpe", "harp", "arpège", "strum"], "factory:kspluck:0", {**CHORD, "strum": 45, "amp.release": 1800, "reverb.mix": 0.35}, group="Harpe"),
+ preset("Chords - Banjo Bluegrass", "Chords", ["banjo", "country", "bluegrass"], "factory:kspluck:1", {**CHORD, "amp.release": 300, "reverb.mix": 0.1}, group="Banjo"),
+ preset("Chords - Banjo Strum", "Chords", ["banjo", "strum", "accords"], "factory:kspluck:1", {**CHORD, "strum": 22, "amp.release": 300, "reverb.mix": 0.12}, group="Banjo"),
+ preset("Chords - Clavecin Baroque", "Chords", ["clavecin", "harpsichord", "baroque"], "factory:kspluck:2", {**CHORD, "amp.release": 250, "reverb.mix": 0.25}, group="Clavecin"),
+ preset("Chords - Clavecin Brillant", "Chords", ["clavecin", "harpsichord"], "factory:kspluck:2", {**CHORD, "amp.release": 250, "eq.high": 3, "chorus.on": True, "chorus.mix": 0.15}, group="Clavecin"),
+ preset("Chords - Ukulélé Soprano", "Chords", ["ukulélé", "ukulele", "soprano"], "factory:kspluck:3", {**CHORD, "amp.release": 250, "reverb.mix": 0.15}, group="Ukulélés"),
+ preset("Chords - Ukulélé Soprano Strum", "Chords", ["ukulélé", "ukulele", "soprano", "strum"], "factory:kspluck:3", {**CHORD, "strum": 18, "amp.release": 250}, group="Ukulélés"),
+ preset("Chords - Ukulélé Ténor", "Chords", ["ukulélé", "ukulele", "ténor", "tenor"], "factory:kspluck:4", {**CHORD, "amp.release": 350, "reverb.mix": 0.15}, group="Ukulélés"),
+ preset("Chords - Ukulélé Ténor Strum", "Chords", ["ukulélé", "ukulele", "ténor", "tenor", "strum"], "factory:kspluck:4", {**CHORD, "strum": 25, "amp.release": 350}, group="Ukulélés"),
+ # Vents / Bois
+ preset("Winds - Flûte à bec", "Winds", ["flûte", "flute", "bec", "recorder"], "factory:recorder:0", {**WIND}, group="Flûtes"),
+ preset("Winds - Flûte traversière", "Winds", ["flûte", "flute", "traversière", "concert"], "factory:flute:0", {**WIND, "reverb.mix": 0.25}, group="Flûtes"),
+ preset("Winds - Flûte de Pan", "Winds", ["flûte", "flute", "pan", "panflute"], "factory:panflute:0", {**WIND, "reverb.mix": 0.3}, group="Flûtes"),
+ preset("Winds - Basson", "Winds", ["basson", "bassoon", "anche", "reed", "bois"], "factory:bassoon:0", {**WIND}, group="Bois à anche"),
+ preset("Winds - Clarinette", "Winds", ["clarinette", "clarinet", "anche", "reed", "bois"], "factory:clarinet:0", {**WIND}, group="Bois à anche"),
+ preset("Winds - Saxophone Alto", "Winds", ["saxophone", "sax", "alto", "anche", "reed"], "factory:sax:0", {**WIND, "glide": 50}, group="Bois à anche"),
+ preset("Winds - Saxophone Ténor", "Winds", ["saxophone", "sax", "ténor", "tenor", "anche"], "factory:sax:1", {**WIND, "glide": 60}, group="Bois à anche"),
+ preset("Winds - Saxophone Baryton", "Winds", ["saxophone", "sax", "baryton", "baritone", "anche"], "factory:sax:2", {**WIND, "glide": 60}, group="Bois à anche"),
+ preset("Winds - Accordéon Musette", "Winds", ["accordéon", "accordion", "musette", "anche libre"], "factory:accordion:0", {**WIND, "voice.mode": "poly", "amp.attack": 30}, group="Anches libres"),
+ preset("Winds - Harmonica Blues", "Winds", ["harmonica", "blues", "anche libre"], "factory:harmonica:0", {**WIND, "glide": 35, "drive.on": True, "drive.gain": 0.15, "drive.mix": 0.2}, group="Anches libres"),
+ preset("Winds - Rhombus", "Winds", ["rhombe", "rhombus", "bullroarer", "tournoyant", "ambiance"], "factory:rhombus:0", {"voice.mode": "mono", "amp.attack": 400, "amp.sustain": 1, "amp.release": 1200, "reverb.mix": 0.35}, group="Autres vents"),
+ # Cuivres / Brass
+ preset("Brass - Trompette ouverte", "Brass", ["trompette", "trumpet", "ouverte", "cuivres"], "factory:trumpet:0", {**BR}, group="Trompettes"),
+ preset("Brass - Trompette sourdine", "Brass", ["trompette", "trumpet", "sourdine", "mute", "harmon", "cuivres"], "factory:mutedtpt:0", {**BR, "reverb.mix": 0.25}, group="Trompettes"),
+ preset("Brass - Cornet", "Brass", ["cornet", "cuivres"], "factory:cornet:0", {**BR}, group="Trompettes"),
+ preset("Brass - Bugle", "Brass", ["bugle", "flugelhorn", "cuivres"], "factory:flugel:0", {**BR, "reverb.mix": 0.28}, group="Cors & bugles"),
+ preset("Brass - Cor", "Brass", ["cor", "horn", "french horn", "cuivres"], "factory:horn:0", {**BR, "amp.attack": 40, "reverb.mix": 0.3}, group="Cors & bugles"),
+ preset("Brass - Trombone", "Brass", ["trombone", "cuivres"], "factory:trombone:0", {**BR, "glide": 90}, group="Trombones & tubas"),
+ preset("Brass - Euphonium", "Brass", ["euphonium", "cuivres"], "factory:euphonium:0", {**BR}, group="Trombones & tubas"),
+ preset("Brass - Tuba", "Brass", ["tuba", "cuivres", "basse"], "factory:tuba:0", {**BR, "amp.attack": 30}, group="Trombones & tubas"),
+ # Orgues / Organ
+ preset("Organ - Hammond Rock", "Organ", ["orgue", "organ", "hammond", "rock", "leslie"], "factory:hammond:0", {**ORG, "rotary.on": True, "rotary.speed": "fast", "drive.on": True, "drive.gain": 0.3, "drive.mix": 0.35}, group="Hammond"),
+ preset("Organ - Hammond Gospel", "Organ", ["orgue", "organ", "hammond", "gospel", "leslie"], "factory:hammond:1", {**ORG, "rotary.on": True, "rotary.speed": "slow", "reverb.mix": 0.22}, group="Hammond"),
+ preset("Organ - Hammond Jazz Perc", "Organ", ["orgue", "organ", "hammond", "jazz", "percussion"], "factory:hammond:2", {**ORG, "rotary.on": True, "rotary.speed": "slow", "rotary.mix": 0.7}, group="Hammond"),
+ preset("Organ - Orgue à tuyaux Plein-jeu", "Organ", ["orgue", "organ", "tuyaux", "pipe", "église", "church"], "factory:pipe:0", {**ORG, "amp.attack": 60, "amp.release": 900, "reverb.mix": 0.55, "reverb.size": 0.95, "reverb.decay": 6}, group="Orgue à tuyaux"),
+ preset("Organ - Orgue à tuyaux Bourdons", "Organ", ["orgue", "organ", "tuyaux", "pipe", "doux"], "factory:pipe:1", {**ORG, "amp.attack": 50, "amp.release": 800, "reverb.mix": 0.5, "reverb.size": 0.9, "reverb.decay": 5}, group="Orgue à tuyaux"),
+ preset("Organ - Orgue transistor Sixties", "Organ", ["orgue", "organ", "transistor", "farfisa", "sixties"], "factory:transistor:0", {**ORG, "reverb.mix": 0.18}, group="Orgue transistor"),
+ preset("Organ - Orgue transistor Vibrato", "Organ", ["orgue", "organ", "transistor", "vibrato"], "factory:transistor:1", {**ORG, "chorus.on": True, "chorus.mix": 0.2}, group="Orgue transistor"),
+ # Percussions mélodiques / Mallets
+ preset("Mallets - Xylophone Concert", "Mallets", ["xylophone", "bois", "percussions mélodiques"], "factory:xylo:0", {**MAL, "amp.release": 200, "reverb.mix": 0.15}, group="Xylophone"),
+ preset("Mallets - Vibraphone Classique", "Mallets", ["vibraphone", "vibes", "métal", "percussions mélodiques"], "factory:vibes:0", {**MAL, "amp.release": 2500, "reverb.mix": 0.25}, group="Vibraphone"),
+]
+
+# Sous-familles des presets existants (noms inchangés)
+_GROUPS = {"flute": ("Winds", "Flûtes"), "sax": ("Brass", "Saxophones"), "trumpet": ("Brass", "Trompettes"), "brass": ("Brass", "Sections"),
+           "xylo": ("Mallets", "Xylophone"), "vibes": ("Mallets", "Vibraphone"), "marimba": ("Mallets", "Marimba"),
+           "kalimba": ("Mallets", "Kalimba"), "glock": ("Mallets", "Glockenspiel")}
+for _p in P:
+    _k = _p["sound"]["source"].split(":")[1] if _p["sound"]["source"].startswith("factory:") else ""
+    if "group" not in _p and _k in _GROUPS and _p["category"] == _GROUPS[_k][0]:
+        _p["group"] = _GROUPS[_k][1]
 
 # Les pads et leads synthé existants rejoignent leurs nouvelles catégories (noms inchangés : anciens projets OK)
 for _p in P:

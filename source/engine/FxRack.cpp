@@ -20,6 +20,7 @@ void FxRack::prepare (double sampleRate, int maxBlock)
     delay.prepare (spec);
     reverb.prepare (spec);
     dry.setSize (2, maxBlock);
+    rotLine.assign ((size_t) (sampleRate * 0.02) + 8, 0.f);
     reset();
 }
 
@@ -28,6 +29,7 @@ void FxRack::reset()
     lp.reset(); hp.reset(); chorus.reset(); flanger.reset(); delay.reset(); reverb.reset();
     for (int i = 0; i < 3; ++i) { eqL[i].reset(); eqR[i].reset(); }
     lfoPhase = 0; gateGain = 1; limGain = 1; driveLpL = driveLpR = 0;
+    std::fill (rotLine.begin(), rotLine.end(), 0.f); rotWrite = 0; rotLow = 0; hornPh = drumPh = 0;
 }
 
 static float lfoValue (int shape, double ph)
@@ -119,6 +121,42 @@ void FxRack::process (juce::AudioBuffer<float>& buf, const FxParams& p)
     {
         flanger.setRate (p.flangerRate); flanger.setDepth (0.6f); flanger.setFeedback (p.flangerFeedback); flanger.setMix (p.flangerMix * 0.5f);
         flanger.process (ctx);
+    }
+
+    // ---- Cabine rotative (Hammond) : pavillon avec effet Doppler, tambour avec modulation d'amplitude
+    if (p.rotaryOn && p.rotaryMix > 0.001f && ! rotLine.empty())
+    {
+        const double hornTarget = p.rotarySpeed == 1 ? 6.7 : 0.8, drumTarget = p.rotarySpeed == 1 ? 5.7 : 0.67;
+        const double hornAcc = 1.0 / (0.7 * sr), drumAcc = 1.0 / (3.0 * sr);   // le tambour accélère plus lentement
+        const float xo = (float) (1.0 - std::exp (-juce::MathConstants<double>::twoPi * 800.0 / sr));
+        const int size = (int) rotLine.size();
+        const double base = 0.0012 * sr, depth = 0.0006 * sr;
+        auto readAt = [&] (double d)
+        {
+            double pos = rotWrite - d; while (pos < 0) pos += size;
+            const int i0 = (int) pos % size, i1 = (i0 + 1) % size; const float fr = (float) (pos - std::floor (pos));
+            return rotLine[(size_t) i0] + fr * (rotLine[(size_t) i1] - rotLine[(size_t) i0]);
+        };
+        for (int i = 0; i < n; ++i)
+        {
+            hornHz += (hornTarget - hornHz) * hornAcc * 3.0;
+            drumHz += (drumTarget - drumHz) * drumAcc * 3.0;
+            hornPh += hornHz / sr; drumPh += drumHz / sr;
+            if (hornPh > 1) hornPh -= 1;
+            if (drumPh > 1) drumPh -= 1;
+            const float m = 0.5f * (L[i] + R[i]);
+            rotLow += xo * (m - rotLow);
+            const float high = m - rotLow;
+            rotLine[(size_t) rotWrite] = high;
+            const double hs = std::sin (hornPh * juce::MathConstants<double>::twoPi), hc = std::cos (hornPh * juce::MathConstants<double>::twoPi);
+            const double ds = std::sin (drumPh * juce::MathConstants<double>::twoPi);
+            const float hornL = readAt (base + depth * hs) * (float) (1.0 + 0.35 * hs);
+            const float hornR = readAt (base - depth * hs) * (float) (1.0 - 0.35 * hs + 0.1 * hc);
+            const float drumL = rotLow * (float) (1.0 + 0.25 * ds), drumR = rotLow * (float) (1.0 - 0.25 * ds);
+            rotWrite = (rotWrite + 1) % size;
+            L[i] += p.rotaryMix * ((hornL + drumL) - L[i]);
+            R[i] += p.rotaryMix * ((hornR + drumR) - R[i]);
+        }
     }
 
     // ---- Stutter calé sur le tempo de l'hôte

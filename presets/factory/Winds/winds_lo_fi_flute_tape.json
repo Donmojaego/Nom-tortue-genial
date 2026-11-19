@@ -23,5 +23,6 @@
     "drive.on": true,
     "drive.gain": 0.2,
     "drive.mix": 0.25
-  }
+  },
+  "group": "Flûtes"
 }

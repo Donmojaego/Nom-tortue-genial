@@ -27,6 +27,7 @@ struct VoiceParams
     int voiceMode = 0; // 0 poly, 1 mono, 2 legato
     float punchDb = 0, tAttackMs = 12, tHoldMs = 80, sustainDb = 0, tMix = 1;
     int maxVoices = 32;
+    float strumMs = 0;   // accords égrenés (harpe, banjo, ukulélé…)
 };
 
 class SampleEngine
@@ -75,5 +76,11 @@ private:
     InstrumentPtr pending, current;   // pending écrit par le thread message
     bool held[128] {};
     int lastNote = -1;
+
+    // notes d'accord retardées par le strum (file fixe, sans allocation)
+    struct Pending { int note = -1; float vel = 0; int64_t due = 0; bool released = false; };
+    std::array<Pending, 64> strumQueue {};
+    int64_t clock = 0, lastOnTime = -1000000;
+    int chordIndex = 0;
 };
 } // namespace tg

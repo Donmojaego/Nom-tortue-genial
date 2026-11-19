@@ -1,0 +1,27 @@
+{
+  "name": "Brass - Trompette sourdine",
+  "category": "Brass",
+  "tags": [
+    "trompette",
+    "trumpet",
+    "sourdine",
+    "mute",
+    "harmon",
+    "cuivres"
+  ],
+  "group": "Trompettes",
+  "sound": {
+    "source": "factory:mutedtpt:0",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "voice.mode": "legato",
+    "glide": 50,
+    "amp.attack": 15,
+    "amp.decay": 400,
+    "amp.sustain": 1,
+    "amp.release": 220,
+    "reverb.mix": 0.25
+  }
+}

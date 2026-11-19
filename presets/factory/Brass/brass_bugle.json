@@ -1,0 +1,24 @@
+{
+  "name": "Brass - Bugle",
+  "category": "Brass",
+  "tags": [
+    "bugle",
+    "flugelhorn",
+    "cuivres"
+  ],
+  "group": "Cors & bugles",
+  "sound": {
+    "source": "factory:flugel:0",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "voice.mode": "legato",
+    "glide": 50,
+    "amp.attack": 15,
+    "amp.decay": 400,
+    "amp.sustain": 1,
+    "amp.release": 220,
+    "reverb.mix": 0.28
+  }
+}

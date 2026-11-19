@@ -1,0 +1,26 @@
+{
+  "name": "Winds - Saxophone Baryton",
+  "category": "Winds",
+  "tags": [
+    "saxophone",
+    "sax",
+    "baryton",
+    "baritone",
+    "anche"
+  ],
+  "group": "Bois à anche",
+  "sound": {
+    "source": "factory:sax:2",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "voice.mode": "legato",
+    "glide": 60,
+    "amp.attack": 20,
+    "amp.decay": 400,
+    "amp.sustain": 1,
+    "amp.release": 200,
+    "reverb.mix": 0.2
+  }
+}

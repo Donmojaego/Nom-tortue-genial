@@ -20,5 +20,6 @@
     "reverb.mix": 0.3,
     "pitch": -12,
     "transient.punch": 6
-  }
+  },
+  "group": "Sections"
 }

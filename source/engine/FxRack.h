@@ -12,6 +12,7 @@ struct FxParams
     bool driveOn = false; float drive = 0.25f, driveTone = 0.6f, driveMix = 0.35f;
     bool chorusOn = false; float chorusRate = 0.8f, chorusDepth = 0.4f, chorusMix = 0.3f;
     bool flangerOn = false; float flangerRate = 0.25f, flangerFeedback = 0.5f, flangerMix = 0.3f;
+    bool rotaryOn = false; int rotarySpeed = 0; float rotaryMix = 1;
     bool stutterOn = false; int stutterDivision = 3; float stutterDepth = 0.8f, stutterMix = 0.5f;
     bool delayOn = false; float delayTime = 0, delayFeedback = 0.35f, delayMix = 0.18f;
     bool reverbOn = true; float reverbSize = 0.45f, reverbDecay = 1.6f, reverbMix = 0.12f;
@@ -39,5 +40,9 @@ private:
     juce::AudioBuffer<float> dry;
     double lfoPhase = 0, freeBeats = 0;
     float driveLpL = 0, driveLpR = 0, gateGain = 1, limGain = 1;
+    // cabine rotative (type Leslie) : pavillon (aigus) et tambour (graves)
+    std::vector<float> rotLine; int rotWrite = 0;
+    double hornPh = 0, drumPh = 0, hornHz = 0.8, drumHz = 0.7;
+    float rotLow = 0;
 };
 } // namespace tg

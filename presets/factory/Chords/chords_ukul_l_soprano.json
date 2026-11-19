@@ -1,0 +1,23 @@
+{
+  "name": "Chords - Ukulélé Soprano",
+  "category": "Chords",
+  "tags": [
+    "ukulélé",
+    "ukulele",
+    "soprano"
+  ],
+  "group": "Ukulélés",
+  "sound": {
+    "source": "factory:kspluck:3",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "voice.mode": "poly",
+    "amp.attack": 0,
+    "amp.decay": 4000,
+    "amp.sustain": 1,
+    "amp.release": 250,
+    "reverb.mix": 0.15
+  }
+}

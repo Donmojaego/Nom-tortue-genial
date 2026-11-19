@@ -1,0 +1,24 @@
+{
+  "name": "Brass - Tuba",
+  "category": "Brass",
+  "tags": [
+    "tuba",
+    "cuivres",
+    "basse"
+  ],
+  "group": "Trombones & tubas",
+  "sound": {
+    "source": "factory:tuba:0",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "voice.mode": "legato",
+    "glide": 50,
+    "amp.attack": 30,
+    "amp.decay": 400,
+    "amp.sustain": 1,
+    "amp.release": 220,
+    "reverb.mix": 0.22
+  }
+}

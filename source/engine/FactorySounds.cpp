@@ -90,7 +90,8 @@ SoundPtr bowedOrBlown (const juce::String& kind, double sr, int v)
 {
     const bool strings = kind == "strings", violin = kind == "violin", cello = kind == "cello";
     const bool brass = kind == "brass", trumpet = kind == "trumpet", sax = kind == "sax", flute = kind == "flute";
-    const int root = cello ? 48 : (violin || trumpet) ? 67 : flute ? 72 : 60;
+    // saxophones : 0 alto, 1 ténor, 2 baryton
+    const int root = cello ? 48 : (violin || trumpet) ? 67 : flute ? 72 : sax ? (v == 1 ? 55 : v == 2 ? 48 : 60) : 60;
     auto s = make (kind, sr, 4.0, root);
     auto* d = s->audio.getWritePointer (0);
     Ctx c { sr };
@@ -106,7 +107,11 @@ SoundPtr bowedOrBlown (const juce::String& kind, double sr, int v)
         vibPh[k] = c.noise() * 3.0;
     }
     Biquad f1, f2, f3, body, breathBp;
-    if (sax) { f1.bandpass (520, 2.5, sr); f2.bandpass (1480, 3.0, sr); f3.bandpass (2600, 4.0, sr); }
+    if (sax)
+    {
+        const double k = v == 1 ? 0.82 : v == 2 ? 0.66 : 1.0;   // formants plus graves pour ténor et baryton
+        f1.bandpass (520 * k, 2.5, sr); f2.bandpass (1480 * k, 3.0, sr); f3.bandpass (2600 * k, 4.0, sr);
+    }
     if (trumpet || brass) { f1.bandpass (1200, 1.2, sr); f2.bandpass (2400, 2.5, sr); }
     if (violin || cello || strings) { f1.bandpass (cello ? 300 : 480, 1.5, sr); f2.bandpass (cello ? 1100 : 2900, 2.0, sr); body.lowpass (cello ? 3500 : 6500, 0.7, sr); }
     breathBp.bandpass (flute ? f0 * 2 : 2000, flute ? 3.0 : 1.0, sr);
@@ -141,7 +146,8 @@ SoundPtr bowedOrBlown (const juce::String& kind, double sr, int v)
         else if (sax)
         {
             float raw = (float) std::tanh (x * 1.6);
-            y = f1.process (raw) * 1.0f + f2.process (raw) * 0.7f + f3.process (raw) * 0.35f + raw * 0.15f;
+            raw = lp.process (raw, coef (v == 2 ? 2600 : v == 1 ? 3800 : 6000, sr));   // ténor et baryton plus sombres
+            y = f1.process (raw) * 1.0f + f2.process (raw) * 0.7f + f3.process (raw) * 0.35f + raw * (v == 0 ? 0.15f : 0.08f);
             y += breathBp.process (n) * 0.05f;
         }
         else if (brass || trumpet)
@@ -189,8 +195,8 @@ SoundPtr modal (const juce::String& kind, double sr, int v)
     std::vector<Partial> parts;
     int root = 60; double len = 2.5, thump = 0.0;
     if (kind == "marimba") { parts = { { 1, 1, 2.2 }, { 3.93, 0.35, 9 }, { 9.24, 0.12, 25 } }; thump = 0.25; len = 2.2; }
-    else if (kind == "xylo") { parts = { { 1, 1, 6 }, { 3.0, 0.5, 12 }, { 6.0, 0.25, 22 } }; root = 72; thump = 0.15; len = 1.2; }
-    else if (kind == "vibes") { parts = { { 1, 1, 0.55 }, { 4.0, 0.25, 3.0 }, { 10.0, 0.08, 8 } }; len = 5.0; }
+    else if (kind == "xylo") { parts = { { 1, 1, 11 }, { 3.0, 0.45, 18 }, { 6.0, 0.22, 32 } }; root = 72; thump = 0.45; len = 0.8; }   // boisé, court
+    else if (kind == "vibes") { parts = { { 1, 1, 0.32 }, { 4.0, 0.3, 1.4 }, { 10.0, 0.08, 6 } }; len = 7.0; }                    // métal, long
     else if (kind == "glock") { parts = { { 1, 1, 0.9 }, { 2.76, 0.5, 2.5 }, { 5.40, 0.3, 5 }, { 8.93, 0.12, 9 } }; root = 84; len = 3.5; }
     else /* kalimba */ { parts = { { 1, 1, 1.4 }, { 5.92, 0.22, 7 }, { 16.7, 0.06, 20 } }; root = 72; thump = 0.3; len = 2.5; }
     auto s = make (kind, sr, len, root);
@@ -266,8 +272,202 @@ SoundPtr ksBass (double sr, int v)
 }
 } // namespace
 
+
+// ---------------------------------------------------------------------------
+// V2 : leads, pads, chords (cordes pincées), vents, cuivres, orgues
+// ---------------------------------------------------------------------------
+// Corde pincée générique (Karplus-Strong) : 0 harpe, 1 banjo, 2 clavecin, 3 ukulélé soprano, 4 ukulélé ténor
+SoundPtr ksPluck (double sr, int v)
+{
+    struct Tone { int root; double len, exBright, loopCut, gain, pick, bodyF, bodyQ, bodyMix, click; };
+    static const Tone tones[5] {
+        { 60, 4.5, 0.55, 3800, 0.9988, 0.30,  900, 0.9, 0.25, 0.0 },   // harpe : ronde, longue
+        { 60, 2.0, 0.95, 7000, 0.9930, 0.10,  420, 2.2, 0.55, 0.3 },   // banjo : vif, peau résonante, court
+        { 60, 3.0, 0.98, 9000, 0.9970, 0.07, 1300, 1.4, 0.35, 0.5 },   // clavecin : plectre, nasal, brillant
+        { 72, 1.8, 0.50, 2600, 0.9930, 0.25,  650, 1.6, 0.40, 0.0 },   // ukulélé soprano : nylon, aigu
+        { 64, 2.2, 0.45, 2300, 0.9950, 0.25,  480, 1.6, 0.40, 0.0 } }; // ukulélé ténor : plus grave et plus long
+    const auto& T = tones[juce::jlimit (0, 4, v)];
+    auto s = make ("pluck-" + juce::String (v), sr, T.len, T.root);
+    auto* d = s->audio.getWritePointer (0);
+    const double f0 = mtof (T.root);
+    const double aLoop = 1.0 - std::exp (-twoPi * T.loopCut / sr);
+    const int N = juce::jmax (2, (int) std::round (sr / f0 - (1.0 - aLoop) / aLoop));
+    std::vector<float> line ((size_t) N), ex ((size_t) N);
+    Ctx c { sr }; c.rng.seed (777u + (unsigned) v);
+    float z = 0;
+    for (int k = 0; k < N; ++k) { z += (float) T.exBright * (c.noise() - z); ex[(size_t) k] = z; }
+    const int pick = juce::jmax (1, (int) (N * T.pick));
+    for (int k = 0; k < N; ++k) line[(size_t) k] = ex[(size_t) k] - 0.85f * ex[(size_t) ((k + pick) % N)];
+    Biquad body; body.bandpass (T.bodyF, T.bodyQ, sr);
+    float loopZ = 0; int idx = 0;
+    for (int i = 0; i < s->audio.getNumSamples(); ++i)
+    {
+        const float cur = line[(size_t) idx];
+        loopZ += (float) aLoop * (cur - loopZ);
+        line[(size_t) idx] = (float) T.gain * loopZ;
+        idx = (idx + 1) % N;
+        const double t = i / sr;
+        float out = cur + body.process (cur) * (float) T.bodyMix * 2.f;
+        if (T.click > 0 && t < 0.004) out += c.noise() * (float) T.click * (float) (1 - t / 0.004);
+        d[i] = out;
+    }
+    normalise (*s, 0.8f);
+    return s;
+}
+
+// Instruments entretenus (souffle, anche, archet électronique) avec boucle de sustain
+SoundPtr sustained (const juce::String& kind, double sr, int v)
+{
+    struct Tone { int root; int voices; double det; int wave; double cutBase, cutEnv, f1, q1, f2, q2, fMix, breath, vib, vibRate, attack; };
+    // wave : 0 scie, 1 carré, 2 impulsion étroite, 3 sinus, 4 triangle
+    Tone T { 60, 1, 0, 0, 3000, 0, 0, 1, 0, 1, 0, 0, 0, 5, 0.02 };
+    if (kind == "softlead")      T = { 60, 2, 0.003, 4, 2400, 600, 0, 1, 0, 1, 0, 0.01, 0.004, 5.2, 0.03 };
+    else if (kind == "softpad")  T = { 60, 5, 0.005, 4, 1800, 0, 0, 1, 0, 1, 0, 0.0, 0.0, 5, 0.6 };
+    else if (kind == "hardpad")  T = { 60, 7, 0.009, 0, 4200, 1500, 0, 1, 0, 1, 0, 0.0, 0.0, 5, 0.12 };
+    else if (kind == "atmopad")  T = { 60, 6, 0.011, 0, 2200, 0, 0, 1, 0, 1, 0, 0.004, 0.0, 5, 1.2 };
+    else if (kind == "clarinet") T = { 60, 1, 0, 1, 2600, 1200, 1400, 1.5, 2800, 2.5, 0.35, 0.03, 0.0, 5, 0.05 };
+    else if (kind == "bassoon")  T = { 48, 1, 0, 2, 1600, 800, 500, 2.5, 1150, 3.0, 0.6, 0.03, 0.003, 4.8, 0.06 };
+    else if (kind == "accordion")T = { 60, 3, 0.0045, 2, 3200, 0, 1500, 1.2, 3000, 2.0, 0.3, 0.0, 0.0, 5, 0.04 };
+    else if (kind == "harmonica")T = { 67, 1, 0, 2, 3500, 1500, 820, 3.0, 1850, 3.5, 0.55, 0.08, 0.006, 5.6, 0.03 };
+    else if (kind == "recorder") T = { 72, 1, 0, 3, 5000, 0, 0, 1, 0, 1, 0, 0.06, 0.0015, 5, 0.04 };
+    else if (kind == "panflute") T = { 72, 1, 0, 3, 5000, 0, 0, 1, 0, 1, 0, 0.30, 0.0, 5, 0.06 };
+    else if (kind == "transistor") T = { 60, 1, 0, v == 1 ? 4 : 1, v == 1 ? 2500.0 : 7000.0, 0, 0, 1, 0, 1, 0, 0.0, v == 1 ? 0.006 : 0.0, 6.5, 0.008 };
+    // cuivres : racine, brillance et formant propres à chacun
+    else if (kind == "trombone") T = { 48, 1, 0, 0, 900, 2200, 600, 1.2, 1300, 2.0, 0.45, 0.01, 0.002, 5, 0.05 };
+    else if (kind == "tuba")     T = { 36, 1, 0, 0, 260, 420, 230, 1.2, 520, 2.0, 0.45, 0.005, 0.0, 5, 0.07 };
+    else if (kind == "horn")     T = { 53, 1, 0, 0, 700, 900, 450, 1.0, 900, 1.5, 0.35, 0.005, 0.002, 5, 0.08 };
+    else if (kind == "flugel")   T = { 60, 1, 0, 0, 1100, 1100, 700, 1.0, 1300, 1.5, 0.35, 0.01, 0.003, 5, 0.05 };
+    else if (kind == "cornet")   T = { 64, 1, 0, 0, 1500, 2200, 1000, 1.2, 2000, 2.0, 0.40, 0.01, 0.003, 5.2, 0.035 };
+    else if (kind == "euphonium")T = { 48, 1, 0, 0, 520, 700, 400, 1.0, 900, 1.5, 0.40, 0.006, 0.002, 5, 0.06 };
+    else if (kind == "mutedtpt") T = { 67, 1, 0, 0, 2600, 1500, 1700, 4.0, 3400, 5.0, 0.85, 0.01, 0.003, 5.4, 0.03 };
+
+    auto s = make (kind, sr, 4.0, T.root);
+    auto* d = s->audio.getWritePointer (0);
+    Ctx c { sr }; c.rng.seed (2024u + (unsigned) v);
+    const double f0 = mtof (T.root);
+    double ph[8] {}, dets[8] {};
+    for (int k = 0; k < T.voices; ++k) { ph[k] = 0.5 + 0.5 * c.noise(); dets[k] = T.voices > 1 ? (k - (T.voices - 1) * 0.5) * T.det : 0.0; }
+    Biquad f1, f2, breathBp; OnePole lp1, lp2;
+    if (T.f1 > 0) f1.bandpass (T.f1, T.q1, sr);
+    if (T.f2 > 0) f2.bandpass (T.f2, T.q2, sr);
+    breathBp.bandpass (juce::jmin (f0 * 2, sr * 0.4), 2.0, sr);
+    double vibPh = 0;
+    for (int i = 0; i < s->audio.getNumSamples(); ++i)
+    {
+        const double t = i / sr;
+        const double env = juce::jmin (1.0, t / T.attack);
+        vibPh += twoPi * T.vibRate / sr;
+        const double vib = T.vib * std::sin (vibPh) * juce::jlimit (0.0, 1.0, (t - 0.3) / 0.5);
+        double x = 0;
+        for (int k = 0; k < T.voices; ++k)
+        {
+            ph[k] += f0 * (1 + dets[k] + vib) / sr; ph[k] -= std::floor (ph[k]);
+            const double p = ph[k];
+            switch (T.wave)
+            {
+                case 1: x += p < 0.5 ? 1.0 : -1.0; break;
+                case 2: x += p < 0.22 ? 1.0 : -0.28; break;
+                case 3: x += std::sin (p * twoPi) + 0.12 * std::sin (3 * p * twoPi); break;
+                case 4: x += (p < 0.5 ? 4 * p - 1 : 3 - 4 * p) + 0.3 * std::sin (p * twoPi); break;
+                default: x += 2 * p - 1; break;
+            }
+        }
+        x /= T.voices;
+        // timbre : passe-bas qui s'ouvre avec le souffle, puis formants
+        const double cut = T.cutBase + T.cutEnv * env;
+        float y = lp2.process (lp1.process ((float) x, coef (cut, sr)), coef (cut * 1.4, sr));
+        if (T.fMix > 0) y = y * (1.f - (float) T.fMix) + (f1.process (y) + 0.6f * f2.process (y)) * (float) T.fMix * 2.2f;
+        if (T.breath > 0) y += breathBp.process (c.noise()) * (float) T.breath * (float) (0.4 + 0.6 * std::exp (-t * 8));
+        if (kind == "accordion") y *= 1.f;   // le battement « musette » vient du léger désaccord des 3 anches
+        if (kind == "softpad" || kind == "atmopad") y = (float) (y + 0.25 * std::sin (ph[0] * twoPi * 2.0) * (kind == "atmopad" ? 0.6 : 0.0)); // octave d'air
+        if (kind == "hardpad") y = (float) std::tanh (y * 1.6);
+        d[i] = y * (float) env;
+    }
+    normalise (*s, 0.8f);
+    setLoop (*s, 1.4, 3.7);
+    return s;
+}
+
+// Orgues : 0 Hammond (tirettes), 1 tuyaux, transistor dans sustained()
+SoundPtr organ (const juce::String& kind, double sr, int v)
+{
+    auto s = make (kind, sr, 3.5, 60);
+    auto* d = s->audio.getWritePointer (0);
+    Ctx c { sr }; c.rng.seed (99u + (unsigned) v);
+    const double f0 = mtof (60);
+    // rapport de chaque tirette Hammond : 16', 5 1/3', 8', 4', 2 2/3', 2', 1 3/5', 1 1/3', 1'
+    static const double ratios[9] { 0.5, 1.5, 1, 2, 3, 4, 5, 6, 8 };
+    double bars[9] {};
+    double percAmp = 0, chiff = 0, attack = 0.004;
+    if (kind == "hammond")
+    {
+        static const int regs[3][9] { { 8, 8, 8, 0, 0, 0, 0, 0, 0 },      // rock / gospel plein
+                                      { 8, 8, 8, 8, 0, 0, 0, 0, 0 },      // gospel
+                                      { 8, 3, 8, 0, 0, 0, 0, 0, 0 } };    // jazz + percussion
+        for (int k = 0; k < 9; ++k) bars[k] = regs[juce::jlimit (0, 2, v)][k] / 8.0;
+        if (v == 2) percAmp = 0.7;
+    }
+    else   // orgue à tuyaux : 0 plein-jeu (principaux 8' 4' 2' + fourniture), 1 bourdons doux
+    {
+        attack = 0.06; chiff = v == 1 ? 0.15 : 0.35;
+        if (v == 1) { bars[2] = 1; bars[4] = 0.25; bars[3] = 0.2; }
+        else { bars[2] = 1; bars[3] = 0.7; bars[5] = 0.55; bars[4] = 0.3; bars[8] = 0.25; bars[7] = 0.2; }
+    }
+    Biquad chiffBp; chiffBp.bandpass (f0 * 4, 3.0, sr);
+    double ph[9] {};
+    for (int i = 0; i < s->audio.getNumSamples(); ++i)
+    {
+        const double t = i / sr;
+        double x = 0;
+        for (int k = 0; k < 9; ++k)
+        {
+            if (bars[k] <= 0) continue;
+            ph[k] += f0 * ratios[k] / sr;
+            const double sn = std::sin (ph[k] * twoPi);
+            // tuyaux : timbre de principal (quelques harmoniques)
+            x += bars[k] * (kind == "pipe" && v == 0 ? sn + 0.3 * std::sin (2 * ph[k] * twoPi) + 0.15 * std::sin (3 * ph[k] * twoPi) : sn);
+        }
+        if (percAmp > 0) x += percAmp * std::sin (twoPi * f0 * 3 * t) * std::exp (-t * 4.5);       // percussion Hammond (3e)
+        const double env = juce::jmin (1.0, t / attack);
+        float y = (float) (x * env);
+        if (kind == "hammond" && t < 0.006) y += c.noise() * 0.25f * (float) (1 - t / 0.006);    // clic de touche
+        if (chiff > 0 && t < 0.12) y += chiffBp.process (c.noise()) * (float) chiff * (float) std::exp (-t * 30) * 4.f;
+        d[i] = y;
+    }
+    normalise (*s, 0.75f);
+    setLoop (*s, 0.8, 3.3);
+    return s;
+}
+
+// Rhombe (« Rhombus », bullroarer) : souffle tournoyant
+SoundPtr rhombus (double sr)
+{
+    auto s = make ("rhombus", sr, 6.0, 60);
+    auto* d = s->audio.getWritePointer (0);
+    Ctx c { sr };
+    Biquad bp; double rot = 0;
+    for (int i = 0; i < s->audio.getNumSamples(); ++i)
+    {
+        const double t = i / sr;
+        rot += twoPi * 1.25 / sr;                                   // tour de la planchette
+        const double centre = 170 + 70 * std::sin (rot) + 25 * std::sin (rot * 2.3);   // hauteur qui ondule
+        if (i % 32 == 0) bp.bandpass (centre, 6.0, sr);
+        const double whirl = 0.55 + 0.45 * std::pow (std::abs (std::sin (rot)), 0.6);  // passages devant l'auditeur
+        d[i] = bp.process (c.noise()) * (float) (whirl * juce::jmin (1.0, t / 0.8));
+    }
+    normalise (*s, 0.8f);
+    setLoop (*s, 1.6, 5.6);
+    return s;
+}
+
 SoundPtr renderAcoustic (const juce::String& kind, double sr, int v)
 {
+    if (kind == "kspluck") return ksPluck (sr, v);
+    if (kind == "hammond" || kind == "pipe") return organ (kind, sr, v);
+    if (kind == "rhombus") return rhombus (sr);
+    static const juce::StringArray sus { "softlead", "softpad", "hardpad", "atmopad", "clarinet", "bassoon", "accordion", "harmonica",
+                                         "recorder", "panflute", "transistor", "trombone", "tuba", "horn", "flugel", "cornet", "euphonium", "mutedtpt" };
+    if (sus.contains (kind)) return sustained (kind, sr, v);
     if (kind == "pizz") return pizzicato (sr);
     if (kind == "marimba" || kind == "vibes" || kind == "xylo" || kind == "glock" || kind == "kalimba") return modal (kind, sr, v);
     if (kind == "ksbass") return ksBass (sr, v);
@@ -276,7 +476,10 @@ SoundPtr renderAcoustic (const juce::String& kind, double sr, int v)
 
 SoundPtr render (const juce::String& kind, double sr, int v)
 {
-    static const juce::StringArray acoustic { "strings", "violin", "cello", "pizz", "brass", "trumpet", "sax", "flute",
+    static const juce::StringArray acoustic { "kspluck", "hammond", "pipe", "rhombus", "softlead", "softpad", "hardpad", "atmopad", "clarinet",
+                                              "bassoon", "accordion", "harmonica", "recorder", "panflute", "transistor", "trombone", "tuba",
+                                              "horn", "flugel", "cornet", "euphonium", "mutedtpt",
+                                              "strings", "violin", "cello", "pizz", "brass", "trumpet", "sax", "flute",
                                               "marimba", "vibes", "xylo", "glock", "kalimba", "ksbass" };
     if (acoustic.contains (kind)) return renderAcoustic (kind, sr, v);
 

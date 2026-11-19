@@ -1,0 +1,26 @@
+{
+  "name": "Chords - Ukulélé Ténor Strum",
+  "category": "Chords",
+  "tags": [
+    "ukulélé",
+    "ukulele",
+    "ténor",
+    "tenor",
+    "strum"
+  ],
+  "group": "Ukulélés",
+  "sound": {
+    "source": "factory:kspluck:4",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "voice.mode": "poly",
+    "amp.attack": 0,
+    "amp.decay": 4000,
+    "amp.sustain": 1,
+    "amp.release": 350,
+    "reverb.mix": 0.18,
+    "strum": 25
+  }
+}

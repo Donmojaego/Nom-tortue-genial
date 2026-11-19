@@ -16,5 +16,6 @@
     "amp.release": 300,
     "voice.mode": "poly",
     "reverb.mix": 0.2
-  }
+  },
+  "group": "Xylophone"
 }

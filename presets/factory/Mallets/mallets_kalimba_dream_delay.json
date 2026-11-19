@@ -20,5 +20,6 @@
     "delay.on": true,
     "delay.time": 0.33,
     "delay.mix": 0.25
-  }
+  },
+  "group": "Kalimba"
 }

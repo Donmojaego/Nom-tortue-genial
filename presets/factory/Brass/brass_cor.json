@@ -1,0 +1,25 @@
+{
+  "name": "Brass - Cor",
+  "category": "Brass",
+  "tags": [
+    "cor",
+    "horn",
+    "french horn",
+    "cuivres"
+  ],
+  "group": "Cors & bugles",
+  "sound": {
+    "source": "factory:horn:0",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "voice.mode": "legato",
+    "glide": 50,
+    "amp.attack": 40,
+    "amp.decay": 400,
+    "amp.sustain": 1,
+    "amp.release": 220,
+    "reverb.mix": 0.3
+  }
+}

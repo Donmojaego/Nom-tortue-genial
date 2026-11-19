@@ -1,0 +1,27 @@
+{
+  "name": "Pads - Hard Pad",
+  "category": "Pads",
+  "tags": [
+    "pad",
+    "nappe",
+    "hard",
+    "dense",
+    "accords",
+    "chords"
+  ],
+  "sound": {
+    "source": "factory:hardpad:0",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "voice.mode": "poly",
+    "amp.attack": 60,
+    "amp.decay": 1500,
+    "amp.sustain": 0.85,
+    "amp.release": 900,
+    "sample.loop": true,
+    "reverb.mix": 0.25,
+    "reverb.size": 0.75
+  }
+}

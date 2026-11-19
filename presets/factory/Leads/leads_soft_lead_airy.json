@@ -1,0 +1,28 @@
+{
+  "name": "Leads - Soft Lead Airy",
+  "category": "Leads",
+  "tags": [
+    "lead",
+    "doux",
+    "soft",
+    "air"
+  ],
+  "sound": {
+    "source": "factory:softlead:0",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "voice.mode": "mono",
+    "glide": 50,
+    "amp.attack": 3,
+    "amp.decay": 600,
+    "amp.sustain": 0.85,
+    "amp.release": 250,
+    "sample.loop": true,
+    "filter": 4000,
+    "chorus.on": true,
+    "chorus.mix": 0.3,
+    "reverb.mix": 0.35
+  }
+}

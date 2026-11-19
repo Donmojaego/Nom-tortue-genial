@@ -1,0 +1,24 @@
+{
+  "name": "Winds - Rhombus",
+  "category": "Winds",
+  "tags": [
+    "rhombe",
+    "rhombus",
+    "bullroarer",
+    "tournoyant",
+    "ambiance"
+  ],
+  "group": "Autres vents",
+  "sound": {
+    "source": "factory:rhombus:0",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "voice.mode": "mono",
+    "amp.attack": 400,
+    "amp.sustain": 1,
+    "amp.release": 1200,
+    "reverb.mix": 0.35
+  }
+}

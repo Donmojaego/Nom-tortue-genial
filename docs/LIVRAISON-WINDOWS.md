@@ -48,10 +48,18 @@ Un fichier `bank.json` facultatif dans ce dossier décrit la banque :
 }
 ```
 
-Catégories reconnues : `suitcase`, `piano`, `strings`, `brass`, `winds`, `mallets`, `lead`, `pad`, `bass`, `sub`, `808`,
+Catégories reconnues : `suitcase`, `piano`, `organ`, `chords`, `strings`, `brass`, `winds`, `mallets`, `lead`, `pad`, `bass`, `sub`, `808`,
 `drums`, `synth`, `fx`. Une catégorie inconnue (ancienne banque) reste utilisable dans « Divers ».
 Sans `rootNote`, la note est lue dans le nom du fichier (C4 = 60) ; sinon do4 (basses : do2).
 Retirer une banque l'enlève de la liste : les fichiers restent sur le disque.
+
+## Familles de sons (V2)
+
+16 familles : Suitcase, Piano, Organ (orgues), Chords (harpe, banjo, clavecin, ukulélés), Strings, Brass (cuivres),
+Winds (vents et bois : flûtes, bois à anche, anches libres, autres vents), Mallets (percussions mélodiques), Leads, Pads,
+Bass, Sub, 808, Drums, Synth, FX. La recherche comprend le français et l'anglais (orgue / organ, cuivres / brass,
+percussions mélodiques / mallets, rhombe / rhombus…).
+Effets ajoutés en V2 : cabine rotative (bloc Rotary, Hammond) et « Strum » (Physique) pour égrener les accords.
 
 ## Session — MODULATION
 

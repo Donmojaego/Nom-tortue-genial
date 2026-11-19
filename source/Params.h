@@ -80,6 +80,9 @@ inline const std::vector<FloatDef>& floats()
         { "sess.pitch.curve", "Session Pitch Curve", 0.f, 1.f, 0.5f, 1.f },
         { "sess.pan.depth", "Session Auto Pan Depth", 0.f, 1.f, 0.9f, 1.f },
         { "sess.pan.phase", "Session Auto Pan Phase", 0.f, 360.f, 0.f, 1.f },
+        // ---- V2
+        { "rotary.mix", "Rotary Mix", 0.f, 1.f, 1.f, 1.f },
+        { "strum", "Strum", 0.f, 120.f, 0.f, 0.6f },
     };
     return f;
 }
@@ -91,6 +94,7 @@ inline const std::vector<BoolDef>& bools()
         { "flanger.on", "Flanger On", false }, { "stutter.on", "Stutter On", false }, { "delay.on", "Delay On", false },
         { "reverb.on", "Reverb On", true }, { "sample.loop", "Loop", false }, { "sample.reverse", "Reverse", false },
         { "tortue.power", "Tortue Power", false },
+        { "rotary.on", "Rotary On", false },
     };
     return b;
 }
@@ -110,6 +114,7 @@ inline const std::vector<ChoiceDef>& choices()
         { "sess.chop4.division", "Session Chop A Division", { "1/2", "1/4", "1/8", "1/16" }, 1 },
         { "sess.chop8.division", "Session Chop B Division", { "1/2", "1/4", "1/8", "1/16" }, 2 },
         { "sess.pan.rate", "Session Auto Pan Rate", { "1/1", "1/2", "1/4", "1/8", "1/16" }, 2 },
+        { "rotary.speed", "Rotary Speed", { "slow", "fast" }, 0 },
     };
     return c;
 }

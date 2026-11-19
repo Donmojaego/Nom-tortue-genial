@@ -1,0 +1,28 @@
+{
+  "name": "Organ - Orgue à tuyaux Plein-jeu",
+  "category": "Organ",
+  "tags": [
+    "orgue",
+    "organ",
+    "tuyaux",
+    "pipe",
+    "église",
+    "church"
+  ],
+  "group": "Orgue à tuyaux",
+  "sound": {
+    "source": "factory:pipe:0",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "voice.mode": "poly",
+    "amp.attack": 60,
+    "amp.decay": 400,
+    "amp.sustain": 1,
+    "amp.release": 900,
+    "reverb.mix": 0.55,
+    "reverb.size": 0.95,
+    "reverb.decay": 6
+  }
+}

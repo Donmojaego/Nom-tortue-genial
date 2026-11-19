@@ -1,0 +1,27 @@
+{
+  "name": "Winds - Harmonica Blues",
+  "category": "Winds",
+  "tags": [
+    "harmonica",
+    "blues",
+    "anche libre"
+  ],
+  "group": "Anches libres",
+  "sound": {
+    "source": "factory:harmonica:0",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "voice.mode": "legato",
+    "glide": 35,
+    "amp.attack": 20,
+    "amp.decay": 400,
+    "amp.sustain": 1,
+    "amp.release": 200,
+    "reverb.mix": 0.2,
+    "drive.on": true,
+    "drive.gain": 0.15,
+    "drive.mix": 0.2
+  }
+}

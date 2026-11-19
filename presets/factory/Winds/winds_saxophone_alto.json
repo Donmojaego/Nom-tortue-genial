@@ -1,0 +1,26 @@
+{
+  "name": "Winds - Saxophone Alto",
+  "category": "Winds",
+  "tags": [
+    "saxophone",
+    "sax",
+    "alto",
+    "anche",
+    "reed"
+  ],
+  "group": "Bois à anche",
+  "sound": {
+    "source": "factory:sax:0",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "voice.mode": "legato",
+    "glide": 50,
+    "amp.attack": 20,
+    "amp.decay": 400,
+    "amp.sustain": 1,
+    "amp.release": 200,
+    "reverb.mix": 0.2
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Organ - Orgue à tuyaux Bourdons",
+  "category": "Organ",
+  "tags": [
+    "orgue",
+    "organ",
+    "tuyaux",
+    "pipe",
+    "doux"
+  ],
+  "group": "Orgue à tuyaux",
+  "sound": {
+    "source": "factory:pipe:1",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "voice.mode": "poly",
+    "amp.attack": 50,
+    "amp.decay": 400,
+    "amp.sustain": 1,
+    "amp.release": 800,
+    "reverb.mix": 0.5,
+    "reverb.size": 0.9,
+    "reverb.decay": 5
+  }
+}

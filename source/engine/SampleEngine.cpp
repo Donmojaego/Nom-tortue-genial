@@ -1,5 +1,7 @@
 #include "SampleEngine.h"
 #include <cmath>
+#include <cstdint>
+#include <climits>
 
 namespace tg
 {
@@ -274,7 +276,8 @@ void SampleEngine::process (juce::AudioBuffer<float>& out, const juce::MidiBuffe
     const int total = out.getNumSamples();
     int pos = 0;
 
-    auto renderTo = [&] (int end)
+    const int64_t blockStart = clock;
+    auto renderSpan = [&] (int end)
     {
         if (end <= pos) return;
         for (auto& v : voices)
@@ -282,16 +285,50 @@ void SampleEngine::process (juce::AudioBuffer<float>& out, const juce::MidiBuffe
                 renderVoice (v, L + pos, R + pos, end - pos, p);
         pos = end;
     };
+    // rend jusqu'à `end` en démarrant au bon moment les notes égrenées par le strum
+    auto renderTo = [&] (int end)
+    {
+        for (;;)
+        {
+            int64_t next = INT64_MAX; int which = -1;
+            for (int k = 0; k < (int) strumQueue.size(); ++k)
+                if (strumQueue[(size_t) k].note >= 0 && strumQueue[(size_t) k].due < next) { next = strumQueue[(size_t) k].due; which = k; }
+            if (which < 0 || next >= blockStart + end) break;
+            renderSpan (juce::jlimit (pos, end, (int) (next - blockStart)));
+            auto& pe = strumQueue[(size_t) which];
+            startNote (pe.note, pe.vel, p);
+            if (pe.released) stopNote (pe.note, p);
+            pe.note = -1;
+        }
+        renderSpan (end);
+    };
 
     for (const auto meta : midi)
     {
         renderTo (juce::jlimit (0, total, meta.samplePosition));
         const auto m = meta.getMessage();
-        if (m.isNoteOn()) startNote (m.getNoteNumber(), m.getFloatVelocity(), p);
-        else if (m.isNoteOff()) stopNote (m.getNoteNumber(), p);
-        else if (m.isAllNotesOff() || m.isAllSoundOff()) allNotesOff();
+        if (m.isNoteOn())
+        {
+            const int64_t now = blockStart + meta.samplePosition;
+            chordIndex = (now - lastOnTime < (int64_t) (0.03 * sr)) ? chordIndex + 1 : 0;   // notes d'un même accord
+            lastOnTime = now;
+            const int64_t delay = (int64_t) (chordIndex * p.strumMs * 0.001 * sr);
+            bool queued = false;
+            if (delay > 0)
+                for (auto& pe : strumQueue)
+                    if (pe.note < 0) { pe = { m.getNoteNumber(), m.getFloatVelocity(), now + delay, false }; queued = true; break; }
+            if (! queued) startNote (m.getNoteNumber(), m.getFloatVelocity(), p);
+        }
+        else if (m.isNoteOff())
+        {
+            bool wasPending = false;
+            for (auto& pe : strumQueue) if (pe.note == m.getNoteNumber()) { pe.released = true; wasPending = true; }
+            if (! wasPending) stopNote (m.getNoteNumber(), p);
+        }
+        else if (m.isAllNotesOff() || m.isAllSoundOff()) { for (auto& pe : strumQueue) pe.note = -1; allNotesOff(); }
     }
     renderTo (total);
+    clock += total;
 
     if (R == L) {} // mono : rien à faire
     int n = 0;

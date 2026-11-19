@@ -1,0 +1,30 @@
+{
+  "name": "Leads - Hard Lead",
+  "category": "Leads",
+  "tags": [
+    "lead",
+    "mordant",
+    "hard",
+    "solo",
+    "riff"
+  ],
+  "sound": {
+    "source": "factory:lead:0",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "voice.mode": "mono",
+    "glide": 50,
+    "amp.attack": 1,
+    "amp.decay": 600,
+    "amp.sustain": 0.85,
+    "amp.release": 250,
+    "sample.loop": true,
+    "drive.on": true,
+    "drive.gain": 0.55,
+    "drive.mix": 0.5,
+    "transient.punch": 4,
+    "eq.mid": 2
+  }
+}

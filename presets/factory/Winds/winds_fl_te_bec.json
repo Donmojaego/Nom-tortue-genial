@@ -1,0 +1,25 @@
+{
+  "name": "Winds - Flûte à bec",
+  "category": "Winds",
+  "tags": [
+    "flûte",
+    "flute",
+    "bec",
+    "recorder"
+  ],
+  "group": "Flûtes",
+  "sound": {
+    "source": "factory:recorder:0",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "voice.mode": "legato",
+    "glide": 45,
+    "amp.attack": 20,
+    "amp.decay": 400,
+    "amp.sustain": 1,
+    "amp.release": 200,
+    "reverb.mix": 0.2
+  }
+}

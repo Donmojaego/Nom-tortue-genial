@@ -19,5 +19,6 @@
     "voice.mode": "legato",
     "reverb.mix": 0.25,
     "glide": 50
-  }
+  },
+  "group": "Saxophones"
 }

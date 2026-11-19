@@ -370,6 +370,133 @@ int main (int argc, char** argv)
         tmp.deleteRecursively();
     }
 
+    // ------------------------------------------------------------------ V2 : bibliothèque étendue
+    report.add (juce::String (juce::CharPointer_UTF8 ("\n## Bibliothèque V2 (nouveaux timbres)")));
+    {
+        TortueGenialProcessor proc;
+        proc.setRateAndBufferSizeDetails (sr, block);
+        proc.prepareToPlay (sr, block);
+        const char* v2[] { "Leads - Soft Lead", "Leads - Hard Lead", "Pads - Soft Pad", "Pads - Hard Pad", "Pads - Atmospheric Pad",
+            "Chords - Harpe Concert", "Chords - Banjo Bluegrass", "Chords - Clavecin Baroque", "Chords - Ukulélé Soprano", "Chords - Ukulélé Ténor",
+            "Winds - Flûte à bec", "Winds - Flûte traversière", "Winds - Flûte de Pan", "Winds - Basson", "Winds - Clarinette",
+            "Winds - Saxophone Alto", "Winds - Saxophone Ténor", "Winds - Saxophone Baryton", "Winds - Accordéon Musette", "Winds - Harmonica Blues",
+            "Brass - Trompette ouverte", "Brass - Trompette sourdine", "Brass - Trombone", "Brass - Tuba", "Brass - Cor", "Brass - Bugle",
+            "Brass - Cornet", "Brass - Euphonium", "Organ - Hammond Rock", "Organ - Hammond Gospel", "Organ - Hammond Jazz Perc",
+            "Organ - Orgue à tuyaux Plein-jeu", "Organ - Orgue à tuyaux Bourdons", "Organ - Orgue transistor Sixties",
+            "Organ - Orgue transistor Vibrato", "Mallets - Xylophone Concert", "Mallets - Vibraphone Classique" };
+        int okCount = 0, total = 0;
+        juce::StringArray bad;
+        for (auto* nm : v2)
+        {
+            ++total;
+            const int idx = proc.presets.indexOf (juce::String (juce::CharPointer_UTF8 (nm)));
+            if (idx < 0) { bad.add (juce::String (juce::CharPointer_UTF8 (nm)) + " (absent)"); continue; }
+            proc.prepareToPlay (sr, block);
+            proc.loadPreset (idx);
+            setParam (proc, "reverb.on", 0.f); setParam (proc, "delay.on", 0.f); setParam (proc, "chorus.on", 0.f);
+            setParam (proc, "rotary.on", 0.f); setParam (proc, "lfo.depth", 0.f);
+            const int note = 60;
+            auto out = render (proc, sr, block, 1.6, { { 0, juce::MidiMessage::noteOn (1, note, (juce::uint8) 100) }, { (int) (sr * 1.4), juce::MidiMessage::noteOff (1, note) } });
+            const double expect = 440.0 * std::pow (2.0, (note + getParam (proc, "pitch") - 69) / 12.0);
+            const int at = (int) (sr * (proc.presets.all()[(size_t) idx].category == "Mallets" ? 0.03 : 0.6));
+            const double f0 = pitchHz (out, at, (int) (sr * 0.08), sr);
+            const double cents = f0 > 0 ? 1200.0 * std::log2 (f0 / expect) : 9999;
+            // tolérance : juste à 35 cents près (une erreur d'octave de l'estimateur est acceptée si le son est harmonique)
+            const double oct = std::round (cents / 1200.0);
+            const bool pitchOk = std::abs (cents - 1200.0 * oct) < 35.0 && std::abs (oct) <= 1;
+            const bool sound = finite (out) && out.getMagnitude (0, out.getNumSamples()) > 0.02f && out.getMagnitude (0, out.getNumSamples()) <= 1.f;
+            if (pitchOk && sound) ++okCount;
+            else bad.add (juce::String (juce::CharPointer_UTF8 (nm)) + " (" + juce::String (f0, 1) + " Hz, attendu " + juce::String (expect, 1) + ")");
+            writeWav (outDir.getChildFile ("v2-" + juce::File::createLegalFileName (juce::String (juce::CharPointer_UTF8 (nm))) + ".wav"), out, sr);
+        }
+        check (okCount == total, juce::String (okCount) + "/" + juce::String (total) + juce::String (juce::CharPointer_UTF8 (" nouveaux presets jouables et justes (hauteur à ±35 cents)"))
+                                + (bad.isEmpty() ? juce::String() : " — " + bad.joinIntoString (", ")));
+
+        // Rhombus : son présent, non tonal
+        {
+            proc.prepareToPlay (sr, block);
+            proc.loadPreset (proc.presets.indexOf ("Winds - Rhombus"));
+            auto out = render (proc, sr, block, 3.0, { { 0, juce::MidiMessage::noteOn (1, 60, (juce::uint8) 100) } });
+            check (finite (out) && rms (out, (int) (sr * 1.5), (int) sr) > 0.01f, juce::String (juce::CharPointer_UTF8 ("Rhombus : souffle tournoyant présent et tenu")));
+        }
+        // Xylophone court / vibraphone long
+        {
+            auto decayRatio = [&] (const char* nm)
+            {
+                proc.prepareToPlay (sr, block);
+                proc.loadPreset (proc.presets.indexOf (juce::String (juce::CharPointer_UTF8 (nm))));
+                setParam (proc, "reverb.on", 0.f);
+                auto out = render (proc, sr, block, 2.0, { { 0, juce::MidiMessage::noteOn (1, 60, (juce::uint8) 100) } });
+                return rms (out, (int) (sr * 0.6), (int) (sr * 0.1)) / juce::jmax (1e-6f, rms (out, 0, (int) (sr * 0.05)));
+            };
+            const float xy = decayRatio ("Mallets - Xylophone Concert"), vb = decayRatio ("Mallets - Vibraphone Classique");
+            check (xy < 0.05f && vb > 0.3f, juce::String (juce::CharPointer_UTF8 ("Xylophone : décroissance courte (niveau à 0,6 s : ")) + juce::String (xy * 100, 1)
+                   + juce::String (juce::CharPointer_UTF8 (" %) ; vibraphone : résonance longue (")) + juce::String (juce::roundToInt (vb * 100)) + " %)");
+        }
+        // Cabine rotative : le Hammond Rock bouge dans l'espace stéréo
+        {
+            proc.prepareToPlay (sr, block);
+            proc.loadPreset (proc.presets.indexOf ("Organ - Hammond Rock"));
+            auto out = render (proc, sr, block, 2.0, { { 0, juce::MidiMessage::noteOn (1, 60, (juce::uint8) 100) } });
+            double diff = 0, sum = 0;
+            for (int i = (int) sr; i < (int) (sr * 2); ++i) { diff += std::abs (out.getSample (0, i) - out.getSample (1, i)); sum += std::abs (out.getSample (0, i)); }
+            check (sum > 0 && diff / sum > 0.1, juce::String (juce::CharPointer_UTF8 ("Cabine rotative du Hammond : mouvement stéréo mesuré (écart G/D ")) + juce::String (juce::roundToInt (100.0 * diff / sum)) + " %)");
+        }
+        // Strum : les notes d'un accord de banjo arrivent l'une après l'autre
+        {
+            proc.prepareToPlay (sr, block);
+            proc.loadPreset (proc.presets.indexOf ("Chords - Banjo Strum"));
+            setParam (proc, "reverb.on", 0.f);
+            const float strum = getParam (proc, "strum");
+            const std::vector<std::pair<int, juce::MidiMessage>> chord { { 0, juce::MidiMessage::noteOn (1, 60, (juce::uint8) 100) },
+                { 0, juce::MidiMessage::noteOn (1, 64, (juce::uint8) 100) }, { 0, juce::MidiMessage::noteOn (1, 67, (juce::uint8) 100) } };
+            auto strummed = render (proc, sr, block, 0.3, chord);
+            proc.prepareToPlay (sr, block);
+            setParam (proc, "strum", 0.f);
+            auto together = render (proc, sr, block, 0.3, chord);
+            const int win = (int) (strum * 0.001 * sr * 0.9);
+            const float early = rms (strummed, 0, win) / juce::jmax (1e-6f, rms (together, 0, win));
+            const float late = rms (strummed, (int) (sr * 0.12), (int) (sr * 0.05)) / juce::jmax (1e-6f, rms (together, (int) (sr * 0.12), (int) (sr * 0.05)));
+            check (early < 0.75f && late > 0.6f, "Strum " + juce::String ((int) strum) + juce::String (juce::CharPointer_UTF8 (" ms : au début une seule corde sonne (")) + juce::String (juce::roundToInt (early * 100))
+                   + juce::String (juce::CharPointer_UTF8 (" % du niveau de l'accord plaqué), puis l'accord complet (")) + juce::String (juce::roundToInt (late * 100)) + " %)");
+        }
+    }
+
+    // ------------------------------------------------------------------ parcours dans le plugin
+    report.add (juce::String (juce::CharPointer_UTF8 ("\n## Parcours : famille, preset, jeu MIDI, changement, sauvegarde, rappel")));
+    {
+        TortueGenialProcessor a;
+        a.setRateAndBufferSizeDetails (sr, block); a.prepareToPlay (sr, block);
+        juce::StringArray fams;
+        for (auto& p : a.presets.all()) fams.addIfNotAlreadyThere (p.category);
+        // ouvrir la famille Organ, choisir le 1er preset, jouer, changer pour un preset Chords, jouer
+        int org = -1, chd = -1;
+        for (int i = 0; i < (int) a.presets.all().size(); ++i)
+        {
+            if (org < 0 && a.presets.all()[(size_t) i].category == "Organ") org = i;
+            if (chd < 0 && a.presets.all()[(size_t) i].category == "Chords") chd = i;
+        }
+        a.loadPreset (org);
+        auto o1 = render (a, sr, block, 0.5, { { 0, juce::MidiMessage::noteOn (1, 60, (juce::uint8) 100) }, { 15000, juce::MidiMessage::noteOff (1, 60) } });
+        a.loadPreset (chd);
+        auto o2 = render (a, sr, block, 0.5, { { 0, juce::MidiMessage::noteOn (1, 64, (juce::uint8) 100) } });
+        check (fams.contains ("Organ") && fams.contains ("Chords") && o1.getMagnitude (0, o1.getNumSamples()) > 0.02f && o2.getMagnitude (0, o2.getNumSamples()) > 0.02f,
+               juce::String (juce::CharPointer_UTF8 ("Famille Organ puis Chords : preset choisi, joué au MIDI, changement de son OK (")) + juce::String (fams.size()) + " familles)");
+        juce::MemoryBlock mb; a.getStateInformation (mb);
+        TortueGenialProcessor b; b.setStateInformation (mb.getData(), (int) mb.getSize());
+        check (b.presets.all()[(size_t) b.currentPreset.load()].name == a.presets.all()[(size_t) chd].name,
+               juce::String (juce::CharPointer_UTF8 ("Projet rouvert : même preset (")) + a.presets.all()[(size_t) chd].name + ")");
+        // rappel d'un ancien preset (nom de la v0.1)
+        auto xml = juce::AudioProcessor::getXmlFromBinary (mb.getData(), (int) mb.getSize());
+        xml->setAttribute ("preset", "Suitcase - Roshi Warm Rhodes");
+        juce::MemoryBlock old; juce::AudioProcessor::copyXmlToBinary (*xml, old);
+        TortueGenialProcessor c; c.setStateInformation (old.getData(), (int) old.getSize());
+        c.setRateAndBufferSizeDetails (sr, block); c.prepareToPlay (sr, block);
+        auto o3 = render (c, sr, block, 0.5, { { 0, juce::MidiMessage::noteOn (1, 60, (juce::uint8) 100) } });
+        check (c.presets.all()[(size_t) c.currentPreset.load()].name == "Suitcase - Roshi Warm Rhodes" && o3.getMagnitude (0, o3.getNumSamples()) > 0.02f,
+               juce::String (juce::CharPointer_UTF8 ("Ancien preset de la v0.1 rappelé et joué (Suitcase - Roshi Warm Rhodes)")));
+    }
+
     report.insert (0, juce::String (juce::CharPointer_UTF8 ("# Rapport de tests automatiques — Tortue Génial " TG_VERSION_STRING "\n\nSystème : "))
                       + juce::SystemStats::getOperatingSystemName() + juce::String (juce::CharPointer_UTF8 (" · ")) + juce::Time::getCurrentTime().toString (true, true) + "\n");
     report.add (juce::String (juce::CharPointer_UTF8 ("\nRésultat : ")) + juce::String (failures == 0 ? "tous les tests passent" : juce::String (failures) + juce::String (juce::CharPointer_UTF8 (" échec(s)"))));

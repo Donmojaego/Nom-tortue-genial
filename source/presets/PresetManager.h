@@ -16,6 +16,7 @@ struct Preset
     juce::var params;         // objet { "amp.attack": 2, "delay.on": true, "voice.mode": "legato", ... }
     juce::File file;          // vide pour les presets d'usine embarqués
     juce::String bank = "Usine";
+    juce::String group;       // sous-famille affichée dans le navigateur (ex. « Flûtes », « Anches libres »)
 };
 
 // Banque importée par l'utilisateur : un dossier de sons, avec un manifeste bank.json facultatif

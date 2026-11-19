@@ -1,0 +1,23 @@
+{
+  "name": "Brass - Euphonium",
+  "category": "Brass",
+  "tags": [
+    "euphonium",
+    "cuivres"
+  ],
+  "group": "Trombones & tubas",
+  "sound": {
+    "source": "factory:euphonium:0",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "voice.mode": "legato",
+    "glide": 50,
+    "amp.attack": 15,
+    "amp.decay": 400,
+    "amp.sustain": 1,
+    "amp.release": 220,
+    "reverb.mix": 0.22
+  }
+}

@@ -19,5 +19,6 @@
     "reverb.mix": 0.25,
     "pitch": 12,
     "eq.high": 2
-  }
+  },
+  "group": "Flûtes"
 }

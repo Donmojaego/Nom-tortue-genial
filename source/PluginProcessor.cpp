@@ -66,6 +66,7 @@ tg::VoiceParams TortueGenialProcessor::readVoiceParams() const
     p.punchDb = f ("transient.punch"); p.tAttackMs = f ("transient.attack"); p.tHoldMs = f ("transient.hold");
     p.sustainDb = f ("transient.sustain"); p.tMix = f ("transient.mix");
     p.maxVoices = polyphony.load();
+    p.strumMs = f ("strum");
     return p;
 }
 
@@ -91,6 +92,7 @@ tg::FxParams TortueGenialProcessor::readFxParams (const juce::AudioPlayHead::Pos
     p.chorusRate = f ("chorus.rate"); p.chorusDepth = f ("chorus.depth");
     p.chorusMix = juce::jmin (1.f, (b ("chorus.on") ? f ("chorus.mix") : 0.f) + tp * 0.35f);
 
+    p.rotaryOn = b ("rotary.on"); p.rotarySpeed = c ("rotary.speed"); p.rotaryMix = f ("rotary.mix");
     p.flangerOn = b ("flanger.on"); p.flangerRate = f ("flanger.rate"); p.flangerFeedback = f ("flanger.feedback"); p.flangerMix = f ("flanger.mix");
 
     p.stutterOn = b ("stutter.on") || rh > 0.01f || tp > 0.f;
@@ -304,6 +306,7 @@ juce::Array<juce::var> TortueGenialProcessor::presetList() const
         o->setProperty ("name", p.name);
         o->setProperty ("category", p.category);
         o->setProperty ("bank", p.bank);
+        o->setProperty ("group", p.group);
         o->setProperty ("tags", p.tags.joinIntoString (","));
         out.add (juce::var (o));
     }

@@ -21,5 +21,6 @@
     "delay.on": true,
     "delay.time": 0.33,
     "delay.mix": 0.1
-  }
+  },
+  "group": "Marimba"
 }

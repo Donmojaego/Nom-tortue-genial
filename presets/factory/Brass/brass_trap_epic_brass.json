@@ -22,5 +22,6 @@
     "drive.on": true,
     "drive.gain": 0.25,
     "drive.mix": 0.3
-  }
+  },
+  "group": "Sections"
 }

@@ -19,5 +19,6 @@
     "reverb.mix": 0.2,
     "chorus.on": true,
     "chorus.mix": 0.2
-  }
+  },
+  "group": "Kalimba"
 }

@@ -1,0 +1,25 @@
+{
+  "name": "Chords - Harpe Glissando",
+  "category": "Chords",
+  "tags": [
+    "harpe",
+    "harp",
+    "arpège",
+    "strum"
+  ],
+  "group": "Harpe",
+  "sound": {
+    "source": "factory:kspluck:0",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "voice.mode": "poly",
+    "amp.attack": 0,
+    "amp.decay": 4000,
+    "amp.sustain": 1,
+    "amp.release": 1800,
+    "reverb.mix": 0.35,
+    "strum": 45
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Pads - Soft Pad",
+  "category": "Pads",
+  "tags": [
+    "pad",
+    "nappe",
+    "doux",
+    "soft",
+    "chaud",
+    "warm"
+  ],
+  "sound": {
+    "source": "factory:softpad:0",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "voice.mode": "poly",
+    "amp.attack": 900,
+    "amp.decay": 1500,
+    "amp.sustain": 0.85,
+    "amp.release": 2200,
+    "sample.loop": true,
+    "reverb.mix": 0.4,
+    "reverb.size": 0.75,
+    "filter": 3500
+  }
+}

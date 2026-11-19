@@ -19,5 +19,6 @@
     "voice.mode": "legato",
     "reverb.mix": 0.3,
     "glide": 45
-  }
+  },
+  "group": "Flûtes"
 }

@@ -17,5 +17,6 @@
     "amp.release": 1600,
     "voice.mode": "poly",
     "reverb.mix": 0.25
-  }
+  },
+  "group": "Vibraphone"
 }

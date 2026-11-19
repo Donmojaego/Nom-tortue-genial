@@ -1,0 +1,26 @@
+{
+  "name": "Winds - Basson",
+  "category": "Winds",
+  "tags": [
+    "basson",
+    "bassoon",
+    "anche",
+    "reed",
+    "bois"
+  ],
+  "group": "Bois à anche",
+  "sound": {
+    "source": "factory:bassoon:0",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "voice.mode": "legato",
+    "glide": 45,
+    "amp.attack": 20,
+    "amp.decay": 400,
+    "amp.sustain": 1,
+    "amp.release": 200,
+    "reverb.mix": 0.2
+  }
+}

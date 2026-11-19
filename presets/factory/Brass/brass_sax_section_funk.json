@@ -20,5 +20,6 @@
     "reverb.mix": 0.18,
     "chorus.on": true,
     "chorus.mix": 0.3
-  }
+  },
+  "group": "Saxophones"
 }

@@ -17,5 +17,6 @@
     "amp.release": 900,
     "voice.mode": "poly",
     "reverb.mix": 0.2
-  }
+  },
+  "group": "Kalimba"
 }

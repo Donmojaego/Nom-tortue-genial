@@ -1,0 +1,30 @@
+{
+  "name": "Pads - Atmospheric Night",
+  "category": "Pads",
+  "tags": [
+    "pad",
+    "atmosphérique",
+    "sombre",
+    "dark"
+  ],
+  "sound": {
+    "source": "factory:atmopad:0",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "voice.mode": "poly",
+    "amp.attack": 2000,
+    "amp.decay": 1500,
+    "amp.sustain": 0.85,
+    "amp.release": 2200,
+    "sample.loop": true,
+    "reverb.mix": 0.6,
+    "reverb.size": 0.75,
+    "pitch": -12,
+    "filter": 1600,
+    "lfo.rate": 0.08,
+    "lfo.depth": 0.35,
+    "reverb.decay": 6
+  }
+}

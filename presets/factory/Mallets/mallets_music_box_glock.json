@@ -19,5 +19,6 @@
     "reverb.mix": 0.35,
     "pitch": 12,
     "filter": 7000
-  }
+  },
+  "group": "Glockenspiel"
 }

@@ -1,0 +1,26 @@
+{
+  "name": "Organ - Orgue transistor Vibrato",
+  "category": "Organ",
+  "tags": [
+    "orgue",
+    "organ",
+    "transistor",
+    "vibrato"
+  ],
+  "group": "Orgue transistor",
+  "sound": {
+    "source": "factory:transistor:1",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "voice.mode": "poly",
+    "amp.attack": 4,
+    "amp.decay": 400,
+    "amp.sustain": 1,
+    "amp.release": 90,
+    "reverb.mix": 0.15,
+    "chorus.on": true,
+    "chorus.mix": 0.2
+  }
+}

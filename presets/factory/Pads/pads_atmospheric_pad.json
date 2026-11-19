@@ -1,0 +1,32 @@
+{
+  "name": "Pads - Atmospheric Pad",
+  "category": "Pads",
+  "tags": [
+    "pad",
+    "nappe",
+    "atmosphérique",
+    "atmospheric",
+    "ambient"
+  ],
+  "sound": {
+    "source": "factory:atmopad:0",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "voice.mode": "poly",
+    "amp.attack": 1500,
+    "amp.decay": 1500,
+    "amp.sustain": 0.85,
+    "amp.release": 3500,
+    "sample.loop": true,
+    "reverb.mix": 0.55,
+    "reverb.size": 0.75,
+    "lfo.rate": 0.12,
+    "lfo.depth": 0.3,
+    "chorus.on": true,
+    "chorus.mix": 0.45,
+    "reverb.decay": 5.5,
+    "width": 1.8
+  }
+}

@@ -19,5 +19,6 @@
     "reverb.mix": 0.45,
     "chorus.on": true,
     "chorus.mix": 0.35
-  }
+  },
+  "group": "Flûtes"
 }

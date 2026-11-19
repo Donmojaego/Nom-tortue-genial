@@ -19,5 +19,6 @@
     "voice.mode": "poly",
     "reverb.mix": 0.3,
     "width": 1.3
-  }
+  },
+  "group": "Sections"
 }

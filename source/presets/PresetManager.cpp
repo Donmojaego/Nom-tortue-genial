@@ -31,6 +31,7 @@ void PresetManager::addFromJson (const juce::String& json, const juce::File& fil
     Preset p;
     p.name = v.getProperty ("name", file.getFileNameWithoutExtension()).toString();
     p.category = v.getProperty ("category", "Divers").toString();
+    p.group = v.getProperty ("group", "").toString();
     if (auto* t = v.getProperty ("tags", {}).getArray()) for (auto& x : *t) p.tags.add (x.toString());
     auto snd = v.getProperty ("sound", {});
     p.source = snd.getProperty ("source", "factory:ep").toString();
@@ -75,7 +76,7 @@ void PresetManager::scan()
         bankList.push_back (info);
     }
 
-    static const juce::StringArray order { "Suitcase", "Piano", "Strings", "Brass", "Winds", "Mallets", "Leads", "Pads",
+    static const juce::StringArray order { "Suitcase", "Piano", "Organ", "Chords", "Strings", "Brass", "Winds", "Mallets", "Leads", "Pads",
                                            "Bass", "Sub", "808", "Drums", "Synth", "FX", "Divers" };
     std::stable_sort (presets.begin(), presets.end(), [] (const Preset& a, const Preset& b)
     {
@@ -98,7 +99,7 @@ juce::String PresetManager::categoryFromManifest (const juce::String& v)
         { "winds", "Winds" }, { "flute", "Winds" }, { "mallets", "Mallets" }, { "mallet", "Mallets" },
         { "lead", "Leads" }, { "leads", "Leads" }, { "pad", "Pads" }, { "pads", "Pads" },
         { "bass", "Bass" }, { "sub", "Sub" }, { "808", "808" }, { "drums", "Drums" }, { "drum", "Drums" },
-        { "synth", "Synth" }, { "fx", "FX" } };
+        { "synth", "Synth" }, { "fx", "FX" }, { "organ", "Organ" }, { "orgue", "Organ" }, { "chords", "Chords" }, { "chord", "Chords" } };
     for (auto& m : map) if (k == m.first) return m.second;
     return "Divers";   // catégorie inconnue d'une ancienne banque : le son reste utilisable
 }

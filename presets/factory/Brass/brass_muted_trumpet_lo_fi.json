@@ -20,5 +20,6 @@
     "reverb.mix": 0.25,
     "filter": 2200,
     "filter.res": 0.3
-  }
+  },
+  "group": "Trompettes"
 }

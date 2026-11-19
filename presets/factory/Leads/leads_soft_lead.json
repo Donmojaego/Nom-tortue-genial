@@ -1,0 +1,29 @@
+{
+  "name": "Leads - Soft Lead",
+  "category": "Leads",
+  "tags": [
+    "lead",
+    "doux",
+    "soft",
+    "mélodie",
+    "melody"
+  ],
+  "sound": {
+    "source": "factory:softlead:0",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "voice.mode": "mono",
+    "glide": 60,
+    "amp.attack": 3,
+    "amp.decay": 600,
+    "amp.sustain": 0.85,
+    "amp.release": 250,
+    "sample.loop": true,
+    "reverb.mix": 0.25,
+    "delay.on": true,
+    "delay.time": 0.33,
+    "delay.mix": 0.12
+  }
+}

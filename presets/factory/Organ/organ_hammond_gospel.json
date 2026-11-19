@@ -1,0 +1,27 @@
+{
+  "name": "Organ - Hammond Gospel",
+  "category": "Organ",
+  "tags": [
+    "orgue",
+    "organ",
+    "hammond",
+    "gospel",
+    "leslie"
+  ],
+  "group": "Hammond",
+  "sound": {
+    "source": "factory:hammond:1",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "voice.mode": "poly",
+    "amp.attack": 4,
+    "amp.decay": 400,
+    "amp.sustain": 1,
+    "amp.release": 90,
+    "reverb.mix": 0.22,
+    "rotary.on": true,
+    "rotary.speed": "slow"
+  }
+}
