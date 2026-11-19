@@ -1,0 +1,23 @@
+{
+  "name": "Mallets - Music Box Glock",
+  "category": "Mallets",
+  "tags": [
+    "glockenspiel",
+    "boîte à musique"
+  ],
+  "sound": {
+    "source": "factory:glock:0",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "amp.attack": 0,
+    "amp.decay": 4000,
+    "amp.sustain": 1,
+    "amp.release": 1200,
+    "voice.mode": "poly",
+    "reverb.mix": 0.35,
+    "pitch": 12,
+    "filter": 7000
+  }
+}

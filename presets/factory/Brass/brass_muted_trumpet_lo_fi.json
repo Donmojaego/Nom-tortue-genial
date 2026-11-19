@@ -1,0 +1,24 @@
+{
+  "name": "Brass - Muted Trumpet Lo-fi",
+  "category": "Brass",
+  "tags": [
+    "trompette",
+    "lo-fi",
+    "jazz"
+  ],
+  "sound": {
+    "source": "factory:trumpet:0",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "amp.attack": 15,
+    "amp.decay": 400,
+    "amp.sustain": 1,
+    "amp.release": 220,
+    "voice.mode": "poly",
+    "reverb.mix": 0.25,
+    "filter": 2200,
+    "filter.res": 0.3
+  }
+}

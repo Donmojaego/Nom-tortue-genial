@@ -1,0 +1,25 @@
+{
+  "name": "Brass - Baritone Sax Funk",
+  "category": "Brass",
+  "tags": [
+    "saxophone",
+    "funk"
+  ],
+  "sound": {
+    "source": "factory:sax:0",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "amp.attack": 15,
+    "amp.decay": 300,
+    "amp.sustain": 0.4,
+    "amp.release": 220,
+    "voice.mode": "poly",
+    "reverb.mix": 0.18,
+    "pitch": -12,
+    "drive.on": true,
+    "drive.gain": 0.2,
+    "drive.mix": 0.25
+  }
+}

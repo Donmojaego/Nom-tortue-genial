@@ -194,6 +194,30 @@ P += [
  preset("Bass - Afro Highlife Bass", "Bass", ["afrobeat", "highlife", "fingered"], "factory:ksbass:0", {**BASS, "filter": 2600, "eq.low": 2}),
 ]
 
+# ===== v0.2.1 : +20 presets d'instruments =====
+P += [
+ preset("Strings - Afro Violin Riff", "Strings", ["violon", "afrobeat", "amapiano"], "factory:violin:0", {**BOW, "amp.attack": 20, "amp.decay": 300, "amp.sustain": 0.6, "delay.on": True, "delay.time": 0.33, "delay.mix": 0.12}),
+ preset("Strings - Lo-fi Tape Strings", "Strings", ["cordes", "lo-fi"], "factory:strings:1", {**BOW, "filter": 2500, "lfo.rate": 0.4, "lfo.depth": 0.12, "drive.on": True, "drive.gain": 0.2, "drive.mix": 0.25}),
+ preset("Strings - Wide Epic Cellos", "Strings", ["violoncelle", "épique", "cinématique"], "factory:cello:0", {**BOW, "amp.attack": 200, "chorus.on": True, "chorus.mix": 0.25, "width": 1.6, "reverb.mix": 0.4}),
+ preset("Strings - Pizz Trap Bounce", "Strings", ["pizzicato", "trap"], "factory:pizz:0", {**MAL, "amp.release": 200, "delay.on": True, "delay.time": 0.33, "delay.mix": 0.2}),
+ preset("Strings - Tremolo Suspense", "Strings", ["cordes", "suspense", "cinématique"], "factory:strings:1", {**BOW, "stutter.on": True, "stutter.division": "1/32", "stutter.depth": 0.7, "stutter.mix": 0.8, "reverb.mix": 0.4}),
+ preset("Brass - Gospel Horns", "Brass", ["cuivres", "gospel", "soul"], "factory:brass:0", {**BLOW, "amp.attack": 30, "reverb.mix": 0.3, "width": 1.3}),
+ preset("Brass - Drill Brass Hit", "Brass", ["cuivres", "drill", "stab"], "factory:brass:1", {**BLOW, "pitch": -12, "amp.decay": 350, "amp.sustain": 0.1, "transient.punch": 6, "reverb.mix": 0.3}),
+ preset("Brass - Muted Trumpet Lo-fi", "Brass", ["trompette", "lo-fi", "jazz"], "factory:trumpet:0", {**BLOW, "filter": 2200, "filter.res": 0.3, "reverb.mix": 0.25}),
+ preset("Brass - Sax RnB Ballad", "Brass", ["saxophone", "rnb", "ballade"], "factory:sax:0", {**BLOW, "amp.attack": 40, "voice.mode": "legato", "glide": 80, "reverb.mix": 0.35, "reverb.size": 0.7}),
+ preset("Brass - Baritone Sax Funk", "Brass", ["saxophone", "funk"], "factory:sax:0", {**BLOW, "pitch": -12, "amp.decay": 300, "amp.sustain": 0.4, "drive.on": True, "drive.gain": 0.2, "drive.mix": 0.25}),
+ preset("Winds - Pan Flute Island", "Winds", ["flûte", "dancehall", "ambient"], "factory:flute:0", {**BLOW, "amp.attack": 30, "filter": 4500, "reverb.mix": 0.4, "delay.on": True, "delay.time": 0.33, "delay.mix": 0.15}),
+ preset("Winds - Piccolo Bright", "Winds", ["flûte", "piccolo"], "factory:flute:0", {**BLOW, "pitch": 12, "eq.high": 2, "reverb.mix": 0.25}),
+ preset("Winds - Low Flute Dark", "Winds", ["flûte", "sombre", "drill"], "factory:flute:0", {**BLOW, "pitch": -12, "filter": 2400, "reverb.mix": 0.35}),
+ preset("Mallets - Kalimba Afro Loop", "Mallets", ["kalimba", "afrobeat"], "factory:kalimba:0", {**MAL, "amp.release": 500, "chorus.on": True, "chorus.mix": 0.2}),
+ preset("Mallets - Marimba Dancehall", "Mallets", ["marimba", "dancehall"], "factory:marimba:0", {**MAL, "amp.release": 350, "transient.punch": 3, "delay.on": True, "delay.time": 0.33, "delay.mix": 0.1}),
+ preset("Mallets - Vibes Neo Soul", "Mallets", ["vibraphone", "neo soul"], "factory:vibes:1", {**MAL, "amp.release": 2000, "chorus.on": True, "chorus.mix": 0.25, "reverb.mix": 0.3}),
+ preset("Mallets - Music Box Glock", "Mallets", ["glockenspiel", "boîte à musique"], "factory:glock:0", {**MAL, "pitch": 12, "filter": 7000, "reverb.mix": 0.35}),
+ preset("Bass - Slap Afro Funk", "Bass", ["slap", "afrobeat", "funk"], "factory:ksbass:2", {**BASS, "transient.punch": 3, "filter": 6000}),
+ preset("Bass - Gospel Finger Deep", "Bass", ["fingered", "gospel"], "factory:ksbass:0", {**BASS, "filter": 1600, "eq.low": 3, "glide": 50}),
+ preset("Bass - Upright Lo-fi Loop", "Bass", ["upright", "lo-fi", "boom bap"], "factory:ksbass:3", {**BASS, "voice.mode": "poly", "filter": 1200, "drive.on": True, "drive.gain": 0.2, "drive.mix": 0.25}),
+]
+
 def slug(s):
     return re.sub(r"[^a-z0-9]+", "_", s.lower()).strip("_")
 

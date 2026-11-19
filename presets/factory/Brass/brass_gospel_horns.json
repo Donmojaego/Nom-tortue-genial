@@ -1,0 +1,23 @@
+{
+  "name": "Brass - Gospel Horns",
+  "category": "Brass",
+  "tags": [
+    "cuivres",
+    "gospel",
+    "soul"
+  ],
+  "sound": {
+    "source": "factory:brass:0",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "amp.attack": 30,
+    "amp.decay": 400,
+    "amp.sustain": 1,
+    "amp.release": 220,
+    "voice.mode": "poly",
+    "reverb.mix": 0.3,
+    "width": 1.3
+  }
+}

@@ -4,6 +4,9 @@
 #include "engine/SampleEngine.h"
 #include "engine/FxRack.h"
 #include "presets/PresetManager.h"
+#include <array>
+#include <map>
+#include <vector>
 
 class TortueGenialProcessor : public juce::AudioProcessor, private juce::Timer
 {

@@ -1,6 +1,9 @@
 #pragma once
 #include "PluginProcessor.h"
 #include <juce_gui_extra/juce_gui_extra.h>
+#include <map>
+#include <optional>
+#include <set>
 
 // Préférences d'interface (apparence, taille…) : communes à tous les projets,
 // séparées du son, des presets et de l'automation.

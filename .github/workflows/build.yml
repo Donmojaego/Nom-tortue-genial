@@ -5,11 +5,6 @@ on:
     branches: [ main ]
     tags: [ 'v*' ]
   workflow_dispatch:
-    inputs:
-      macos:
-        description: "Compiler aussi la version macOS (plus coûteux en minutes)"
-        type: boolean
-        default: false
 
 permissions:
   contents: write
@@ -98,30 +93,76 @@ jobs:
           body: |
             Installeur Windows : télécharger **TortueGenial-Setup-${{ steps.v.outputs.version }}.exe**, l'ouvrir et suivre les étapes.
             Puis dans FL Studio : Options > Manage plugins > Find installed plugins.
+
+            Mac (Apple Silicon et Intel, macOS 11+) : télécharger **TortueGenial-macOS-${{ steps.v.outputs.version }}.dmg**, l'ouvrir, puis clic droit > Ouvrir sur « Installer Tortue Genial.pkg ».
           files: |
             installer/windows/output/*.exe
             TortueGenial-VST3-Windows-*.zip
 
   macos:
-    name: macOS AU + VST3 (non signé)
-    if: ${{ inputs.macos || startsWith(github.ref, 'refs/tags/v') }}
+    name: macOS AU + VST3 + DMG (Apple Silicon et Intel)
     runs-on: macos-14
     steps:
       - uses: actions/checkout@v4
+
+      - name: Version
+        id: v
+        run: echo "version=$(grep -Eo 'VERSION [0-9.]+ LANGUAGES' CMakeLists.txt | awk '{print $2}')" >> "$GITHUB_OUTPUT"
+
       - name: Cache JUCE
         uses: actions/cache@v4
         with:
           path: build/_deps
           key: juce-8.0.15-macos
+
       - name: Configuration
-        run: cmake -B build -G Xcode
+        run: cmake -B build -G Xcode -DCMAKE_OSX_ARCHITECTURES="arm64;x86_64" -DCMAKE_OSX_DEPLOYMENT_TARGET=11.0
+
       - name: Compilation
-        run: cmake --build build --config Release --target TortueGenial_VST3 TortueGenial_AU -- -quiet
-      - name: Paquet
+        run: cmake --build build --config Release --target TortueGenial_VST3 TortueGenial_AU TortueGenial_Standalone --parallel -- -quiet
+
+      - name: Vérification (architectures + Audio Unit)
         run: |
-          cd build/TortueGenial_artefacts/Release
-          zip -qry "$GITHUB_WORKSPACE/TortueGenial-macOS.zip" VST3/TortueGenial.vst3 AU/TortueGenial.component
+          R=build/TortueGenial_artefacts/Release
+          lipo -info "$R/AU/TortueGenial.component/Contents/MacOS/TortueGenial"
+          lipo -info "$R/VST3/TortueGenial.vst3/Contents/MacOS/TortueGenial"
+          mkdir -p ~/Library/Audio/Plug-Ins/Components
+          cp -R "$R/AU/TortueGenial.component" ~/Library/Audio/Plug-Ins/Components/
+          codesign --force --deep --sign - ~/Library/Audio/Plug-Ins/Components/TortueGenial.component
+          killall -9 AudioComponentRegistrar 2>/dev/null || true
+          sleep 3
+          if auval -v aumu TgSp Rmlb > auval.txt 2>&1; then
+            echo "::notice title=auval::$(tail -n 3 auval.txt | tr '\n' ' ')"
+          else
+            echo "::error title=auval::$(tail -n 40 auval.txt | sed 's/%/%25/g' | awk '{printf "%s%%0A", $0}')"
+            exit 1
+          fi
+
+      - name: Validation VST3 (pluginval)
+        continue-on-error: true
+        run: |
+          curl -sL -o pv.zip https://github.com/Tracktion/pluginval/releases/latest/download/pluginval_macOS.zip
+          unzip -qo pv.zip
+          if ./pluginval.app/Contents/MacOS/pluginval --strictness-level 5 --timeout-ms 180000 build/TortueGenial_artefacts/Release/VST3/TortueGenial.vst3 > pv.txt 2>&1; then
+            echo "::notice title=pluginval macOS::$(tail -n 2 pv.txt | tr '\n' ' ')"
+          else
+            echo "::error title=pluginval macOS::$(tail -n 60 pv.txt | sed 's/%/%25/g' | awk '{printf "%s%%0A", $0}')"
+            exit 1
+          fi
+
+      - name: Installeur DMG
+        run: installer/macos/build_dmg.sh "${{ steps.v.outputs.version }}" build/TortueGenial_artefacts/Release
+
       - uses: actions/upload-artifact@v4
         with:
-          name: TortueGenial-macOS
-          path: TortueGenial-macOS.zip
+          name: TortueGenial-macOS-${{ steps.v.outputs.version }}
+          path: TortueGenial-macOS-*.dmg
+
+      - name: Publication dans Releases
+        if: github.ref == 'refs/heads/main' || startsWith(github.ref, 'refs/tags/v')
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v${{ steps.v.outputs.version }}
+          prerelease: true
+          target_commitish: ${{ github.sha }}
+          files: TortueGenial-macOS-*.dmg

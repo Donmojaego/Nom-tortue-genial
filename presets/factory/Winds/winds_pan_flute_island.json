@@ -1,0 +1,26 @@
+{
+  "name": "Winds - Pan Flute Island",
+  "category": "Winds",
+  "tags": [
+    "flûte",
+    "dancehall",
+    "ambient"
+  ],
+  "sound": {
+    "source": "factory:flute:0",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "amp.attack": 30,
+    "amp.decay": 400,
+    "amp.sustain": 1,
+    "amp.release": 220,
+    "voice.mode": "poly",
+    "reverb.mix": 0.4,
+    "filter": 4500,
+    "delay.on": true,
+    "delay.time": 0.33,
+    "delay.mix": 0.15
+  }
+}

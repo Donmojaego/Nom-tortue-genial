@@ -1,0 +1,24 @@
+{
+  "name": "Brass - Drill Brass Hit",
+  "category": "Brass",
+  "tags": [
+    "cuivres",
+    "drill",
+    "stab"
+  ],
+  "sound": {
+    "source": "factory:brass:1",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "amp.attack": 15,
+    "amp.decay": 350,
+    "amp.sustain": 0.1,
+    "amp.release": 220,
+    "voice.mode": "poly",
+    "reverb.mix": 0.3,
+    "pitch": -12,
+    "transient.punch": 6
+  }
+}

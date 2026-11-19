@@ -1,0 +1,24 @@
+{
+  "name": "Brass - Sax RnB Ballad",
+  "category": "Brass",
+  "tags": [
+    "saxophone",
+    "rnb",
+    "ballade"
+  ],
+  "sound": {
+    "source": "factory:sax:0",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "amp.attack": 40,
+    "amp.decay": 400,
+    "amp.sustain": 1,
+    "amp.release": 220,
+    "voice.mode": "legato",
+    "reverb.mix": 0.35,
+    "glide": 80,
+    "reverb.size": 0.7
+  }
+}

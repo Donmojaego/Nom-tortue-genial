@@ -1,0 +1,26 @@
+{
+  "name": "Strings - Wide Epic Cellos",
+  "category": "Strings",
+  "tags": [
+    "violoncelle",
+    "épique",
+    "cinématique"
+  ],
+  "sound": {
+    "source": "factory:cello:0",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "amp.attack": 200,
+    "amp.decay": 500,
+    "amp.sustain": 1,
+    "amp.release": 450,
+    "voice.mode": "poly",
+    "reverb.mix": 0.4,
+    "reverb.size": 0.65,
+    "chorus.on": true,
+    "chorus.mix": 0.25,
+    "width": 1.6
+  }
+}
