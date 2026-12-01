@@ -1,0 +1,243 @@
+{
+  "name": "Piano - Workstation Grand Lo-Fi",
+  "category": "Piano",
+  "group": "Pianos à queue",
+  "tags": [
+    "piano",
+    "soundfont",
+    "multi",
+    "lo-fi",
+    "synthé à base d'échantillons"
+  ],
+  "sound": {
+    "source": "multi",
+    "rootNote": -1,
+    "transpose": 0,
+    "zones": [
+      {
+        "file": "SF/workstation_grand/00_F0.ogg",
+        "root": 17,
+        "tune": -1.0,
+        "lo": 0,
+        "hi": 18,
+        "loopStart": 69022,
+        "loopEnd": 88488
+      },
+      {
+        "file": "SF/workstation_grand/01_B0.ogg",
+        "root": 23,
+        "tune": 4.6,
+        "lo": 19,
+        "hi": 21,
+        "loopStart": 77490,
+        "loopEnd": 93227
+      },
+      {
+        "file": "SF/workstation_grand/02_B0.ogg",
+        "root": 23,
+        "tune": 4.6,
+        "lo": 22,
+        "hi": 25,
+        "loopStart": 77490,
+        "loopEnd": 93227
+      },
+      {
+        "file": "SF/workstation_grand/03_F1.ogg",
+        "root": 29,
+        "tune": 7.5,
+        "lo": 26,
+        "hi": 31,
+        "loopStart": 88677,
+        "loopEnd": 128616
+      },
+      {
+        "file": "SF/workstation_grand/04_Gs1.ogg",
+        "root": 32,
+        "tune": 2.2,
+        "lo": 32,
+        "hi": 34,
+        "loopStart": 114996,
+        "loopEnd": 146618
+      },
+      {
+        "file": "SF/workstation_grand/05_B1.ogg",
+        "root": 35,
+        "tune": 6.6,
+        "lo": 35,
+        "hi": 39,
+        "loopStart": 178467,
+        "loopEnd": 207747
+      },
+      {
+        "file": "SF/workstation_grand/06_F2.ogg",
+        "root": 41,
+        "tune": 4.8,
+        "lo": 40,
+        "hi": 43,
+        "loopStart": 115444,
+        "loopEnd": 138820
+      },
+      {
+        "file": "SF/workstation_grand/07_Gs2.ogg",
+        "root": 44,
+        "tune": 7.8,
+        "lo": 44,
+        "hi": 46,
+        "loopStart": 132864,
+        "loopEnd": 184312
+      },
+      {
+        "file": "SF/workstation_grand/08_B2.ogg",
+        "root": 47,
+        "tune": 5.5,
+        "lo": 47,
+        "hi": 51,
+        "loopStart": 150261,
+        "loopEnd": 173493
+      },
+      {
+        "file": "SF/workstation_grand/09_D3.ogg",
+        "root": 50,
+        "tune": 7.4,
+        "lo": 52,
+        "hi": 54,
+        "loopStart": 118161,
+        "loopEnd": 139494
+      },
+      {
+        "file": "SF/workstation_grand/10_G3.ogg",
+        "root": 55,
+        "tune": 4.1,
+        "lo": 55,
+        "hi": 56,
+        "loopStart": 110121,
+        "loopEnd": 132857
+      },
+      {
+        "file": "SF/workstation_grand/11_As3.ogg",
+        "root": 58,
+        "tune": 7.5,
+        "lo": 57,
+        "hi": 63,
+        "loopStart": 97356,
+        "loopEnd": 118171
+      },
+      {
+        "file": "SF/workstation_grand/12_F4.ogg",
+        "root": 65,
+        "tune": -1.0,
+        "lo": 64,
+        "hi": 67,
+        "loopStart": 153344,
+        "loopEnd": 171008
+      },
+      {
+        "file": "SF/workstation_grand/13_Gs4.ogg",
+        "root": 68,
+        "tune": 2.5,
+        "lo": 68,
+        "hi": 70,
+        "loopStart": 146432,
+        "loopEnd": 162590
+      },
+      {
+        "file": "SF/workstation_grand/14_Gs4.ogg",
+        "root": 68,
+        "tune": 2.5,
+        "lo": 71,
+        "hi": 75,
+        "loopStart": 146432,
+        "loopEnd": 162590
+      },
+      {
+        "file": "SF/workstation_grand/15_Fs5.ogg",
+        "root": 78,
+        "tune": 2.4,
+        "lo": 76,
+        "hi": 82,
+        "loopStart": 82125,
+        "loopEnd": 89809
+      },
+      {
+        "file": "SF/workstation_grand/16_B5.ogg",
+        "root": 83,
+        "tune": 3.8,
+        "lo": 83,
+        "hi": 85,
+        "loopStart": 81920,
+        "loopEnd": 114688
+      },
+      {
+        "file": "SF/workstation_grand/17_D6.ogg",
+        "root": 86,
+        "tune": 1.6,
+        "lo": 86,
+        "hi": 90,
+        "loopStart": 82048,
+        "loopEnd": 90235
+      },
+      {
+        "file": "SF/workstation_grand/18_F6.ogg",
+        "root": 89,
+        "tune": 4.5,
+        "lo": 91,
+        "hi": 94,
+        "loopStart": 61567,
+        "loopEnd": 69177
+      },
+      {
+        "file": "SF/workstation_grand/19_B6.ogg",
+        "root": 95,
+        "tune": 2.7,
+        "lo": 95,
+        "hi": 97,
+        "loopStart": 42752,
+        "loopEnd": 56192
+      },
+      {
+        "file": "SF/workstation_grand/20_D7.ogg",
+        "root": 98,
+        "tune": -1.0,
+        "lo": 98,
+        "hi": 102,
+        "loopStart": 45952,
+        "loopEnd": 52864
+      },
+      {
+        "file": "SF/workstation_grand/21_Gs7.ogg",
+        "root": 104,
+        "tune": -1.2,
+        "lo": 103,
+        "hi": 106
+      },
+      {
+        "file": "SF/workstation_grand/22_Gs7.ogg",
+        "root": 104,
+        "tune": -1.0,
+        "lo": 107,
+        "hi": 110
+      },
+      {
+        "file": "SF/workstation_grand/23_Gs7.ogg",
+        "root": 104,
+        "tune": -1.0,
+        "lo": 111,
+        "hi": 115
+      }
+    ]
+  },
+  "params": {
+    "amp.attack": 1,
+    "amp.decay": 4000,
+    "amp.sustain": 0.2,
+    "amp.release": 650,
+    "voice.mode": "poly",
+    "reverb.mix": 0.14,
+    "filter": 3000,
+    "drive.on": true,
+    "drive.gain": 0.3,
+    "drive.mix": 0.35,
+    "chorus.on": true,
+    "chorus.mix": 0.2
+  }
+}

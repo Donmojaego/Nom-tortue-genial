@@ -1,0 +1,24 @@
+{
+  "name": "808 - 808 01",
+  "category": "808",
+  "group": "One-shots",
+  "tags": [
+    "808",
+    "basse",
+    "sample"
+  ],
+  "sound": {
+    "source": "file:OS/basse/bass_1_E1.ogg",
+    "rootNote": 28,
+    "tune": 3.0,
+    "transpose": 0
+  },
+  "params": {
+    "amp.attack": 0.5,
+    "amp.decay": 4000,
+    "amp.sustain": 1.0,
+    "amp.release": 120,
+    "voice.mode": "mono",
+    "reverb.on": false
+  }
+}

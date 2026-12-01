@@ -1,0 +1,95 @@
+{
+  "name": "Chords - Harpe Multi",
+  "category": "Chords",
+  "group": "Harpe",
+  "tags": [
+    "harpe",
+    "harpe",
+    "sample",
+    "multi"
+  ],
+  "sound": {
+    "source": "multi",
+    "rootNote": -1,
+    "transpose": 0,
+    "zones": [
+      {
+        "file": "OS/harpe_charp/As1.ogg",
+        "root": 34,
+        "tune": 1.0,
+        "lo": 22,
+        "hi": 39
+      },
+      {
+        "file": "OS/harpe_charp/Gs2.ogg",
+        "root": 44,
+        "tune": 5.0,
+        "lo": 40,
+        "hi": 49
+      },
+      {
+        "file": "OS/harpe_charp/Fs3.ogg",
+        "root": 54,
+        "tune": 2.0,
+        "lo": 50,
+        "hi": 55
+      },
+      {
+        "file": "OS/harpe_charp/Gs3.ogg",
+        "root": 56,
+        "tune": 8.0,
+        "lo": 56,
+        "hi": 58
+      },
+      {
+        "file": "OS/harpe_charp/Cs4.ogg",
+        "root": 61,
+        "tune": 0.0,
+        "lo": 59,
+        "hi": 62
+      },
+      {
+        "file": "OS/harpe_charp/Ds4.ogg",
+        "root": 63,
+        "tune": 0.0,
+        "lo": 63,
+        "hi": 65
+      },
+      {
+        "file": "OS/harpe_charp/Gs4.ogg",
+        "root": 68,
+        "tune": 2.0,
+        "lo": 66,
+        "hi": 70
+      },
+      {
+        "file": "OS/harpe_charp/Cs5.ogg",
+        "root": 73,
+        "tune": 1.0,
+        "lo": 71,
+        "hi": 78
+      },
+      {
+        "file": "OS/harpe_charp/B5.ogg",
+        "root": 83,
+        "tune": 3.0,
+        "lo": 79,
+        "hi": 86
+      },
+      {
+        "file": "OS/harpe_charp/Fs6.ogg",
+        "root": 90,
+        "tune": 13.0,
+        "lo": 87,
+        "hi": 102
+      }
+    ]
+  },
+  "params": {
+    "amp.attack": 0.5,
+    "amp.decay": 4000,
+    "amp.sustain": 1.0,
+    "amp.release": 250,
+    "voice.mode": "poly"
+  }
+}

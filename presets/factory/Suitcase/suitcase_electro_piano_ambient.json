@@ -1,0 +1,48 @@
+{
+  "name": "Suitcase - Electro Piano Ambient",
+  "category": "Suitcase",
+  "group": "Pianos électriques",
+  "tags": [
+    "suitcase",
+    "soundfont",
+    "multi",
+    "ambient",
+    "synthé à base d'échantillons"
+  ],
+  "sound": {
+    "source": "multi",
+    "rootNote": -1,
+    "transpose": 0,
+    "zones": [
+      {
+        "file": "SF/electro_piano/00_C4.ogg",
+        "root": 60,
+        "tune": -498.7,
+        "lo": 0,
+        "hi": 67,
+        "loopStart": 61763,
+        "loopEnd": 72774
+      },
+      {
+        "file": "SF/electro_piano/01_C4.ogg",
+        "root": 60,
+        "tune": 1702.6,
+        "lo": 68,
+        "hi": 127,
+        "loopStart": 29963,
+        "loopEnd": 43853
+      }
+    ]
+  },
+  "params": {
+    "amp.attack": 160,
+    "amp.decay": 4000,
+    "amp.sustain": 0.5,
+    "amp.release": 2400,
+    "voice.mode": "poly",
+    "reverb.mix": 0.45,
+    "reverb.size": 0.85,
+    "reverb.decay": 4.5,
+    "width": 1.4
+  }
+}

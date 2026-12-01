@@ -1,0 +1,66 @@
+{
+  "name": "Suitcase - Epiano Classic Ambient",
+  "category": "Suitcase",
+  "group": "Pianos électriques",
+  "tags": [
+    "suitcase",
+    "soundfont",
+    "multi",
+    "ambient",
+    "synthé à base d'échantillons"
+  ],
+  "sound": {
+    "source": "multi",
+    "rootNote": -1,
+    "transpose": 0,
+    "zones": [
+      {
+        "file": "SF/epiano_classic/00_E2.ogg",
+        "root": 40,
+        "tune": 9.0,
+        "lo": 36,
+        "hi": 47,
+        "loopStart": 33326,
+        "loopEnd": 58700
+      },
+      {
+        "file": "SF/epiano_classic/01_G3.ogg",
+        "root": 55,
+        "tune": 6.1,
+        "lo": 48,
+        "hi": 61,
+        "loopStart": 28121,
+        "loopEnd": 44107
+      },
+      {
+        "file": "SF/epiano_classic/02_G4.ogg",
+        "root": 67,
+        "tune": 5.9,
+        "lo": 62,
+        "hi": 71,
+        "loopStart": 41951,
+        "loopEnd": 54367
+      },
+      {
+        "file": "SF/epiano_classic/03_C5.ogg",
+        "root": 72,
+        "tune": 8.3,
+        "lo": 72,
+        "hi": 84,
+        "loopStart": 33992,
+        "loopEnd": 46130
+      }
+    ]
+  },
+  "params": {
+    "amp.attack": 160,
+    "amp.decay": 4000,
+    "amp.sustain": 0.5,
+    "amp.release": 2400,
+    "voice.mode": "poly",
+    "reverb.mix": 0.45,
+    "reverb.size": 0.85,
+    "reverb.decay": 4.5,
+    "width": 1.4
+  }
+}

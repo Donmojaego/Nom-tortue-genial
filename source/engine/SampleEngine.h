@@ -2,6 +2,7 @@
 #include "FactorySounds.h"
 #include <juce_audio_basics/juce_audio_basics.h>
 #include <array>
+#include <vector>
 #include <atomic>
 
 namespace tg
@@ -11,6 +12,9 @@ struct Instrument
 {
     SoundPtr main;
     std::array<SoundPtr, 8> kit;   // utilisé si isKit (notes 36 à 43, puis répété par octave)
+    // instrument multi-échantillonné (soundfonts, séries de notes) : une zone par plage de touches
+    struct Zone { int lo = 0, hi = 127; SoundPtr sound; };
+    std::vector<Zone> zones;
     bool isKit = false;
     bool oneShot = false;          // drums / FX : la note joue jusqu'au bout
     int transpose = 0;

@@ -1,0 +1,150 @@
+{
+  "name": "Piano - Lo-Fi Tight",
+  "category": "Piano",
+  "group": "Pianos lo-fi",
+  "tags": [
+    "piano",
+    "soundfont",
+    "multi"
+  ],
+  "sound": {
+    "source": "multi",
+    "rootNote": -1,
+    "transpose": 0,
+    "zones": [
+      {
+        "file": "SF/lo_fi_tight/00_F1.ogg",
+        "root": 29,
+        "tune": -0.0,
+        "lo": 21,
+        "hi": 28,
+        "loopStart": 19973,
+        "loopEnd": 31827
+      },
+      {
+        "file": "SF/lo_fi_tight/01_F1.ogg",
+        "root": 29,
+        "tune": -0.0,
+        "lo": 29,
+        "hi": 39,
+        "loopStart": 19973,
+        "loopEnd": 31827
+      },
+      {
+        "file": "SF/lo_fi_tight/02_C2.ogg",
+        "root": 36,
+        "tune": -0.0,
+        "lo": 40,
+        "hi": 47,
+        "loopStart": 22211,
+        "loopEnd": 32283
+      },
+      {
+        "file": "SF/lo_fi_tight/03_Gs2.ogg",
+        "root": 44,
+        "tune": 13.0,
+        "lo": 48,
+        "hi": 54,
+        "loopStart": 27400,
+        "loopEnd": 38897
+      },
+      {
+        "file": "SF/lo_fi_tight/04_Ds3.ogg",
+        "root": 51,
+        "tune": 11.5,
+        "lo": 55,
+        "hi": 58,
+        "loopStart": 23725,
+        "loopEnd": 35192
+      },
+      {
+        "file": "SF/lo_fi_tight/05_Gs3.ogg",
+        "root": 56,
+        "tune": 7.4,
+        "lo": 59,
+        "hi": 65
+      },
+      {
+        "file": "SF/lo_fi_tight/06_Ds4.ogg",
+        "root": 63,
+        "tune": 12.3,
+        "lo": 66,
+        "hi": 71,
+        "loopStart": 23716,
+        "loopEnd": 30992
+      },
+      {
+        "file": "SF/lo_fi_tight/07_A4.ogg",
+        "root": 69,
+        "tune": 9.8,
+        "lo": 72,
+        "hi": 77,
+        "loopStart": 22521,
+        "loopEnd": 22605
+      },
+      {
+        "file": "SF/lo_fi_tight/08_D5.ogg",
+        "root": 74,
+        "tune": 5.8,
+        "lo": 78,
+        "hi": 84
+      },
+      {
+        "file": "SF/lo_fi_tight/09_Gs5.ogg",
+        "root": 80,
+        "tune": 3.3,
+        "lo": 85,
+        "hi": 88
+      },
+      {
+        "file": "SF/lo_fi_tight/10_Cs6.ogg",
+        "root": 85,
+        "tune": 1.9,
+        "lo": 89,
+        "hi": 91,
+        "loopStart": 13865,
+        "loopEnd": 13931
+      },
+      {
+        "file": "SF/lo_fi_tight/11_Cs6.ogg",
+        "root": 85,
+        "tune": 1.9,
+        "lo": 92,
+        "hi": 96,
+        "loopStart": 13865,
+        "loopEnd": 13931
+      },
+      {
+        "file": "SF/lo_fi_tight/12_G6.ogg",
+        "root": 91,
+        "tune": 5.9,
+        "lo": 97,
+        "hi": 101,
+        "loopStart": 19365,
+        "loopEnd": 19445
+      },
+      {
+        "file": "SF/lo_fi_tight/13_D7.ogg",
+        "root": 98,
+        "tune": -1196.7,
+        "lo": 102,
+        "hi": 102
+      },
+      {
+        "file": "SF/lo_fi_tight/14_D7.ogg",
+        "root": 98,
+        "tune": -1196.7,
+        "lo": 103,
+        "hi": 108
+      }
+    ]
+  },
+  "params": {
+    "amp.attack": 1,
+    "amp.decay": 4000,
+    "amp.sustain": 0.2,
+    "amp.release": 650,
+    "voice.mode": "poly",
+    "reverb.mix": 0.14
+  }
+}

@@ -1,0 +1,241 @@
+{
+  "name": "Brass - Trombones Cinéma",
+  "category": "Brass",
+  "group": "Trombones & tubas",
+  "tags": [
+    "brass",
+    "soundfont",
+    "multi"
+  ],
+  "sound": {
+    "source": "multi",
+    "rootNote": -1,
+    "transpose": 0,
+    "zones": [
+      {
+        "file": "SF/trombones_cinema/00_Gs4.ogg",
+        "root": 68,
+        "tune": -2403.7,
+        "lo": 21,
+        "hi": 52,
+        "loopStart": 12313,
+        "loopEnd": 29201
+      },
+      {
+        "file": "SF/trombones_cinema/01_Gs3.ogg",
+        "root": 56,
+        "tune": -1203.7,
+        "lo": 21,
+        "hi": 56,
+        "loopStart": 12313,
+        "loopEnd": 29201
+      },
+      {
+        "file": "SF/trombones_cinema/02_Gs4.ogg",
+        "root": 68,
+        "tune": -2403.7,
+        "lo": 53,
+        "hi": 56,
+        "loopStart": 12313,
+        "loopEnd": 29201
+      },
+      {
+        "file": "SF/trombones_cinema/03_As3.ogg",
+        "root": 58,
+        "tune": -1198.5,
+        "lo": 57,
+        "hi": 59,
+        "loopStart": 12341,
+        "loopEnd": 39749
+      },
+      {
+        "file": "SF/trombones_cinema/04_Gs4.ogg",
+        "root": 68,
+        "tune": -2403.7,
+        "lo": 57,
+        "hi": 68,
+        "loopStart": 12313,
+        "loopEnd": 29201
+      },
+      {
+        "file": "SF/trombones_cinema/05_C4.ogg",
+        "root": 60,
+        "tune": -1199.7,
+        "lo": 60,
+        "hi": 61,
+        "loopStart": 23174,
+        "loopEnd": 46410
+      },
+      {
+        "file": "SF/trombones_cinema/06_D4.ogg",
+        "root": 62,
+        "tune": -1200.7,
+        "lo": 62,
+        "hi": 62,
+        "loopStart": 14175,
+        "loopEnd": 46072
+      },
+      {
+        "file": "SF/trombones_cinema/07_Ds4.ogg",
+        "root": 63,
+        "tune": -1200.0,
+        "lo": 63,
+        "hi": 64,
+        "loopStart": 19643,
+        "loopEnd": 48300
+      },
+      {
+        "file": "SF/trombones_cinema/08_F4.ogg",
+        "root": 65,
+        "tune": -1200.3,
+        "lo": 65,
+        "hi": 66,
+        "loopStart": 15039,
+        "loopEnd": 51230
+      },
+      {
+        "file": "SF/trombones_cinema/09_G4.ogg",
+        "root": 67,
+        "tune": -1197.7,
+        "lo": 67,
+        "hi": 67,
+        "loopStart": 14151,
+        "loopEnd": 36424
+      },
+      {
+        "file": "SF/trombones_cinema/10_Gs4.ogg",
+        "root": 68,
+        "tune": -1198.6,
+        "lo": 68,
+        "hi": 68,
+        "loopStart": 33496,
+        "loopEnd": 53600
+      },
+      {
+        "file": "SF/trombones_cinema/11_As4.ogg",
+        "root": 70,
+        "tune": -2398.5,
+        "lo": 69,
+        "hi": 71,
+        "loopStart": 12341,
+        "loopEnd": 39749
+      },
+      {
+        "file": "SF/trombones_cinema/12_C5.ogg",
+        "root": 72,
+        "tune": -2399.7,
+        "lo": 72,
+        "hi": 73,
+        "loopStart": 23174,
+        "loopEnd": 46410
+      },
+      {
+        "file": "SF/trombones_cinema/13_D5.ogg",
+        "root": 74,
+        "tune": -1199.6,
+        "lo": 72,
+        "hi": 74,
+        "loopStart": 23919,
+        "loopEnd": 46548
+      },
+      {
+        "file": "SF/trombones_cinema/14_D5.ogg",
+        "root": 74,
+        "tune": -2400.7,
+        "lo": 74,
+        "hi": 74,
+        "loopStart": 14175,
+        "loopEnd": 46072
+      },
+      {
+        "file": "SF/trombones_cinema/15_Ds5.ogg",
+        "root": 75,
+        "tune": -1195.1,
+        "lo": 75,
+        "hi": 75,
+        "loopStart": 27735,
+        "loopEnd": 38886
+      },
+      {
+        "file": "SF/trombones_cinema/16_Ds5.ogg",
+        "root": 75,
+        "tune": -2400.0,
+        "lo": 75,
+        "hi": 76,
+        "loopStart": 19643,
+        "loopEnd": 48300
+      },
+      {
+        "file": "SF/trombones_cinema/17_F5.ogg",
+        "root": 77,
+        "tune": -1198.1,
+        "lo": 76,
+        "hi": 87,
+        "loopStart": 21613,
+        "loopEnd": 47096
+      },
+      {
+        "file": "SF/trombones_cinema/18_F5.ogg",
+        "root": 77,
+        "tune": -2400.3,
+        "lo": 77,
+        "hi": 78,
+        "loopStart": 15039,
+        "loopEnd": 51230
+      },
+      {
+        "file": "SF/trombones_cinema/19_G5.ogg",
+        "root": 79,
+        "tune": -2397.7,
+        "lo": 79,
+        "hi": 79,
+        "loopStart": 14151,
+        "loopEnd": 36424
+      },
+      {
+        "file": "SF/trombones_cinema/20_Gs5.ogg",
+        "root": 80,
+        "tune": -2398.6,
+        "lo": 80,
+        "hi": 80,
+        "loopStart": 33496,
+        "loopEnd": 53600
+      },
+      {
+        "file": "SF/trombones_cinema/21_As5.ogg",
+        "root": 82,
+        "tune": -2398.5,
+        "lo": 81,
+        "hi": 83,
+        "loopStart": 24342,
+        "loopEnd": 49595
+      },
+      {
+        "file": "SF/trombones_cinema/22_D6.ogg",
+        "root": 86,
+        "tune": -2399.6,
+        "lo": 84,
+        "hi": 86,
+        "loopStart": 23919,
+        "loopEnd": 46548
+      },
+      {
+        "file": "SF/trombones_cinema/23_Ds6.ogg",
+        "root": 87,
+        "tune": -2395.1,
+        "lo": 87,
+        "hi": 87,
+        "loopStart": 27735,
+        "loopEnd": 38886
+      }
+    ]
+  },
+  "params": {
+    "amp.attack": 8,
+    "amp.decay": 400,
+    "amp.sustain": 1.0,
+    "amp.release": 280,
+    "voice.mode": "poly",
+    "reverb.mix": 0.12
+  }
+}

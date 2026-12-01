@@ -1,0 +1,24 @@
+{
+  "name": "Brass - Cuivres Trap Court 01",
+  "category": "Brass",
+  "group": "One-shots",
+  "tags": [
+    "cuivres",
+    "cuivres brass",
+    "sample"
+  ],
+  "sound": {
+    "source": "file:OS/cuivres_brass/lex_instrument_trap_brass_stc_short_1_C3.ogg",
+    "rootNote": 48,
+    "tune": -1.0,
+    "transpose": 0
+  },
+  "params": {
+    "amp.attack": 8,
+    "amp.decay": 400,
+    "amp.sustain": 1.0,
+    "amp.release": 280,
+    "voice.mode": "poly",
+    "reverb.mix": 0.12
+  }
+}

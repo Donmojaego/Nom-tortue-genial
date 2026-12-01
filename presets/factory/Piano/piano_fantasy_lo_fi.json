@@ -1,0 +1,177 @@
+{
+  "name": "Piano - Fantasy Lo-Fi",
+  "category": "Piano",
+  "group": "Pianos à queue",
+  "tags": [
+    "piano",
+    "soundfont",
+    "multi",
+    "lo-fi",
+    "synthé à base d'échantillons"
+  ],
+  "sound": {
+    "source": "multi",
+    "rootNote": -1,
+    "transpose": 0,
+    "zones": [
+      {
+        "file": "SF/fantasy/00_C4.ogg",
+        "root": 60,
+        "tune": -3603.0,
+        "lo": 0,
+        "hi": 31,
+        "loopStart": 74551,
+        "loopEnd": 79899
+      },
+      {
+        "file": "SF/fantasy/01_C4.ogg",
+        "root": 60,
+        "tune": -500.7,
+        "lo": 0,
+        "hi": 70,
+        "loopStart": 61763,
+        "loopEnd": 72774
+      },
+      {
+        "file": "SF/fantasy/02_C4.ogg",
+        "root": 60,
+        "tune": -494.9,
+        "lo": 0,
+        "hi": 67,
+        "loopStart": 60969,
+        "loopEnd": 73308
+      },
+      {
+        "file": "SF/fantasy/03_C4.ogg",
+        "root": 60,
+        "tune": -2387.2,
+        "lo": 32,
+        "hi": 37,
+        "loopStart": 75360,
+        "loopEnd": 77400
+      },
+      {
+        "file": "SF/fantasy/04_C4.ogg",
+        "root": 60,
+        "tune": -1689.5,
+        "lo": 38,
+        "hi": 44,
+        "loopStart": 46555,
+        "loopEnd": 48360
+      },
+      {
+        "file": "SF/fantasy/05_C4.ogg",
+        "root": 60,
+        "tune": -1195.4,
+        "lo": 45,
+        "hi": 52,
+        "loopStart": 53259,
+        "loopEnd": 54607
+      },
+      {
+        "file": "SF/fantasy/06_C4.ogg",
+        "root": 60,
+        "tune": 1214.2,
+        "lo": 45,
+        "hi": 127,
+        "loopStart": 0,
+        "loopEnd": 29152
+      },
+      {
+        "file": "SF/fantasy/07_C4.ogg",
+        "root": 60,
+        "tune": -493.2,
+        "lo": 53,
+        "hi": 58,
+        "loopStart": 44691,
+        "loopEnd": 44916
+      },
+      {
+        "file": "SF/fantasy/08_C4.ogg",
+        "root": 60,
+        "tune": 6.9,
+        "lo": 57,
+        "hi": 127,
+        "loopStart": 3101,
+        "loopEnd": 54444
+      },
+      {
+        "file": "SF/fantasy/09_C4.ogg",
+        "root": 60,
+        "tune": 7.5,
+        "lo": 59,
+        "hi": 64,
+        "loopStart": 61759,
+        "loopEnd": 63109
+      },
+      {
+        "file": "SF/fantasy/10_C4.ogg",
+        "root": 60,
+        "tune": 705.1,
+        "lo": 65,
+        "hi": 74,
+        "loopStart": 33600,
+        "loopEnd": 34050
+      },
+      {
+        "file": "SF/fantasy/11_C4.ogg",
+        "root": 60,
+        "tune": 1705.3,
+        "lo": 68,
+        "hi": 127,
+        "loopStart": 30468,
+        "loopEnd": 43851
+      },
+      {
+        "file": "SF/fantasy/12_C4.ogg",
+        "root": 60,
+        "tune": 1701.1,
+        "lo": 71,
+        "hi": 127,
+        "loopStart": 29963,
+        "loopEnd": 43853
+      },
+      {
+        "file": "SF/fantasy/13_C4.ogg",
+        "root": 60,
+        "tune": 1904.1,
+        "lo": 75,
+        "hi": 83,
+        "loopStart": 36820,
+        "loopEnd": 37551
+      },
+      {
+        "file": "SF/fantasy/14_C4.ogg",
+        "root": 60,
+        "tune": 2408.5,
+        "lo": 84,
+        "hi": 91,
+        "loopStart": 42918,
+        "loopEnd": 43759
+      },
+      {
+        "file": "SF/fantasy/15_C4.ogg",
+        "root": 60,
+        "tune": 3609.5,
+        "lo": 92,
+        "hi": 127,
+        "loopStart": 24122,
+        "loopEnd": 24689
+      }
+    ]
+  },
+  "params": {
+    "amp.attack": 1,
+    "amp.decay": 4000,
+    "amp.sustain": 0.2,
+    "amp.release": 650,
+    "voice.mode": "poly",
+    "reverb.mix": 0.14,
+    "filter": 3000,
+    "drive.on": true,
+    "drive.gain": 0.3,
+    "drive.mix": 0.35,
+    "chorus.on": true,
+    "chorus.mix": 0.2
+  }
+}

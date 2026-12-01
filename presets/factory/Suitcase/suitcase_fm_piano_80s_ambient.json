@@ -1,0 +1,71 @@
+{
+  "name": "Suitcase - FM Piano 80s Ambient",
+  "category": "Suitcase",
+  "group": "Pianos électriques",
+  "tags": [
+    "suitcase",
+    "soundfont",
+    "multi",
+    "ambient",
+    "synthé à base d'échantillons"
+  ],
+  "sound": {
+    "source": "multi",
+    "rootNote": -1,
+    "transpose": 0,
+    "zones": [
+      {
+        "file": "SF/fm_piano_80s/00_G2.ogg",
+        "root": 43,
+        "tune": -0.9,
+        "lo": 21,
+        "hi": 48,
+        "loopStart": 14999,
+        "loopEnd": 15469
+      },
+      {
+        "file": "SF/fm_piano_80s/01_G3.ogg",
+        "root": 55,
+        "tune": 2.3,
+        "lo": 49,
+        "hi": 60,
+        "loopStart": 15019,
+        "loopEnd": 15136
+      },
+      {
+        "file": "SF/fm_piano_80s/02_G4.ogg",
+        "root": 67,
+        "tune": 8.0,
+        "lo": 61,
+        "hi": 72
+      },
+      {
+        "file": "SF/fm_piano_80s/03_G5.ogg",
+        "root": 79,
+        "tune": 4.9,
+        "lo": 73,
+        "hi": 96,
+        "loopStart": 14069,
+        "loopEnd": 14339
+      },
+      {
+        "file": "SF/fm_piano_80s/04_D7.ogg",
+        "root": 98,
+        "tune": -0.0,
+        "lo": 97,
+        "hi": 108
+      }
+    ]
+  },
+  "params": {
+    "amp.attack": 160,
+    "amp.decay": 4000,
+    "amp.sustain": 0.5,
+    "amp.release": 2400,
+    "voice.mode": "poly",
+    "reverb.mix": 0.45,
+    "reverb.size": 0.85,
+    "reverb.decay": 4.5,
+    "width": 1.4
+  }
+}

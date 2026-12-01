@@ -22,7 +22,19 @@ juce::File PresetManager::userFolder()
     return juce::File::getSpecialLocation (juce::File::userDocumentsDirectory).getChildFile ("Room Labs").getChildFile ("Tortue Genial");
 }
 
-juce::File PresetManager::sampleFolder() const { return installFolder().getChildFile ("Samples"); }
+juce::File PresetManager::sampleFolder() const
+{
+    // 1) variable d'environnement (tests), 2) dossier « Samples » à côté du plugin (version portable), 3) dossier installé
+    auto env = juce::SystemStats::getEnvironmentVariable ("TG_SAMPLES_DIR", {});
+    if (env.isNotEmpty() && juce::File (env).isDirectory()) return juce::File (env);
+   #ifdef TG_SAMPLES_DIR
+    if (juce::File (TG_SAMPLES_DIR).isDirectory()) return juce::File (TG_SAMPLES_DIR);
+   #endif
+    auto exe = juce::File::getSpecialLocation (juce::File::currentExecutableFile);
+    for (auto d = exe.getParentDirectory(); d.exists() && ! d.isRoot(); d = d.getParentDirectory())
+        if (d.getChildFile ("Samples").getChildFile ("OS").isDirectory()) return d.getChildFile ("Samples");
+    return installFolder().getChildFile ("Samples");
+}
 
 void PresetManager::addFromJson (const juce::String& json, const juce::File& file)
 {
@@ -37,6 +49,8 @@ void PresetManager::addFromJson (const juce::String& json, const juce::File& fil
     p.source = snd.getProperty ("source", "factory:ep").toString();
     p.rootNote = (int) snd.getProperty ("rootNote", -1);
     p.transpose = (int) snd.getProperty ("transpose", 0);
+    p.tuneCents = (float) (double) snd.getProperty ("tune", 0.0);
+    p.zones = snd.getProperty ("zones", {});
     p.params = v.getProperty ("params", juce::var (new juce::DynamicObject()));
     p.file = file;
     for (auto& e : presets) if (e.name == p.name) { e = p; return; }   // un fichier local remplace l'usine
@@ -238,6 +252,19 @@ SoundPtr PresetManager::factorySound (const juce::String& kind, int variant)
     return s;
 }
 
+std::shared_ptr<SoundData> PresetManager::readFile (const juce::File& f)
+{
+    // échantillons de la bibliothèque (Ogg) : lus à la demande, sans copie ni cache (RAM = instrument chargé seulement)
+    std::unique_ptr<juce::AudioFormatReader> r (formats.createReaderFor (f));
+    if (r == nullptr) return nullptr;
+    auto s = std::make_shared<SoundData>();
+    s->sampleRate = r->sampleRate;
+    s->audio.setSize ((int) juce::jmin (2u, r->numChannels), (int) r->lengthInSamples);
+    r->read (&s->audio, 0, (int) r->lengthInSamples, 0, true, true);
+    s->name = f.getFileNameWithoutExtension();
+    return s;
+}
+
 SoundPtr PresetManager::loadFile (const juce::File& f)
 {
     auto key = "file:" + f.getFullPathName();
@@ -256,6 +283,10 @@ SoundPtr PresetManager::loadFile (const juce::File& f)
 
 InstrumentPtr PresetManager::buildInstrument (const Preset& p)
 {
+    // libère les échantillons qui ne servent plus à aucun instrument (RAM)
+    for (auto it = cache.begin(); it != cache.end();)
+        if (it->first.startsWith ("file:") && it->second.use_count() == 1) it = cache.erase (it); else ++it;
+
     auto inst = std::make_shared<Instrument>();
     inst->transpose = p.transpose;
     auto parts = juce::StringArray::fromTokens (p.source, ":", "");
@@ -282,6 +313,21 @@ InstrumentPtr PresetManager::buildInstrument (const Preset& p)
         inst->main = s;
         inst->oneShot = kind == "riser" || kind == "impact" || kind == "kick" || kind == "snare" || kind == "clap" || kind == "hat";
     }
+    else if (type == "multi")
+    {
+        if (auto* arr = p.zones.getArray())
+            for (auto& z : *arr)
+            {
+                auto copy = readFile (sampleFolder().getChildFile (z.getProperty ("file", "").toString()));
+                if (copy == nullptr) continue;
+                copy->rootNote = (int) z.getProperty ("root", 60);
+                copy->tuneCents = (float) (double) z.getProperty ("tune", 0.0);
+                const int ls = (int) z.getProperty ("loopStart", -1), le = (int) z.getProperty ("loopEnd", -1);
+                if (ls >= 0 && le > ls + 64 && le <= copy->audio.getNumSamples()) { copy->loopStart = ls; copy->loopEnd = le; copy->loopable = true; }
+                inst->zones.push_back ({ (int) z.getProperty ("lo", 0), (int) z.getProperty ("hi", 127), copy });
+            }
+        if (! inst->zones.empty()) inst->main = inst->zones.front().sound;
+    }
     else if (p.source.startsWith ("file-abs:"))
     {
         // son d'une banque importée : chargé ici (thread message), jamais dans le thread audio
@@ -296,10 +342,10 @@ InstrumentPtr PresetManager::buildInstrument (const Preset& p)
     else if (type == "file")
     {
         auto f = sampleFolder().getChildFile (p.source.fromFirstOccurrenceOf ("file:", false, false));
-        if (auto s = loadFile (f))
+        if (auto copy = readFile (f))
         {
-            auto copy = std::make_shared<SoundData> (*s);
             copy->rootNote = p.rootNote >= 0 ? p.rootNote : 60;
+            copy->tuneCents = p.tuneCents;
             inst->main = copy;
         }
     }

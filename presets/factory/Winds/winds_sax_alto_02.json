@@ -1,0 +1,24 @@
+{
+  "name": "Winds - Sax Alto 02",
+  "category": "Winds",
+  "group": "Bois à anche",
+  "tags": [
+    "sax",
+    "saxophone",
+    "sample"
+  ],
+  "sound": {
+    "source": "file:OS/saxophone/alto_sax_2_Fs3.ogg",
+    "rootNote": 54,
+    "tune": -15.0,
+    "transpose": 0
+  },
+  "params": {
+    "amp.attack": 8,
+    "amp.decay": 400,
+    "amp.sustain": 1.0,
+    "amp.release": 280,
+    "voice.mode": "poly",
+    "reverb.mix": 0.12
+  }
+}

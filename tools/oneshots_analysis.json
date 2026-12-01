@@ -1,0 +1,8317 @@
+[
+{
+"fam": "Accordeon Harmonica",
+"file": "456[kb]091_accordion-hits.wav.mp3",
+"dur": 2.63,
+"peak": 0.526,
+"stcorr": 1.0,
+"midi": 57.16,
+"conf": 0.107,
+"phrase": true
+},
+{
+"fam": "Accordeon Harmonica",
+"file": "sf2_smpl.wav",
+"dur": 0.34,
+"peak": 0.587,
+"stcorr": 1.0,
+"midi": 81.06,
+"conf": 0.113,
+"phrase": false
+},
+{
+"fam": "Basse",
+"file": "808 & Bass (11).wav",
+"dur": 3.83,
+"peak": 0.664,
+"stcorr": 1.0,
+"midi": 28.03,
+"conf": 0.011,
+"phrase": true
+},
+{
+"fam": "Basse",
+"file": "808 2.wav",
+"dur": 0.73,
+"peak": 0.805,
+"stcorr": 1.0,
+"midi": 24.2,
+"conf": 0.455,
+"phrase": true
+},
+{
+"fam": "Basse",
+"file": "808 9.wav",
+"dur": 0.86,
+"peak": 1.0,
+"stcorr": 1.0,
+"midi": 24.2,
+"conf": 0.354,
+"phrase": true
+},
+{
+"fam": "Basse",
+"file": "808 Bass A Overdrive .wav",
+"dur": 1.7,
+"peak": 1.0,
+"stcorr": 1.0,
+"midi": 32.3,
+"conf": 0.435,
+"phrase": true
+},
+{
+"fam": "Basse",
+"file": "808 Bass Am Rise.wav",
+"dur": 1.37,
+"peak": 0.272,
+"stcorr": 1.0,
+"midi": 32.85,
+"conf": 0.513,
+"phrase": true
+},
+{
+"fam": "Basse",
+"file": "808 Bass Am Saws BD2.wav",
+"dur": 1.59,
+"peak": 0.843,
+"stcorr": 1.0,
+"midi": 33.0,
+"conf": 0.014,
+"phrase": true
+},
+{
+"fam": "Basse",
+"file": "808_PONKO (5).wav",
+"dur": 1.94,
+"peak": 0.856,
+"stcorr": 1.0,
+"midi": 36.01,
+"conf": 0.024,
+"phrase": true
+},
+{
+"fam": "Basse",
+"file": "@kaioken.beat - 2 STEP - 808 5.wav",
+"dur": 2.92,
+"peak": 0.966,
+"stcorr": 1.0,
+"midi": 23.99,
+"conf": 0.001,
+"phrase": false
+},
+{
+"fam": "Basse",
+"file": "AFP_MAN_113_bass_rise_short_Cmaj.wav",
+"dur": 0.93,
+"peak": 1.0,
+"stcorr": 1.0,
+"midi": 26.09,
+"conf": 0.182,
+"phrase": true
+},
+{
+"fam": "Basse",
+"file": "B4D Bass Hit A Conquest.wav",
+"dur": 0.48,
+"peak": 1.0,
+"stcorr": 0.79,
+"midi": 42.79,
+"conf": 6.256,
+"phrase": false
+},
+{
+"fam": "Basse",
+"file": "BTDK_808_4.wav",
+"dur": 1.59,
+"peak": 1.0,
+"stcorr": 1.0,
+"midi": 31.85,
+"conf": 0.038,
+"phrase": false
+},
+{
+"fam": "Basse",
+"file": "Destiny 808.wav",
+"dur": 0.91,
+"peak": 0.459,
+"stcorr": 1.0,
+"midi": 40.0,
+"conf": 0.0,
+"phrase": false
+},
+{
+"fam": "Basse",
+"file": "Drill 808 v2 (14).wav",
+"dur": 1.95,
+"peak": 0.39,
+"stcorr": 1.0,
+"midi": 26.54,
+"conf": 0.641,
+"phrase": false
+},
+{
+"fam": "Basse",
+"file": "Drill 808 v2 (6).wav",
+"dur": 1.71,
+"peak": 1.0,
+"stcorr": 1.0,
+"midi": 32.3,
+"conf": 0.441,
+"phrase": false
+},
+{
+"fam": "Basse",
+"file": "F_CleanKnock_Bass.wav",
+"dur": 4.57,
+"peak": 1.0,
+"stcorr": 1.0,
+"midi": 29.0,
+"conf": 0.023,
+"phrase": false
+},
+{
+"fam": "Basse",
+"file": "Funk bass stab 9.wav",
+"dur": 0.41,
+"peak": 0.67,
+"stcorr": 1.0,
+"midi": 34.01,
+"conf": 0.039,
+"phrase": false
+},
+{
+"fam": "Basse",
+"file": "GHOSTY 808 - 3.wav",
+"dur": 2.93,
+"peak": 1.0,
+"stcorr": 0.996,
+"midi": 24.0,
+"conf": 0.003,
+"phrase": false
+},
+{
+"fam": "Basse",
+"file": "HARV_808_one_shot_super_drip_C.wav",
+"dur": 1.28,
+"peak": 0.891,
+"stcorr": 1.0,
+"midi": 23.49,
+"conf": 0.574,
+"phrase": false
+},
+{
+"fam": "Basse",
+"file": "LC_GMBN_Bass_F_09.wav",
+"dur": 1.1,
+"peak": 1.0,
+"stcorr": 1.0,
+"midi": 28.08,
+"conf": 0.878,
+"phrase": false
+},
+{
+"fam": "Basse",
+"file": "LS-HHI Synth Bass 049.wav",
+"dur": 0.44,
+"peak": 1.0,
+"stcorr": 0.936,
+"midi": 20.92,
+"conf": 0.055,
+"phrase": false
+},
+{
+"fam": "Basse",
+"file": "LS-HHI Synth Bass 054.wav",
+"dur": 0.57,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 27.84,
+"conf": 0.086,
+"phrase": false
+},
+{
+"fam": "Basse",
+"file": "LS-HHI Synth Bass 075.wav",
+"dur": 1.62,
+"peak": 1.0,
+"stcorr": 1.0,
+"midi": 35.88,
+"conf": 0.03,
+"phrase": false
+},
+{
+"fam": "Basse",
+"file": "LS-HHI Synth Bass 085.wav",
+"dur": 0.5,
+"peak": 1.0,
+"stcorr": 0.999,
+"midi": 38.14,
+"conf": 0.218,
+"phrase": false
+},
+{
+"fam": "Basse",
+"file": "LS-HHI Synth Bass 091.wav",
+"dur": 0.29,
+"peak": 1.0,
+"stcorr": 0.995,
+"midi": 31.01,
+"conf": 0.003,
+"phrase": false
+},
+{
+"fam": "Basse",
+"file": "LS-HHI Synth Bass 099.wav",
+"dur": 0.18,
+"peak": 1.0,
+"stcorr": 0.993,
+"midi": null,
+"conf": 1,
+"phrase": false
+},
+{
+"fam": "Basse",
+"file": "LS-HHI Synth Bass 15 (02).wav",
+"dur": 0.7,
+"peak": 1.0,
+"stcorr": 1.0,
+"midi": 28.93,
+"conf": 0.059,
+"phrase": false
+},
+{
+"fam": "Basse",
+"file": "LS-HHI Synth Bass 18 (03).wav",
+"dur": 4.26,
+"peak": 1.0,
+"stcorr": 0.955,
+"midi": 35.73,
+"conf": 0.042,
+"phrase": false
+},
+{
+"fam": "Basse",
+"file": "LS-HHI Synth Bass 2 (09).wav",
+"dur": 3.49,
+"peak": 1.0,
+"stcorr": 0.74,
+"midi": 72.05,
+"conf": 0.009,
+"phrase": false
+},
+{
+"fam": "Basse",
+"file": "LS-HHI Synth Bass 21 (01).wav",
+"dur": 4.87,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": null,
+"conf": 1,
+"phrase": false
+},
+{
+"fam": "Basse",
+"file": "LS-HHI Synth Bass 21 (05).wav",
+"dur": 5.42,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 40.01,
+"conf": 0.005,
+"phrase": false
+},
+{
+"fam": "Basse",
+"file": "LS-HHI Synth Bass 24 (09).wav",
+"dur": 4.87,
+"peak": 1.0,
+"stcorr": 1.0,
+"midi": 71.99,
+"conf": 0.004,
+"phrase": false
+},
+{
+"fam": "Basse",
+"file": "LS-HHI Synth Bass 28 (04).wav",
+"dur": 3.8,
+"peak": 1.0,
+"stcorr": 0.452,
+"midi": 41.98,
+"conf": 0.02,
+"phrase": false
+},
+{
+"fam": "Basse",
+"file": "LS-HHI Synth Bass 29 (02).wav",
+"dur": 2.59,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 24.03,
+"conf": 0.002,
+"phrase": false
+},
+{
+"fam": "Basse",
+"file": "LS-HHI Synth Bass 30 (02).wav",
+"dur": 2.49,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 23.96,
+"conf": 0.048,
+"phrase": false
+},
+{
+"fam": "Basse",
+"file": "LS-HHI Synth Bass 4 (04).wav",
+"dur": 5.0,
+"peak": 1.0,
+"stcorr": 0.992,
+"midi": 48.0,
+"conf": 0.024,
+"phrase": false
+},
+{
+"fam": "Basse",
+"file": "LS-HHI Synth Bass 5 (03).wav",
+"dur": 1.37,
+"peak": 1.0,
+"stcorr": 1.0,
+"midi": 35.95,
+"conf": 0.025,
+"phrase": false
+},
+{
+"fam": "Basse",
+"file": "London808 w Slide.wav",
+"dur": 2.01,
+"peak": 0.823,
+"stcorr": 1.0,
+"midi": 26.17,
+"conf": 0.86,
+"phrase": true
+},
+{
+"fam": "Basse",
+"file": "MB 808 (13).wav",
+"dur": 1.0,
+"peak": 0.697,
+"stcorr": 1.0,
+"midi": 30.47,
+"conf": 0.661,
+"phrase": false
+},
+{
+"fam": "Basse",
+"file": "SPINZ ZAY LONG 808.wav",
+"dur": 1.8,
+"peak": 1.0,
+"stcorr": 1.0,
+"midi": 24.31,
+"conf": 0.902,
+"phrase": false
+},
+{
+"fam": "Basse",
+"file": "SUBIDA para Entradas.wav",
+"dur": 1.77,
+"peak": 0.682,
+"stcorr": 1.0,
+"midi": 36.06,
+"conf": 0.285,
+"phrase": false
+},
+{
+"fam": "Basse",
+"file": "Sub Bass - Ritter - C Slide Up.wav",
+"dur": 0.97,
+"peak": 1.0,
+"stcorr": 0.98,
+"midi": 35.95,
+"conf": 0.089,
+"phrase": true
+},
+{
+"fam": "Basse",
+"file": "ZAY X SPINZ.wav",
+"dur": 1.15,
+"peak": 0.954,
+"stcorr": 1.0,
+"midi": 24.18,
+"conf": 0.33,
+"phrase": false
+},
+{
+"fam": "Basse",
+"file": "bass_06.wav",
+"dur": 1.66,
+"peak": 0.564,
+"stcorr": 1.0,
+"midi": 29.99,
+"conf": 6.933,
+"phrase": false
+},
+{
+"fam": "Basse",
+"file": "trap-808-36.wav",
+"dur": 1.82,
+"peak": 1.0,
+"stcorr": 1.0,
+"midi": 27.92,
+"conf": 0.718,
+"phrase": false
+},
+{
+"fam": "Basse",
+"file": "wa_evolve_sub-enhance_23.wav",
+"dur": 0.42,
+"peak": 0.694,
+"stcorr": 1.0,
+"midi": 30.08,
+"conf": 0.464,
+"phrase": false
+},
+{
+"fam": "Bells",
+"file": "151[kb]137_bells_on_nitrus_oxide.aif.mp3",
+"dur": 1.75,
+"peak": 0.653,
+"stcorr": 1.0,
+"midi": 44.63,
+"conf": 0.274,
+"phrase": true
+},
+{
+"fam": "Bells",
+"file": "Bell - Distrorded.wav",
+"dur": 1.66,
+"peak": 0.458,
+"stcorr": 1.0,
+"midi": 60.01,
+"conf": 0.04,
+"phrase": false
+},
+{
+"fam": "Bells",
+"file": "Bell - Gyro.wav",
+"dur": 1.75,
+"peak": 0.947,
+"stcorr": 0.831,
+"midi": 72.09,
+"conf": 12.044,
+"phrase": false
+},
+{
+"fam": "Bells",
+"file": "Bell 2.wav",
+"dur": 3.0,
+"peak": 0.429,
+"stcorr": 0.983,
+"midi": 72.69,
+"conf": 12.808,
+"phrase": false
+},
+{
+"fam": "Bells",
+"file": "Bellini - Samba de Janeiro (videoclip)_10.wav",
+"dur": 0.98,
+"peak": 0.721,
+"stcorr": 1.0,
+"midi": null,
+"conf": 1,
+"phrase": true
+},
+{
+"fam": "Bells",
+"file": "Drill Triangle v2 (2).wav",
+"dur": 1.0,
+"peak": 0.176,
+"stcorr": 0.989,
+"midi": 90.48,
+"conf": 0.112,
+"phrase": false
+},
+{
+"fam": "Bells",
+"file": "LPSP_AGOGO_01.wav",
+"dur": 0.91,
+"peak": 1.0,
+"stcorr": 1.0,
+"midi": 60.02,
+"conf": 0.016,
+"phrase": false
+},
+{
+"fam": "Bells",
+"file": "LPSP_AGOGO_03.wav",
+"dur": 0.57,
+"peak": 1.0,
+"stcorr": 1.0,
+"midi": 60.06,
+"conf": 0.016,
+"phrase": false
+},
+{
+"fam": "Bells",
+"file": "LPSP_AGOGO_04.wav",
+"dur": 0.91,
+"peak": 1.0,
+"stcorr": 1.0,
+"midi": 60.05,
+"conf": 0.077,
+"phrase": false
+},
+{
+"fam": "Bells",
+"file": "LPSP_AGOGO_05.wav",
+"dur": 0.76,
+"peak": 1.0,
+"stcorr": 1.0,
+"midi": 72.0,
+"conf": 0.028,
+"phrase": false
+},
+{
+"fam": "Bells",
+"file": "LPSP_AGOGO_06.wav",
+"dur": 0.82,
+"peak": 1.0,
+"stcorr": 1.0,
+"midi": 72.09,
+"conf": 0.009,
+"phrase": false
+},
+{
+"fam": "Bells",
+"file": "LPSP_AGOGO_12.wav",
+"dur": 0.37,
+"peak": 0.998,
+"stcorr": 1.0,
+"midi": 37.73,
+"conf": 44.881,
+"phrase": false
+},
+{
+"fam": "Bells",
+"file": "LPSP_AGOGO_19.wav",
+"dur": 0.23,
+"peak": 1.0,
+"stcorr": 1.0,
+"midi": 34.83,
+"conf": 0.158,
+"phrase": false
+},
+{
+"fam": "Bells",
+"file": "LPSP_AGOGO_22.wav",
+"dur": 0.37,
+"peak": 1.0,
+"stcorr": 1.0,
+"midi": 84.37,
+"conf": 0.265,
+"phrase": false
+},
+{
+"fam": "Bells",
+"file": "LPSP_AGOGO_27.wav",
+"dur": 0.2,
+"peak": 1.0,
+"stcorr": 1.0,
+"midi": 70.75,
+"conf": 0.117,
+"phrase": false
+},
+{
+"fam": "Bells",
+"file": "LPSP_AGOGO_30.wav",
+"dur": 0.75,
+"peak": 1.0,
+"stcorr": 1.0,
+"midi": 84.1,
+"conf": 0.04,
+"phrase": false
+},
+{
+"fam": "Bells",
+"file": "LPSP_AGOGO_32.wav",
+"dur": 0.44,
+"peak": 1.0,
+"stcorr": 1.0,
+"midi": 83.74,
+"conf": 0.369,
+"phrase": false
+},
+{
+"fam": "Bells",
+"file": "LPSP_AGOGO_36.wav",
+"dur": 0.12,
+"peak": 1.0,
+"stcorr": 1.0,
+"midi": null,
+"conf": 1,
+"phrase": false
+},
+{
+"fam": "Bells",
+"file": "LPSP_AGOGO_41.wav",
+"dur": 0.25,
+"peak": 0.98,
+"stcorr": 1.0,
+"midi": 88.12,
+"conf": 0.079,
+"phrase": false
+},
+{
+"fam": "Bells",
+"file": "LPSP_AGOGO_46.wav",
+"dur": 0.14,
+"peak": 1.0,
+"stcorr": 1.0,
+"midi": 89.02,
+"conf": 0.041,
+"phrase": false
+},
+{
+"fam": "Bells",
+"file": "LPSP_AGOGO_51.wav",
+"dur": 0.27,
+"peak": 1.0,
+"stcorr": 1.0,
+"midi": 90.28,
+"conf": 0.058,
+"phrase": false
+},
+{
+"fam": "Bells",
+"file": "LPSP_AGOGO_58.wav",
+"dur": 0.21,
+"peak": 1.0,
+"stcorr": 1.0,
+"midi": 58.22,
+"conf": 0.16,
+"phrase": false
+},
+{
+"fam": "Bells",
+"file": "LPSP_CHIMES_4.wav",
+"dur": 2.06,
+"peak": 1.0,
+"stcorr": 1.0,
+"midi": 60.87,
+"conf": 27.158,
+"phrase": false
+},
+{
+"fam": "Bells",
+"file": "LPSP_COWBELLS_04.wav",
+"dur": 0.15,
+"peak": 0.992,
+"stcorr": 1.0,
+"midi": null,
+"conf": 1,
+"phrase": false
+},
+{
+"fam": "Bells",
+"file": "LPSP_COWBELLS_06.wav",
+"dur": 0.09,
+"peak": 1.0,
+"stcorr": 1.0,
+"midi": null,
+"conf": 1,
+"phrase": false
+},
+{
+"fam": "Bells",
+"file": "LPSP_COWBELLS_09.wav",
+"dur": 0.31,
+"peak": 1.0,
+"stcorr": 1.0,
+"midi": 66.46,
+"conf": 30.811,
+"phrase": false
+},
+{
+"fam": "Bells",
+"file": "LPSP_COWBELLS_11.wav",
+"dur": 0.22,
+"peak": 0.996,
+"stcorr": 1.0,
+"midi": 76.08,
+"conf": 0.035,
+"phrase": false
+},
+{
+"fam": "Bells",
+"file": "LPSP_COWBELLS_20.wav",
+"dur": 0.17,
+"peak": 0.998,
+"stcorr": 1.0,
+"midi": 79.72,
+"conf": 0.043,
+"phrase": false
+},
+{
+"fam": "Bells",
+"file": "LPSP_COWBELLS_24.wav",
+"dur": 0.3,
+"peak": 1.0,
+"stcorr": 1.0,
+"midi": 79.97,
+"conf": 0.083,
+"phrase": false
+},
+{
+"fam": "Bells",
+"file": "LPSP_COWBELLS_26.wav",
+"dur": 0.46,
+"peak": 1.0,
+"stcorr": 1.0,
+"midi": 61.08,
+"conf": 19.049,
+"phrase": false
+},
+{
+"fam": "Bells",
+"file": "LPSP_COWBELLS_27.wav",
+"dur": 0.17,
+"peak": 1.0,
+"stcorr": 1.0,
+"midi": 80.03,
+"conf": 0.046,
+"phrase": false
+},
+{
+"fam": "Bells",
+"file": "LPSP_COWBELLS_29.wav",
+"dur": 0.24,
+"peak": 0.998,
+"stcorr": 1.0,
+"midi": 61.67,
+"conf": 0.003,
+"phrase": false
+},
+{
+"fam": "Bells",
+"file": "LPSP_COWBELLS_30.wav",
+"dur": 0.48,
+"peak": 1.0,
+"stcorr": 1.0,
+"midi": 81.3,
+"conf": 0.103,
+"phrase": false
+},
+{
+"fam": "Bells",
+"file": "LPSP_COWBELLS_33.wav",
+"dur": 0.18,
+"peak": 1.0,
+"stcorr": 1.0,
+"midi": 70.44,
+"conf": 0.039,
+"phrase": false
+},
+{
+"fam": "Bells",
+"file": "LPSP_COWBELLS_35.wav",
+"dur": 0.38,
+"peak": 1.0,
+"stcorr": 1.0,
+"midi": 71.76,
+"conf": 1.937,
+"phrase": false
+},
+{
+"fam": "Bells",
+"file": "LPSP_COWBELLS_37.wav",
+"dur": 0.21,
+"peak": 1.0,
+"stcorr": 1.0,
+"midi": 70.32,
+"conf": 0.173,
+"phrase": false
+},
+{
+"fam": "Bells",
+"file": "LPSP_COWBELLS_38.wav",
+"dur": 0.16,
+"peak": 1.0,
+"stcorr": 1.0,
+"midi": null,
+"conf": 1,
+"phrase": false
+},
+{
+"fam": "Bells",
+"file": "LPSP_SLEIGHBELLS_4.wav",
+"dur": 0.44,
+"peak": 1.0,
+"stcorr": 1.0,
+"midi": null,
+"conf": 1,
+"phrase": false
+},
+{
+"fam": "Bells",
+"file": "LPSP_SLEIGHBELLS_5.wav",
+"dur": 0.39,
+"peak": 1.0,
+"stcorr": 1.0,
+"midi": 87.55,
+"conf": 0.316,
+"phrase": false
+},
+{
+"fam": "Bells",
+"file": "LPSP_SLEIGHBELLS_8.wav",
+"dur": 0.84,
+"peak": 1.0,
+"stcorr": 1.0,
+"midi": 86.65,
+"conf": 0.253,
+"phrase": false
+},
+{
+"fam": "Bells",
+"file": "MB Church Bell.wav",
+"dur": 4.8,
+"peak": 0.083,
+"stcorr": 0.962,
+"midi": 65.17,
+"conf": 0.136,
+"phrase": false
+},
+{
+"fam": "Bells",
+"file": "MB Tubular Bell.wav",
+"dur": 2.76,
+"peak": 0.529,
+"stcorr": 0.179,
+"midi": 61.79,
+"conf": 27.143,
+"phrase": false
+},
+{
+"fam": "Bells",
+"file": "Pharrell Bell.wav",
+"dur": 0.69,
+"peak": 0.964,
+"stcorr": 1.0,
+"midi": null,
+"conf": 1,
+"phrase": false
+},
+{
+"fam": "Bells",
+"file": "Waka - TUBULAR BELL 2.wav",
+"dur": 1.7,
+"peak": 1.0,
+"stcorr": 0.999,
+"midi": 64.89,
+"conf": 0.108,
+"phrase": false
+},
+{
+"fam": "Bells",
+"file": "Waka- CHUCH BELL 2.wav",
+"dur": 4.97,
+"peak": 0.339,
+"stcorr": 0.51,
+"midi": 65.02,
+"conf": 14.592,
+"phrase": false
+},
+{
+"fam": "Bois Woodwind",
+"file": "135_F_ClarBounce_SP_03.wav",
+"dur": 3.57,
+"peak": 0.944,
+"stcorr": 0.983,
+"midi": 54.35,
+"conf": 8.413,
+"phrase": true
+},
+{
+"fam": "Bois Woodwind",
+"file": "135_F_ClarBounce_SP_04.wav",
+"dur": 3.73,
+"peak": 0.944,
+"stcorr": 0.985,
+"midi": 55.76,
+"conf": 0.313,
+"phrase": true
+},
+{
+"fam": "Bois Woodwind",
+"file": "135_F_ClarRhythm_SP_01.wav",
+"dur": 5.54,
+"peak": 0.944,
+"stcorr": 0.99,
+"midi": 53.32,
+"conf": 0.334,
+"phrase": true
+},
+{
+"fam": "Bois Woodwind",
+"file": "135_Gs_ClarBounce_SP_01.wav",
+"dur": 3.46,
+"peak": 0.944,
+"stcorr": 0.984,
+"midi": 56.05,
+"conf": 6.801,
+"phrase": true
+},
+{
+"fam": "Bois Woodwind",
+"file": "160_Cs_ClarClimb_SP_01.wav",
+"dur": 5.04,
+"peak": 0.944,
+"stcorr": 0.993,
+"midi": 60.93,
+"conf": 0.093,
+"phrase": true
+},
+{
+"fam": "Bois Woodwind",
+"file": "8 Woodwinds.mp3",
+"dur": 145.79,
+"peak": 0.713,
+"stcorr": 0.968,
+"midi": null,
+"conf": 1,
+"phrase": false
+},
+{
+"fam": "Bois Woodwind",
+"file": "9 Woodwinds.mp3",
+"dur": 55.1,
+"peak": 0.002,
+"stcorr": -0.093,
+"midi": null,
+"conf": 1,
+"phrase": false
+},
+{
+"fam": "Clavinet",
+"file": "Clav1.wav",
+"dur": 0.19,
+"peak": 0.679,
+"stcorr": 1.0,
+"midi": 88.2,
+"conf": 0.001,
+"phrase": false
+},
+{
+"fam": "Clavinet",
+"file": "LPSP_CLAVES_03.wav",
+"dur": 0.14,
+"peak": 1.0,
+"stcorr": 1.0,
+"midi": null,
+"conf": 1,
+"phrase": false
+},
+{
+"fam": "Clavinet",
+"file": "LPSP_CLAVES_07.wav",
+"dur": 0.05,
+"peak": 0.981,
+"stcorr": 1.0,
+"midi": null,
+"conf": 1,
+"phrase": false
+},
+{
+"fam": "Clavinet",
+"file": "LPSP_CLAVES_11.wav",
+"dur": 0.07,
+"peak": 0.999,
+"stcorr": 1.0,
+"midi": null,
+"conf": 1,
+"phrase": false
+},
+{
+"fam": "Clavinet",
+"file": "LPSP_CLAVES_13.wav",
+"dur": 0.16,
+"peak": 1.0,
+"stcorr": 1.0,
+"midi": 97.08,
+"conf": 0.085,
+"phrase": false
+},
+{
+"fam": "Clavinet",
+"file": "LPSP_CLAVES_17.wav",
+"dur": 0.05,
+"peak": 1.0,
+"stcorr": 1.0,
+"midi": null,
+"conf": 1,
+"phrase": false
+},
+{
+"fam": "Clavinet",
+"file": "LPSP_CLAVES_23.wav",
+"dur": 0.09,
+"peak": 1.0,
+"stcorr": 1.0,
+"midi": null,
+"conf": 1,
+"phrase": false
+},
+{
+"fam": "Clavinet",
+"file": "LPSP_CLAVES_26.wav",
+"dur": 0.08,
+"peak": 1.0,
+"stcorr": 1.0,
+"midi": null,
+"conf": 1,
+"phrase": false
+},
+{
+"fam": "Clavinet",
+"file": "LPSP_CLAVES_27.wav",
+"dur": 0.05,
+"peak": 1.0,
+"stcorr": 1.0,
+"midi": null,
+"conf": 1,
+"phrase": false
+},
+{
+"fam": "Clavinet",
+"file": "LPSP_CLAVES_28.wav",
+"dur": 0.07,
+"peak": 1.0,
+"stcorr": 1.0,
+"midi": null,
+"conf": 1,
+"phrase": false
+},
+{
+"fam": "Clavinet",
+"file": "LPSP_CLAVES_29.wav",
+"dur": 0.09,
+"peak": 1.0,
+"stcorr": 1.0,
+"midi": null,
+"conf": 1,
+"phrase": false
+},
+{
+"fam": "Clavinet",
+"file": "LPSP_CLAVES_31.wav",
+"dur": 0.04,
+"peak": 1.0,
+"stcorr": 1.0,
+"midi": null,
+"conf": 1,
+"phrase": false
+},
+{
+"fam": "Clavinet",
+"file": "LPSP_CLAVES_35.wav",
+"dur": 0.13,
+"peak": 1.0,
+"stcorr": 1.0,
+"midi": 72.02,
+"conf": 0.17,
+"phrase": false
+},
+{
+"fam": "Clavinet",
+"file": "LPSP_CLAVES_36.wav",
+"dur": 0.29,
+"peak": 0.997,
+"stcorr": 1.0,
+"midi": 94.42,
+"conf": 0.799,
+"phrase": false
+},
+{
+"fam": "Clavinet",
+"file": "LPSP_CLAVES_37.wav",
+"dur": 0.1,
+"peak": 0.985,
+"stcorr": 1.0,
+"midi": null,
+"conf": 1,
+"phrase": false
+},
+{
+"fam": "Clavinet",
+"file": "LPSP_CLAVES_39.wav",
+"dur": 0.09,
+"peak": 1.0,
+"stcorr": 1.0,
+"midi": null,
+"conf": 1,
+"phrase": false
+},
+{
+"fam": "Clavinet",
+"file": "LPSP_CLAVES_45.wav",
+"dur": 0.19,
+"peak": 1.0,
+"stcorr": 1.0,
+"midi": 92.59,
+"conf": 0.245,
+"phrase": false
+},
+{
+"fam": "Clavinet",
+"file": "LPSP_CLAVES_46.wav",
+"dur": 0.43,
+"peak": 1.0,
+"stcorr": 1.0,
+"midi": 89.99,
+"conf": 0.205,
+"phrase": false
+},
+{
+"fam": "Clavinet",
+"file": "LPSP_CLAVES_47.wav",
+"dur": 0.4,
+"peak": 0.999,
+"stcorr": 1.0,
+"midi": 90.96,
+"conf": 0.172,
+"phrase": false
+},
+{
+"fam": "Clavinet",
+"file": "LPSP_CLAVES_52.wav",
+"dur": 0.84,
+"peak": 1.0,
+"stcorr": 1.0,
+"midi": 85.44,
+"conf": 12.078,
+"phrase": false
+},
+{
+"fam": "Clavinet",
+"file": "LS-HHI Clavi (07).wav",
+"dur": 5.57,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 67.02,
+"conf": 0.017,
+"phrase": false
+},
+{
+"fam": "Clavinet",
+"file": "LS-HHI Clavi (09).wav",
+"dur": 2.88,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 74.05,
+"conf": 0.01,
+"phrase": false
+},
+{
+"fam": "Clavinet",
+"file": "LS-HHI Clavi (14).wav",
+"dur": 2.22,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 87.07,
+"conf": 0.018,
+"phrase": false
+},
+{
+"fam": "Clavinet",
+"file": "LS-HHI Clavi (15).wav",
+"dur": 2.24,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 88.01,
+"conf": 0.015,
+"phrase": false
+},
+{
+"fam": "Clavinet",
+"file": "LS-HHI Clavi Wah (03).wav",
+"dur": 0.79,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 32.43,
+"conf": 42.581,
+"phrase": false
+},
+{
+"fam": "Clavinet",
+"file": "LS-HHI Clavi Wah (04).wav",
+"dur": 0.83,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 34.82,
+"conf": 0.736,
+"phrase": false
+},
+{
+"fam": "Clavinet",
+"file": "LS-HHI Clavi Wah (07).wav",
+"dur": 0.76,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 37.7,
+"conf": 40.913,
+"phrase": false
+},
+{
+"fam": "Clavinet",
+"file": "LS-HHI Clavi Wah (08).wav",
+"dur": 0.65,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 38.85,
+"conf": 44.571,
+"phrase": false
+},
+{
+"fam": "Clavinet",
+"file": "LS-HHI Clavi Wah (10).wav",
+"dur": 0.74,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 92.08,
+"conf": 52.038,
+"phrase": false
+},
+{
+"fam": "Clavinet",
+"file": "LS-HHI Clavi Wah (11).wav",
+"dur": 0.73,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 41.21,
+"conf": 1.321,
+"phrase": false
+},
+{
+"fam": "Clavinet",
+"file": "LS-HHI Clavi Wah (13).wav",
+"dur": 0.7,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 43.21,
+"conf": 44.311,
+"phrase": false
+},
+{
+"fam": "Clavinet",
+"file": "LS-HHI Clavi Wah (15).wav",
+"dur": 0.65,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 47.05,
+"conf": 0.22,
+"phrase": false
+},
+{
+"fam": "Clavinet",
+"file": "LS-HHI Clavi Wah (16).wav",
+"dur": 0.66,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 48.09,
+"conf": 0.23,
+"phrase": false
+},
+{
+"fam": "Clavinet",
+"file": "LS-HHI Clavi Wah (17).wav",
+"dur": 0.66,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 49.05,
+"conf": 0.122,
+"phrase": false
+},
+{
+"fam": "Clavinet",
+"file": "LS-HHI Clavi Wah (19).wav",
+"dur": 0.74,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 51.05,
+"conf": 0.022,
+"phrase": false
+},
+{
+"fam": "Clavinet",
+"file": "LS-HHI Clavi Wah (20).wav",
+"dur": 0.52,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 52.08,
+"conf": 0.132,
+"phrase": false
+},
+{
+"fam": "Clavinet",
+"file": "LS-HHI Clavi Wah (23).wav",
+"dur": 0.59,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 89.52,
+"conf": 34.468,
+"phrase": false
+},
+{
+"fam": "Clavinet",
+"file": "LS-HHI Clavi Wah (25).wav",
+"dur": 0.66,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 59.02,
+"conf": 2.005,
+"phrase": false
+},
+{
+"fam": "Clavinet",
+"file": "LS-HHI Clavi Wah (26).wav",
+"dur": 0.62,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 60.04,
+"conf": 0.024,
+"phrase": false
+},
+{
+"fam": "Clavinet",
+"file": "LS-HHI Clavi Wah (27).wav",
+"dur": 0.59,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 61.01,
+"conf": 0.021,
+"phrase": false
+},
+{
+"fam": "Clavinet",
+"file": "LS-HHI Clavi Wah (33).wav",
+"dur": 0.54,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 70.02,
+"conf": 0.23,
+"phrase": false
+},
+{
+"fam": "Clavinet",
+"file": "LS-HHI Clavi Wah (37).wav",
+"dur": 0.59,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 76.01,
+"conf": 19.163,
+"phrase": false
+},
+{
+"fam": "Clavinet",
+"file": "LS-HHI Clavi Wah (38).wav",
+"dur": 0.55,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 78.01,
+"conf": 18.977,
+"phrase": false
+},
+{
+"fam": "Clavinet",
+"file": "LS-HHI Clavi Wah (39).wav",
+"dur": 0.56,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 82.94,
+"conf": 3.874,
+"phrase": false
+},
+{
+"fam": "Clavinet",
+"file": "LS-HHI Clavi Wah (42).wav",
+"dur": 0.49,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 91.13,
+"conf": 7.041,
+"phrase": false
+},
+{
+"fam": "Cordes",
+"file": "7 Strings.mp3",
+"dur": 152.79,
+"peak": 0.071,
+"stcorr": -0.614,
+"midi": null,
+"conf": 1,
+"phrase": false
+},
+{
+"fam": "Cordes",
+"file": "Bozouki7.wav",
+"dur": 0.56,
+"peak": 0.672,
+"stcorr": 0.745,
+"midi": 36.0,
+"conf": 7.09,
+"phrase": false
+},
+{
+"fam": "Cordes",
+"file": "Fanfare 12.wav",
+"dur": 0.5,
+"peak": 0.657,
+"stcorr": 0.22,
+"midi": 49.25,
+"conf": 0.338,
+"phrase": false
+},
+{
+"fam": "Cordes",
+"file": "Fanfare 19.wav",
+"dur": 0.59,
+"peak": 1.0,
+"stcorr": 0.693,
+"midi": null,
+"conf": 1,
+"phrase": false
+},
+{
+"fam": "Cordes",
+"file": "HRN2.wav",
+"dur": 0.38,
+"peak": 0.903,
+"stcorr": 0.76,
+"midi": null,
+"conf": 1,
+"phrase": false
+},
+{
+"fam": "Cordes",
+"file": "K01StAcou84C-05.wav",
+"dur": 5.71,
+"peak": 0.406,
+"stcorr": 1.0,
+"midi": 39.07,
+"conf": 0.172,
+"phrase": false
+},
+{
+"fam": "Cordes",
+"file": "LS-HHI Orchestral 05.wav",
+"dur": 2.77,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 96.02,
+"conf": 0.014,
+"phrase": false
+},
+{
+"fam": "Cordes",
+"file": "LS-HHI Orchestral 18.wav",
+"dur": 1.2,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 78.67,
+"conf": 1.255,
+"phrase": false
+},
+{
+"fam": "Cordes",
+"file": "LS-HHI Orchestral 2 (08).wav",
+"dur": 4.6,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 56.95,
+"conf": 0.338,
+"phrase": false
+},
+{
+"fam": "Cordes",
+"file": "LS-HHI Orchestral Ensemble (06).wav",
+"dur": 5.43,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 69.07,
+"conf": 0.047,
+"phrase": false
+},
+{
+"fam": "Cordes",
+"file": "LS-HHI Strings Orch 3 (03).wav",
+"dur": 2.72,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 48.01,
+"conf": 0.035,
+"phrase": false
+},
+{
+"fam": "Cordes",
+"file": "LS-HHI Strings Orch 5B (09).wav",
+"dur": 5.38,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 79.98,
+"conf": 0.13,
+"phrase": false
+},
+{
+"fam": "Cordes",
+"file": "LS-HHI Strings Orch 5B (10).wav",
+"dur": 5.74,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 83.09,
+"conf": 0.045,
+"phrase": false
+},
+{
+"fam": "Cordes",
+"file": "Orch 1.wav",
+"dur": 2.41,
+"peak": 1.0,
+"stcorr": 0.364,
+"midi": 41.12,
+"conf": 0.348,
+"phrase": false
+},
+{
+"fam": "Cordes",
+"file": "Orch 105.wav",
+"dur": 0.23,
+"peak": 0.583,
+"stcorr": 0.133,
+"midi": null,
+"conf": 1,
+"phrase": false
+},
+{
+"fam": "Cordes",
+"file": "Orch 11.wav",
+"dur": 2.45,
+"peak": 1.0,
+"stcorr": 0.071,
+"midi": null,
+"conf": 1,
+"phrase": false
+},
+{
+"fam": "Cordes",
+"file": "Orch 117.wav",
+"dur": 1.1,
+"peak": 0.72,
+"stcorr": 0.22,
+"midi": 37.02,
+"conf": 12.205,
+"phrase": false
+},
+{
+"fam": "Cordes",
+"file": "Orch 33.wav",
+"dur": 0.78,
+"peak": 0.915,
+"stcorr": 0.73,
+"midi": 51.72,
+"conf": 12.001,
+"phrase": false
+},
+{
+"fam": "Cordes",
+"file": "Orch 55.wav",
+"dur": 1.68,
+"peak": 1.0,
+"stcorr": 0.675,
+"midi": null,
+"conf": 1,
+"phrase": false
+},
+{
+"fam": "Cordes",
+"file": "Orch 57.wav",
+"dur": 0.5,
+"peak": 0.302,
+"stcorr": 0.631,
+"midi": 42.0,
+"conf": 7.239,
+"phrase": false
+},
+{
+"fam": "Cordes",
+"file": "Orch 58.wav",
+"dur": 0.98,
+"peak": 0.373,
+"stcorr": 0.549,
+"midi": 50.0,
+"conf": 11.93,
+"phrase": false
+},
+{
+"fam": "Cordes",
+"file": "Orch 75.wav",
+"dur": 0.37,
+"peak": 0.86,
+"stcorr": 0.48,
+"midi": null,
+"conf": 1,
+"phrase": false
+},
+{
+"fam": "Cordes",
+"file": "Orch 85.wav",
+"dur": 0.46,
+"peak": 0.434,
+"stcorr": 0.455,
+"midi": null,
+"conf": 1,
+"phrase": false
+},
+{
+"fam": "Cordes",
+"file": "Orch 87.wav",
+"dur": 0.5,
+"peak": 0.543,
+"stcorr": 0.439,
+"midi": 34.07,
+"conf": 0.314,
+"phrase": false
+},
+{
+"fam": "Cordes",
+"file": "Orch 92.wav",
+"dur": 0.98,
+"peak": 0.702,
+"stcorr": 0.332,
+"midi": null,
+"conf": 1,
+"phrase": false
+},
+{
+"fam": "Cordes",
+"file": "Orch 95.wav",
+"dur": 1.21,
+"peak": 0.468,
+"stcorr": 0.404,
+"midi": 37.06,
+"conf": 0.302,
+"phrase": false
+},
+{
+"fam": "Cordes",
+"file": "Orch 96.wav",
+"dur": 1.2,
+"peak": 0.402,
+"stcorr": 0.302,
+"midi": null,
+"conf": 1,
+"phrase": false
+},
+{
+"fam": "Cordes",
+"file": "Orch 99.wav",
+"dur": 0.36,
+"peak": 0.578,
+"stcorr": 0.454,
+"midi": null,
+"conf": 1,
+"phrase": false
+},
+{
+"fam": "Cordes",
+"file": "Santur1.wav",
+"dur": 3.9,
+"peak": 1.0,
+"stcorr": 0.964,
+"midi": 61.21,
+"conf": 25.247,
+"phrase": false
+},
+{
+"fam": "Cordes",
+"file": "Santur17.wav",
+"dur": 0.63,
+"peak": 0.441,
+"stcorr": 0.912,
+"midi": 35.14,
+"conf": 0.212,
+"phrase": false
+},
+{
+"fam": "Cordes",
+"file": "Santur3.wav",
+"dur": 0.86,
+"peak": 0.218,
+"stcorr": 0.975,
+"midi": 69.17,
+"conf": 0.18,
+"phrase": false
+},
+{
+"fam": "Cordes",
+"file": "StringTheory Cmajor.wav",
+"dur": 2.33,
+"peak": 0.366,
+"stcorr": 0.442,
+"midi": 47.48,
+"conf": 11.861,
+"phrase": true
+},
+{
+"fam": "Cordes",
+"file": "Violin.wav",
+"dur": 4.65,
+"peak": 0.29,
+"stcorr": 0.239,
+"midi": 45.9,
+"conf": 0.542,
+"phrase": false
+},
+{
+"fam": "Cordes",
+"file": "bongo2.wav",
+"dur": 0.91,
+"peak": 0.925,
+"stcorr": 0.926,
+"midi": 39.29,
+"conf": 0.321,
+"phrase": false
+},
+{
+"fam": "Cordes",
+"file": "hor4.wav",
+"dur": 1.2,
+"peak": 0.935,
+"stcorr": 0.827,
+"midi": 33.94,
+"conf": 0.288,
+"phrase": false
+},
+{
+"fam": "Cordes",
+"file": "mute_string1_rr5_1.wav",
+"dur": 0.41,
+"peak": 0.25,
+"stcorr": 1.0,
+"midi": 41.41,
+"conf": 0.345,
+"phrase": false
+},
+{
+"fam": "Cordes",
+"file": "mute_string1_rr5_2.wav",
+"dur": 0.41,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": null,
+"conf": 1,
+"phrase": false
+},
+{
+"fam": "Cordes",
+"file": "mute_string6_rr3_2.wav",
+"dur": 0.08,
+"peak": 0.643,
+"stcorr": 1.0,
+"midi": null,
+"conf": 1,
+"phrase": false
+},
+{
+"fam": "Cordes",
+"file": "mute_strings1_rr4_1.wav",
+"dur": 0.41,
+"peak": 0.434,
+"stcorr": 1.0,
+"midi": 36.38,
+"conf": 3.1,
+"phrase": false
+},
+{
+"fam": "Cordes",
+"file": "mute_strings1_rr5_2.wav",
+"dur": 0.32,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 63.86,
+"conf": 0.086,
+"phrase": false
+},
+{
+"fam": "Cordes",
+"file": "mute_strings3_rr1_1.wav",
+"dur": 0.41,
+"peak": 0.131,
+"stcorr": 1.0,
+"midi": null,
+"conf": 1,
+"phrase": false
+},
+{
+"fam": "Cordes",
+"file": "mute_strings3_rr5_1.wav",
+"dur": 0.42,
+"peak": 0.106,
+"stcorr": 1.0,
+"midi": null,
+"conf": 1,
+"phrase": false
+},
+{
+"fam": "Cordes",
+"file": "string 2.wav",
+"dur": 0.69,
+"peak": 0.238,
+"stcorr": 0.321,
+"midi": 40.47,
+"conf": 0.241,
+"phrase": false
+},
+{
+"fam": "Cordes",
+"file": "synth String saw  Key C by Donmoja (consolidated).wav",
+"dur": 4.24,
+"peak": 0.344,
+"stcorr": -0.028,
+"midi": 59.88,
+"conf": 0.026,
+"phrase": false
+},
+{
+"fam": "Cordes",
+"file": "synth String saw  Key C by Donmoja (consolidated)_2.wav",
+"dur": 3.69,
+"peak": 0.404,
+"stcorr": -0.021,
+"midi": 59.88,
+"conf": 0.019,
+"phrase": false
+},
+{
+"fam": "Cuivres Brass",
+"file": "484[kb]081_horn-echo.aif.mp3",
+"dur": 4.81,
+"peak": 0.649,
+"stcorr": 1.0,
+"midi": 75.3,
+"conf": 2.356,
+"phrase": true
+},
+{
+"fam": "Cuivres Brass",
+"file": "76[kb]136_horny_horns.aif.mp3",
+"dur": 1.76,
+"peak": 0.511,
+"stcorr": 1.0,
+"midi": null,
+"conf": 1,
+"phrase": true
+},
+{
+"fam": "Cuivres Brass",
+"file": "A#3-short-mf.wav",
+"dur": 0.73,
+"peak": 0.732,
+"stcorr": 0.677,
+"midi": 70.03,
+"conf": 12.001,
+"phrase": false
+},
+{
+"fam": "Cuivres Brass",
+"file": "A#3-short-mp.wav",
+"dur": 0.84,
+"peak": 0.274,
+"stcorr": 0.922,
+"midi": 70.1,
+"conf": 0.11,
+"phrase": false
+},
+{
+"fam": "Cuivres Brass",
+"file": "Brass (3).wav",
+"dur": 0.13,
+"peak": 0.733,
+"stcorr": 0.412,
+"midi": null,
+"conf": 1,
+"phrase": false
+},
+{
+"fam": "Cuivres Brass",
+"file": "Brass (8).wav",
+"dur": 0.35,
+"peak": 0.497,
+"stcorr": 0.457,
+"midi": null,
+"conf": 1,
+"phrase": false
+},
+{
+"fam": "Cuivres Brass",
+"file": "Brass Stab.wav",
+"dur": 0.19,
+"peak": 0.148,
+"stcorr": 0.444,
+"midi": 36.01,
+"conf": 0.144,
+"phrase": false
+},
+{
+"fam": "Cuivres Brass",
+"file": "Brass Synth_TBN.wav",
+"dur": 3.86,
+"peak": 0.129,
+"stcorr": -0.178,
+"midi": 54.02,
+"conf": 12.089,
+"phrase": false
+},
+{
+"fam": "Cuivres Brass",
+"file": "Brass130mn02-C1.wav",
+"dur": 4.06,
+"peak": 0.996,
+"stcorr": 0.719,
+"midi": null,
+"conf": 1,
+"phrase": false
+},
+{
+"fam": "Cuivres Brass",
+"file": "Brass130mn02-F2.wav",
+"dur": 3.78,
+"peak": 0.847,
+"stcorr": 0.703,
+"midi": 64.91,
+"conf": 12.153,
+"phrase": false
+},
+{
+"fam": "Cuivres Brass",
+"file": "Brass130mn04-C1.wav",
+"dur": 3.86,
+"peak": 0.996,
+"stcorr": 0.771,
+"midi": 55.15,
+"conf": 7.894,
+"phrase": false
+},
+{
+"fam": "Cuivres Brass",
+"file": "Brass130mn04-F2.wav",
+"dur": 3.69,
+"peak": 0.74,
+"stcorr": 0.735,
+"midi": 44.33,
+"conf": 0.253,
+"phrase": false
+},
+{
+"fam": "Cuivres Brass",
+"file": "C3-long-mf.wav",
+"dur": 1.75,
+"peak": 0.688,
+"stcorr": 0.629,
+"midi": 47.96,
+"conf": 11.973,
+"phrase": false
+},
+{
+"fam": "Cuivres Brass",
+"file": "C3-short-mp.wav",
+"dur": 0.71,
+"peak": 0.195,
+"stcorr": 0.834,
+"midi": 55.01,
+"conf": 7.123,
+"phrase": false
+},
+{
+"fam": "Cuivres Brass",
+"file": "C4-long-mp.wav",
+"dur": 1.61,
+"peak": 0.337,
+"stcorr": 0.85,
+"midi": 72.13,
+"conf": 0.034,
+"phrase": false
+},
+{
+"fam": "Cuivres Brass",
+"file": "C5-long-mf.wav",
+"dur": 1.58,
+"peak": 1.0,
+"stcorr": 0.643,
+"midi": 84.0,
+"conf": 11.978,
+"phrase": false
+},
+{
+"fam": "Cuivres Brass",
+"file": "C5-long-mp.wav",
+"dur": 1.58,
+"peak": 0.408,
+"stcorr": 0.796,
+"midi": 84.02,
+"conf": 0.1,
+"phrase": false
+},
+{
+"fam": "Cuivres Brass",
+"file": "Cymatics - Party Horn 1.wav",
+"dur": 1.73,
+"peak": 0.622,
+"stcorr": 0.99,
+"midi": 74.71,
+"conf": 0.038,
+"phrase": false
+},
+{
+"fam": "Cuivres Brass",
+"file": "Cymatics - Party Horn 4.wav",
+"dur": 1.75,
+"peak": 0.65,
+"stcorr": 0.988,
+"midi": 75.9,
+"conf": 1.031,
+"phrase": false
+},
+{
+"fam": "Cuivres Brass",
+"file": "D3-long-mp.wav",
+"dur": 1.58,
+"peak": 0.216,
+"stcorr": 0.823,
+"midi": 62.05,
+"conf": 12.074,
+"phrase": false
+},
+{
+"fam": "Cuivres Brass",
+"file": "D4-long-mp.wav",
+"dur": 1.58,
+"peak": 0.25,
+"stcorr": 0.712,
+"midi": 69.14,
+"conf": 7.1,
+"phrase": false
+},
+{
+"fam": "Cuivres Brass",
+"file": "Diginoiz_-_MVP3_Track_1_One_Shot_Horns.wav",
+"dur": 4.61,
+"peak": 0.071,
+"stcorr": 0.127,
+"midi": null,
+"conf": 1,
+"phrase": false
+},
+{
+"fam": "Cuivres Brass",
+"file": "E4-long-mp.wav",
+"dur": 1.73,
+"peak": 0.296,
+"stcorr": 0.81,
+"midi": 76.13,
+"conf": 0.051,
+"phrase": false
+},
+{
+"fam": "Cuivres Brass",
+"file": "F#4-short-mf.wav",
+"dur": 0.7,
+"peak": 0.852,
+"stcorr": 0.556,
+"midi": 78.08,
+"conf": 0.099,
+"phrase": false
+},
+{
+"fam": "Cuivres Brass",
+"file": "Fake_Brass_Am_01.wav",
+"dur": 2.39,
+"peak": 0.217,
+"stcorr": 0.248,
+"midi": 36.03,
+"conf": 0.316,
+"phrase": false
+},
+{
+"fam": "Cuivres Brass",
+"file": "G#3-long-mp.wav",
+"dur": 1.58,
+"peak": 0.298,
+"stcorr": 0.794,
+"midi": 68.04,
+"conf": 0.091,
+"phrase": false
+},
+{
+"fam": "Cuivres Brass",
+"file": "G#4-short-mf.wav",
+"dur": 0.72,
+"peak": 0.713,
+"stcorr": 0.489,
+"midi": 80.04,
+"conf": 12.036,
+"phrase": false
+},
+{
+"fam": "Cuivres Brass",
+"file": "HORN2_3.wav",
+"dur": 0.29,
+"peak": 0.239,
+"stcorr": 0.594,
+"midi": 44.91,
+"conf": 0.344,
+"phrase": false
+},
+{
+"fam": "Cuivres Brass",
+"file": "Hoover 2 Gremino Jungle Samplepack vol 2.wav",
+"dur": 1.33,
+"peak": 0.598,
+"stcorr": 0.761,
+"midi": 38.14,
+"conf": 0.802,
+"phrase": false
+},
+{
+"fam": "Cuivres Brass",
+"file": "Horn 1 long.wav",
+"dur": 5.6,
+"peak": 0.507,
+"stcorr": 0.195,
+"midi": 53.08,
+"conf": 12.154,
+"phrase": false
+},
+{
+"fam": "Cuivres Brass",
+"file": "LS-HHI Brass Down (02).wav",
+"dur": 1.18,
+"peak": 0.989,
+"stcorr": 1.0,
+"midi": 65.01,
+"conf": 0.346,
+"phrase": false
+},
+{
+"fam": "Cuivres Brass",
+"file": "LS-HHI Brass Down (03).wav",
+"dur": 1.2,
+"peak": 0.989,
+"stcorr": 1.0,
+"midi": 66.07,
+"conf": 0.193,
+"phrase": false
+},
+{
+"fam": "Cuivres Brass",
+"file": "LS-HHI Brass Ensemble 1 (07).wav",
+"dur": 3.06,
+"peak": 1.0,
+"stcorr": 0.864,
+"midi": 42.89,
+"conf": 0.089,
+"phrase": false
+},
+{
+"fam": "Cuivres Brass",
+"file": "LS-HHI Brass Ensemble 1 (10).wav",
+"dur": 3.06,
+"peak": 1.0,
+"stcorr": 0.729,
+"midi": 51.95,
+"conf": 0.034,
+"phrase": false
+},
+{
+"fam": "Cuivres Brass",
+"file": "LS-HHI Brass Ensemble Hits (07).wav",
+"dur": 1.03,
+"peak": 1.0,
+"stcorr": 0.385,
+"midi": 54.06,
+"conf": 12.296,
+"phrase": false
+},
+{
+"fam": "Cuivres Brass",
+"file": "LS-HHI Brass Ensemble Hits (13).wav",
+"dur": 1.03,
+"peak": 1.0,
+"stcorr": 0.291,
+"midi": 54.08,
+"conf": 0.115,
+"phrase": false
+},
+{
+"fam": "Cuivres Brass",
+"file": "LS-HHI Brass Ensemble Hits (14).wav",
+"dur": 0.96,
+"peak": 1.0,
+"stcorr": 0.341,
+"midi": 75.1,
+"conf": 12.153,
+"phrase": false
+},
+{
+"fam": "Cuivres Brass",
+"file": "LS-HHI Brass Ensemble Hits (17).wav",
+"dur": 0.95,
+"peak": 1.0,
+"stcorr": 0.42,
+"midi": 78.09,
+"conf": 0.152,
+"phrase": false
+},
+{
+"fam": "Cuivres Brass",
+"file": "LS-HHI Brass Ensemble Hits (20).wav",
+"dur": 0.94,
+"peak": 1.0,
+"stcorr": 0.445,
+"midi": 72.06,
+"conf": 0.189,
+"phrase": false
+},
+{
+"fam": "Cuivres Brass",
+"file": "Pharrell Horns (2).wav",
+"dur": 0.61,
+"peak": 0.287,
+"stcorr": 1.0,
+"midi": 58.9,
+"conf": 0.997,
+"phrase": false
+},
+{
+"fam": "Cuivres Brass",
+"file": "Rave Gremino Jungle Samplepack vol 2.wav",
+"dur": 2.53,
+"peak": 0.323,
+"stcorr": 0.999,
+"midi": 35.9,
+"conf": 0.13,
+"phrase": false
+},
+{
+"fam": "Cuivres Brass",
+"file": "Stab 1 Gremino Jungle Samplepack vol 2.wav",
+"dur": 0.55,
+"peak": 1.0,
+"stcorr": 0.967,
+"midi": 42.01,
+"conf": 0.184,
+"phrase": false
+},
+{
+"fam": "Cuivres Brass",
+"file": "Stab 8 Gremino Jungle Samplepack vol 2.wav",
+"dur": 1.33,
+"peak": 0.508,
+"stcorr": 0.508,
+"midi": 50.02,
+"conf": 0.328,
+"phrase": false
+},
+{
+"fam": "Cuivres Brass",
+"file": "horn tring 3.wav",
+"dur": 3.4,
+"peak": 0.708,
+"stcorr": 0.385,
+"midi": 32.11,
+"conf": 0.095,
+"phrase": false
+},
+{
+"fam": "Cuivres Brass",
+"file": "lex_instrument_81_trap_brass_stc_short.wav",
+"dur": 1.7,
+"peak": 0.286,
+"stcorr": 0.475,
+"midi": 47.99,
+"conf": 0.142,
+"phrase": false
+},
+{
+"fam": "Flute",
+"file": "05-son gohan to piccolo daimaoh.mp3",
+"dur": 90.69,
+"peak": 0.972,
+"stcorr": 0.642,
+"midi": null,
+"conf": 1,
+"phrase": true
+},
+{
+"fam": "Flute",
+"file": "1401[kb]118_pygmy_flute.aif.mp3",
+"dur": 8.11,
+"peak": 0.633,
+"stcorr": 1.0,
+"midi": 57.02,
+"conf": 1.359,
+"phrase": true
+},
+{
+"fam": "Flute",
+"file": "5 Other.mp3",
+"dur": 207.82,
+"peak": 0.002,
+"stcorr": -0.063,
+"midi": null,
+"conf": 1,
+"phrase": false
+},
+{
+"fam": "Flute",
+"file": "594[kb]140_iLLHumanAni-adrenaline-flute.wav.mp3",
+"dur": 3.43,
+"peak": 0.392,
+"stcorr": 1.0,
+"midi": 66.56,
+"conf": 25.428,
+"phrase": true
+},
+{
+"fam": "Flute",
+"file": "FLUTE A#5.wav",
+"dur": 1.02,
+"peak": 0.705,
+"stcorr": 1.0,
+"midi": 82.05,
+"conf": 0.131,
+"phrase": false
+},
+{
+"fam": "Flute",
+"file": "FLUTE D#4.wav",
+"dur": 0.74,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 63.03,
+"conf": 0.042,
+"phrase": false
+},
+{
+"fam": "Flute",
+"file": "FLUTE G4.wav",
+"dur": 1.27,
+"peak": 0.703,
+"stcorr": 1.0,
+"midi": 66.99,
+"conf": 0.129,
+"phrase": false
+},
+{
+"fam": "Flute",
+"file": "LC_BC_Synth_A_Flutey_02.wav",
+"dur": 0.64,
+"peak": 1.0,
+"stcorr": 0.83,
+"midi": 47.98,
+"conf": 0.208,
+"phrase": false
+},
+{
+"fam": "Flute",
+"file": "LC_BC_Synth_B_Flutey_01.wav",
+"dur": 2.73,
+"peak": 1.0,
+"stcorr": 0.751,
+"midi": 83.12,
+"conf": 1.108,
+"phrase": false
+},
+{
+"fam": "Flute",
+"file": "LC_BC_Synth_B_Flutey_02.wav",
+"dur": 3.15,
+"peak": 1.0,
+"stcorr": 0.723,
+"midi": 71.05,
+"conf": 0.344,
+"phrase": false
+},
+{
+"fam": "Flute",
+"file": "LC_BC_Synth_C_Flutey_02.wav",
+"dur": 2.98,
+"peak": 1.0,
+"stcorr": 0.736,
+"midi": 76.03,
+"conf": 22.103,
+"phrase": false
+},
+{
+"fam": "Flute",
+"file": "LS-HHI Flute 2 (10).wav",
+"dur": 4.88,
+"peak": 0.997,
+"stcorr": 0.837,
+"midi": 91.19,
+"conf": 0.012,
+"phrase": false
+},
+{
+"fam": "Flute",
+"file": "LS-HHI Flute 2 (11).wav",
+"dur": 5.73,
+"peak": 0.997,
+"stcorr": 0.863,
+"midi": 93.34,
+"conf": 0.024,
+"phrase": false
+},
+{
+"fam": "Flute",
+"file": "LS-HHI Flute 2 (14).wav",
+"dur": 5.23,
+"peak": 1.0,
+"stcorr": 0.542,
+"midi": 91.0,
+"conf": 0.042,
+"phrase": false
+},
+{
+"fam": "Flute",
+"file": "LS-HHI Flute 3 (02).wav",
+"dur": 5.82,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 64.0,
+"conf": 0.062,
+"phrase": false
+},
+{
+"fam": "Flute",
+"file": "LS-HHI Flute 3 (03).wav",
+"dur": 5.59,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 65.98,
+"conf": 0.063,
+"phrase": false
+},
+{
+"fam": "Flute",
+"file": "LS-HHI Flute 3 (07).wav",
+"dur": 4.83,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 73.01,
+"conf": 0.038,
+"phrase": false
+},
+{
+"fam": "Flute",
+"file": "LS-HHI Flute Chorus (03).wav",
+"dur": 3.65,
+"peak": 1.0,
+"stcorr": 0.968,
+"midi": 53.82,
+"conf": 0.036,
+"phrase": true
+},
+{
+"fam": "Flute",
+"file": "LS-HHI Flute Riffs 1 02.wav",
+"dur": 0.92,
+"peak": 1.0,
+"stcorr": 1.0,
+"midi": 80.29,
+"conf": 4.102,
+"phrase": true
+},
+{
+"fam": "Flute",
+"file": "LS-HHI Flute Riffs 1 03.wav",
+"dur": 1.0,
+"peak": 1.0,
+"stcorr": 1.0,
+"midi": 79.24,
+"conf": 1.988,
+"phrase": true
+},
+{
+"fam": "Flute",
+"file": "LS-HHI Flute Riffs 1 06.wav",
+"dur": 0.41,
+"peak": 1.0,
+"stcorr": 1.0,
+"midi": 79.42,
+"conf": 0.036,
+"phrase": true
+},
+{
+"fam": "Flute",
+"file": "LS-HHI Flute Riffs 1 07.wav",
+"dur": 0.8,
+"peak": 1.0,
+"stcorr": 1.0,
+"midi": 77.29,
+"conf": 12.071,
+"phrase": true
+},
+{
+"fam": "Flute",
+"file": "LS-HHI Flute Riffs 1 20.wav",
+"dur": 0.53,
+"peak": 1.0,
+"stcorr": 1.0,
+"midi": 84.07,
+"conf": 4.279,
+"phrase": true
+},
+{
+"fam": "Flute",
+"file": "LS-HHI Flute Riffs 1 22.wav",
+"dur": 2.97,
+"peak": 1.0,
+"stcorr": 1.0,
+"midi": 81.3,
+"conf": 0.636,
+"phrase": true
+},
+{
+"fam": "Flute",
+"file": "LS-HHI Flute Riffs 1 26.wav",
+"dur": 3.77,
+"peak": 1.0,
+"stcorr": 1.0,
+"midi": 73.91,
+"conf": 3.174,
+"phrase": true
+},
+{
+"fam": "Flute",
+"file": "LS-HHI Flute Riffs 1 33.wav",
+"dur": 0.96,
+"peak": 1.0,
+"stcorr": 1.0,
+"midi": 80.35,
+"conf": 12.315,
+"phrase": true
+},
+{
+"fam": "Flute",
+"file": "LS-HHI Flute Riffs 1 36.wav",
+"dur": 1.07,
+"peak": 1.0,
+"stcorr": 1.0,
+"midi": 81.55,
+"conf": 0.181,
+"phrase": true
+},
+{
+"fam": "Flute",
+"file": "LS-HHI Flute Riffs 1 38.wav",
+"dur": 2.85,
+"peak": 1.0,
+"stcorr": 1.0,
+"midi": 88.62,
+"conf": 19.252,
+"phrase": true
+},
+{
+"fam": "Flute",
+"file": "LS-HHI Flute Riffs 1 39.wav",
+"dur": 0.55,
+"peak": 1.0,
+"stcorr": 1.0,
+"midi": 91.5,
+"conf": 0.126,
+"phrase": true
+},
+{
+"fam": "Flute",
+"file": "LS-HHI Flute Riffs 1 42.wav",
+"dur": 0.42,
+"peak": 1.0,
+"stcorr": 1.0,
+"midi": 91.35,
+"conf": 19.564,
+"phrase": true
+},
+{
+"fam": "Flute",
+"file": "LS-HHI Flute Riffs 2 06.wav",
+"dur": 0.66,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 67.3,
+"conf": 2.896,
+"phrase": true
+},
+{
+"fam": "Flute",
+"file": "LS-HHI Flute Riffs 2 23.wav",
+"dur": 0.61,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 83.3,
+"conf": 18.838,
+"phrase": true
+},
+{
+"fam": "Flute",
+"file": "LS-HHI Flute Riffs 2 35.wav",
+"dur": 0.47,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 67.55,
+"conf": 11.624,
+"phrase": true
+},
+{
+"fam": "Flute",
+"file": "LS-HHI Flute Riffs 2 45.wav",
+"dur": 3.15,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 83.07,
+"conf": 18.858,
+"phrase": true
+},
+{
+"fam": "Flute",
+"file": "LS-HHI Flute Riffs 2 47.wav",
+"dur": 3.1,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 65.53,
+"conf": 0.318,
+"phrase": true
+},
+{
+"fam": "Flute",
+"file": "LS-HHI Flute Riffs 2 51.wav",
+"dur": 5.09,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 64.14,
+"conf": 1.839,
+"phrase": true
+},
+{
+"fam": "Flute",
+"file": "LS-HHI Flute Riffs 2 59.wav",
+"dur": 0.24,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 86.33,
+"conf": 0.106,
+"phrase": true
+},
+{
+"fam": "Flute",
+"file": "LS-HHI Flute Riffs 2 61.wav",
+"dur": 0.86,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 68.78,
+"conf": 32.617,
+"phrase": true
+},
+{
+"fam": "Flute",
+"file": "Recorder C5.1.wav",
+"dur": 1.72,
+"peak": 0.708,
+"stcorr": 1.0,
+"midi": 84.11,
+"conf": 0.053,
+"phrase": false
+},
+{
+"fam": "Flute",
+"file": "Recorder E4.wav",
+"dur": 1.42,
+"peak": 0.667,
+"stcorr": 1.0,
+"midi": 76.03,
+"conf": 0.095,
+"phrase": false
+},
+{
+"fam": "Flute",
+"file": "spitfluteC#3-2.wav",
+"dur": 1.42,
+"peak": 1.0,
+"stcorr": -0.043,
+"midi": 73.19,
+"conf": 0.163,
+"phrase": false
+},
+{
+"fam": "Flute",
+"file": "spitfluteD#3-1.wav",
+"dur": 1.54,
+"peak": 1.0,
+"stcorr": -0.048,
+"midi": null,
+"conf": 1,
+"phrase": false
+},
+{
+"fam": "Flute",
+"file": "spitfluteE3-1.wav",
+"dur": 1.5,
+"peak": 1.0,
+"stcorr": 0.153,
+"midi": 76.32,
+"conf": 0.125,
+"phrase": false
+},
+{
+"fam": "Flute",
+"file": "spitfluteF3-1.wav",
+"dur": 1.66,
+"peak": 0.989,
+"stcorr": -0.113,
+"midi": 77.11,
+"conf": 0.182,
+"phrase": false
+},
+{
+"fam": "Flute",
+"file": "spitfluteF3-2.wav",
+"dur": 1.45,
+"peak": 1.0,
+"stcorr": 0.025,
+"midi": null,
+"conf": 1,
+"phrase": false
+},
+{
+"fam": "Glockenspiel",
+"file": "glock a4.wav",
+"dur": 1.9,
+"peak": 1.0,
+"stcorr": 0.703,
+"midi": 93.23,
+"conf": 0.384,
+"phrase": false
+},
+{
+"fam": "Glockenspiel",
+"file": "glock b4.wav",
+"dur": 1.95,
+"peak": 0.957,
+"stcorr": 0.501,
+"midi": 96.35,
+"conf": 0.241,
+"phrase": false
+},
+{
+"fam": "Glockenspiel",
+"file": "glock c5.wav",
+"dur": 1.74,
+"peak": 0.904,
+"stcorr": 0.327,
+"midi": 96.02,
+"conf": 0.02,
+"phrase": false
+},
+{
+"fam": "Glockenspiel",
+"file": "glock d5.wav",
+"dur": 1.23,
+"peak": 0.99,
+"stcorr": -0.061,
+"midi": 86.33,
+"conf": 0.281,
+"phrase": false
+},
+{
+"fam": "Glockenspiel",
+"file": "glock e5.wav",
+"dur": 1.41,
+"peak": 0.944,
+"stcorr": -0.394,
+"midi": 82.81,
+"conf": 25.911,
+"phrase": false
+},
+{
+"fam": "Glockenspiel",
+"file": "glock f#4.wav",
+"dur": 2.6,
+"peak": 1.0,
+"stcorr": 0.635,
+"midi": 90.1,
+"conf": 0.67,
+"phrase": false
+},
+{
+"fam": "Glockenspiel",
+"file": "glock g4.wav",
+"dur": 2.08,
+"peak": 0.956,
+"stcorr": 0.52,
+"midi": 90.8,
+"conf": 0.342,
+"phrase": false
+},
+{
+"fam": "Glockenspiel",
+"file": "glock18-1 (2).wav",
+"dur": 1.24,
+"peak": 1.327,
+"stcorr": 1.0,
+"midi": null,
+"conf": 1,
+"phrase": false
+},
+{
+"fam": "Glockenspiel",
+"file": "glock18-1.wav",
+"dur": 1.89,
+"peak": 1.335,
+"stcorr": 1.0,
+"midi": null,
+"conf": 1,
+"phrase": false
+},
+{
+"fam": "Glockenspiel",
+"file": "glock18-2 (2).wav",
+"dur": 1.09,
+"peak": 1.079,
+"stcorr": 1.0,
+"midi": null,
+"conf": 1,
+"phrase": false
+},
+{
+"fam": "Guitare",
+"file": "132 gtr1.mp3",
+"dur": 29.11,
+"peak": 0.291,
+"stcorr": 0.989,
+"midi": 58.41,
+"conf": 0.114,
+"phrase": true
+},
+{
+"fam": "Guitare",
+"file": "272[kb]152_happy-punk-guitar.wav.mp3",
+"dur": 3.17,
+"peak": 0.522,
+"stcorr": 1.0,
+"midi": 45.07,
+"conf": 0.039,
+"phrase": true
+},
+{
+"fam": "Guitare",
+"file": "60.1.mp3",
+"dur": 17.74,
+"peak": 0.704,
+"stcorr": 1.0,
+"midi": 45.84,
+"conf": 2.887,
+"phrase": false
+},
+{
+"fam": "Guitare",
+"file": "77 gtr 1.mp3",
+"dur": 1.56,
+"peak": 0.693,
+"stcorr": -0.055,
+"midi": 37.45,
+"conf": 5.283,
+"phrase": true
+},
+{
+"fam": "Guitare",
+"file": "Audio 2_04.mp3",
+"dur": 11.06,
+"peak": 0.158,
+"stcorr": 1.0,
+"midi": 53.11,
+"conf": 0.141,
+"phrase": false
+},
+{
+"fam": "Guitare",
+"file": "GTR -18.mp3",
+"dur": 6.52,
+"peak": 0.388,
+"stcorr": 1.0,
+"midi": 70.6,
+"conf": 2.916,
+"phrase": false
+},
+{
+"fam": "Guitare",
+"file": "GtrB008.wav",
+"dur": 4.36,
+"peak": 0.47,
+"stcorr": 0.951,
+"midi": 37.94,
+"conf": 0.247,
+"phrase": false
+},
+{
+"fam": "Guitare",
+"file": "GtrB013.wav",
+"dur": 4.36,
+"peak": 0.458,
+"stcorr": 0.948,
+"midi": 60.44,
+"conf": 1.525,
+"phrase": false
+},
+{
+"fam": "Guitare",
+"file": "K01AcouMix84C-06.wav",
+"dur": 5.71,
+"peak": 0.765,
+"stcorr": -0.281,
+"midi": 47.94,
+"conf": 0.029,
+"phrase": false
+},
+{
+"fam": "Guitare",
+"file": "LS-HHI AC Guitar 4 (02).wav",
+"dur": 4.79,
+"peak": 1.0,
+"stcorr": 0.218,
+"midi": 51.01,
+"conf": 0.027,
+"phrase": false
+},
+{
+"fam": "Guitare",
+"file": "LS-HHI Guitar Bass P-1 70.wav",
+"dur": 0.37,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 38.01,
+"conf": 0.098,
+"phrase": false
+},
+{
+"fam": "Guitare",
+"file": "LS-HHI Guitar Bass P-3 05.wav",
+"dur": 0.35,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 38.05,
+"conf": 0.017,
+"phrase": false
+},
+{
+"fam": "Guitare",
+"file": "LS-HHI Guitar Bass P-3 31.wav",
+"dur": 0.61,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 38.98,
+"conf": 0.004,
+"phrase": false
+},
+{
+"fam": "Guitare",
+"file": "LS-HHI Guitar Bass P-3 33.wav",
+"dur": 0.38,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 40.11,
+"conf": 0.01,
+"phrase": false
+},
+{
+"fam": "Guitare",
+"file": "LS-HHI Guitar Bass P-4 15.wav",
+"dur": 0.66,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 32.99,
+"conf": 0.021,
+"phrase": false
+},
+{
+"fam": "Guitare",
+"file": "LS-HHI Guitar Bass P-4 31.wav",
+"dur": 0.63,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 35.96,
+"conf": 0.014,
+"phrase": false
+},
+{
+"fam": "Guitare",
+"file": "LS-HHI Guitar Bass P-4 52.wav",
+"dur": 0.5,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 50.06,
+"conf": 0.144,
+"phrase": false
+},
+{
+"fam": "Guitare",
+"file": "LS-HHI Guitar Bass P-5 12.wav",
+"dur": 0.39,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 38.08,
+"conf": 0.027,
+"phrase": false
+},
+{
+"fam": "Guitare",
+"file": "LS-HHI Guitar Bass-1 29.wav",
+"dur": 0.31,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 37.85,
+"conf": 0.003,
+"phrase": false
+},
+{
+"fam": "Guitare",
+"file": "LS-HHI Guitar Bass-1 35.wav",
+"dur": 0.32,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 44.95,
+"conf": 0.01,
+"phrase": false
+},
+{
+"fam": "Guitare",
+"file": "LS-HHI Guitar Bass-1 37.wav",
+"dur": 0.11,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": null,
+"conf": 1,
+"phrase": false
+},
+{
+"fam": "Guitare",
+"file": "LS-HHI Guitar Bass-1 38.wav",
+"dur": 0.51,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 53.93,
+"conf": 1.036,
+"phrase": false
+},
+{
+"fam": "Guitare",
+"file": "LS-HHI Guitar Bass-1 56.wav",
+"dur": 0.19,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 51.0,
+"conf": 0.0,
+"phrase": false
+},
+{
+"fam": "Guitare",
+"file": "LS-HHI Guitar Bass-1 67.wav",
+"dur": 0.67,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 36.01,
+"conf": 0.01,
+"phrase": false
+},
+{
+"fam": "Guitare",
+"file": "LS-HHI Guitar Bass-1 72.wav",
+"dur": 0.33,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 33.96,
+"conf": 0.001,
+"phrase": false
+},
+{
+"fam": "Guitare",
+"file": "LS-HHI Guitar Bass-2 24.wav",
+"dur": 0.38,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 36.04,
+"conf": 0.025,
+"phrase": false
+},
+{
+"fam": "Guitare",
+"file": "LS-HHI Guitar Bass-2 26.wav",
+"dur": 0.42,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 34.11,
+"conf": 0.016,
+"phrase": false
+},
+{
+"fam": "Guitare",
+"file": "LS-HHI Guitar Bass-3 19.wav",
+"dur": 0.62,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 46.02,
+"conf": 0.033,
+"phrase": false
+},
+{
+"fam": "Guitare",
+"file": "LS-HHI Guitar Bass-4 50.wav",
+"dur": 0.29,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 49.98,
+"conf": 0.004,
+"phrase": false
+},
+{
+"fam": "Guitare",
+"file": "LS-HHI Guitar Bass-4 55.wav",
+"dur": 0.66,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 36.08,
+"conf": 0.027,
+"phrase": false
+},
+{
+"fam": "Guitare",
+"file": "LS-HHI Guitar Bass-4 63.wav",
+"dur": 0.65,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 32.98,
+"conf": 0.012,
+"phrase": false
+},
+{
+"fam": "Guitare",
+"file": "LS-HHI Guitar Bass-5 01.wav",
+"dur": 0.57,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 35.98,
+"conf": 0.028,
+"phrase": false
+},
+{
+"fam": "Guitare",
+"file": "LS-HHI Guitar Bass-5 36.wav",
+"dur": 0.4,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 36.01,
+"conf": 0.015,
+"phrase": false
+},
+{
+"fam": "Guitare",
+"file": "LS-HHI Guitar Bass-5 38.wav",
+"dur": 0.48,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 48.09,
+"conf": 0.064,
+"phrase": false
+},
+{
+"fam": "Guitare",
+"file": "LS-HHI Guitar Cut-1 29.wav",
+"dur": 1.31,
+"peak": 0.699,
+"stcorr": 1.0,
+"midi": 75.06,
+"conf": 0.016,
+"phrase": false
+},
+{
+"fam": "Guitare",
+"file": "REC_66-08.mp3",
+"dur": 11.07,
+"peak": 0.39,
+"stcorr": 1.0,
+"midi": 41.12,
+"conf": 0.547,
+"phrase": true
+},
+{
+"fam": "Guitare",
+"file": "REC_66-34.mp3",
+"dur": 7.9,
+"peak": 0.023,
+"stcorr": 1.0,
+"midi": 64.26,
+"conf": 1.878,
+"phrase": true
+},
+{
+"fam": "Guitare",
+"file": "REC_67-21.mp3",
+"dur": 9.15,
+"peak": 0.161,
+"stcorr": 1.0,
+"midi": 56.22,
+"conf": 0.041,
+"phrase": true
+},
+{
+"fam": "Guitare",
+"file": "REC_67-33.mp3",
+"dur": 10.68,
+"peak": 0.101,
+"stcorr": 1.0,
+"midi": 70.56,
+"conf": 0.336,
+"phrase": true
+},
+{
+"fam": "Guitare",
+"file": "REC_68-01.mp3",
+"dur": 0.06,
+"peak": 0.009,
+"stcorr": 1.0,
+"midi": null,
+"conf": 1,
+"phrase": true
+},
+{
+"fam": "Guitare",
+"file": "SONNERIE ECOLE (1).mp3",
+"dur": 35.82,
+"peak": 0.801,
+"stcorr": 0.958,
+"midi": 91.86,
+"conf": 4.169,
+"phrase": true
+},
+{
+"fam": "Guitare",
+"file": "Spanishgtr1.wav",
+"dur": 5.69,
+"peak": 0.715,
+"stcorr": 1.0,
+"midi": 44.97,
+"conf": 0.166,
+"phrase": false
+},
+{
+"fam": "Guitare",
+"file": "Strat Mute 1 (9).wav",
+"err": "vide"
+},
+{
+"fam": "Guitare",
+"file": "gtr 130 2.mp3",
+"dur": 29.56,
+"peak": 0.279,
+"stcorr": 0.86,
+"midi": 41.27,
+"conf": 0.171,
+"phrase": false
+},
+{
+"fam": "Guitare",
+"file": "junky guitar.wav",
+"dur": 0.66,
+"peak": 1.0,
+"stcorr": 0.636,
+"midi": 42.58,
+"conf": 12.892,
+"phrase": false
+},
+{
+"fam": "Harpe",
+"file": "794[kb]105_jaw_harp_rhythm.aif.mp3",
+"dur": 4.59,
+"peak": 0.416,
+"stcorr": 1.0,
+"midi": 44.7,
+"conf": 0.045,
+"phrase": true
+},
+{
+"fam": "Harpe",
+"file": "CHARPA#1.wav",
+"dur": 1.63,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 34.01,
+"conf": 0.008,
+"phrase": true
+},
+{
+"fam": "Harpe",
+"file": "CHARPB5.wav",
+"dur": 0.63,
+"peak": 0.626,
+"stcorr": 1.0,
+"midi": 83.03,
+"conf": 0.02,
+"phrase": true
+},
+{
+"fam": "Harpe",
+"file": "CHARPC#3.wav",
+"dur": 1.55,
+"peak": 0.49,
+"stcorr": 1.0,
+"midi": 61.06,
+"conf": 0.08,
+"phrase": true
+},
+{
+"fam": "Harpe",
+"file": "CHARPC#4.wav",
+"dur": 0.92,
+"peak": 0.617,
+"stcorr": 1.0,
+"midi": 61.0,
+"conf": 0.01,
+"phrase": true
+},
+{
+"fam": "Harpe",
+"file": "CHARPC#5.wav",
+"dur": 0.8,
+"peak": 0.668,
+"stcorr": 1.0,
+"midi": 73.01,
+"conf": 0.019,
+"phrase": true
+},
+{
+"fam": "Harpe",
+"file": "CHARPD#4.wav",
+"dur": 0.84,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 63.0,
+"conf": 0.029,
+"phrase": true
+},
+{
+"fam": "Harpe",
+"file": "CHARPF#3.wav",
+"dur": 1.35,
+"peak": 0.696,
+"stcorr": 1.0,
+"midi": 54.02,
+"conf": 0.003,
+"phrase": true
+},
+{
+"fam": "Harpe",
+"file": "CHARPF#7.wav",
+"dur": 0.54,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 90.13,
+"conf": 0.055,
+"phrase": true
+},
+{
+"fam": "Harpe",
+"file": "CHARPG#2.wav",
+"dur": 1.52,
+"peak": 0.64,
+"stcorr": 1.0,
+"midi": 44.05,
+"conf": 0.074,
+"phrase": true
+},
+{
+"fam": "Harpe",
+"file": "CHARPG#3.wav",
+"dur": 1.21,
+"peak": 0.477,
+"stcorr": 1.0,
+"midi": 56.08,
+"conf": 0.046,
+"phrase": true
+},
+{
+"fam": "Harpe",
+"file": "CHARPG#4.wav",
+"dur": 0.82,
+"peak": 0.611,
+"stcorr": 1.0,
+"midi": 68.02,
+"conf": 0.021,
+"phrase": true
+},
+{
+"fam": "Harpe",
+"file": "Harpsy.wav",
+"dur": 0,
+"peak": 0.0,
+"stcorr": 1,
+"midi": null,
+"conf": 1,
+"phrase": true
+},
+{
+"fam": "Harpe",
+"file": "Jaws Harp 10.wav",
+"dur": 1.02,
+"peak": 0.655,
+"stcorr": 1.0,
+"midi": 47.95,
+"conf": 11.967,
+"phrase": true
+},
+{
+"fam": "Harpe",
+"file": "Jaws Harp 11.wav",
+"dur": 1.01,
+"peak": 0.353,
+"stcorr": 1.0,
+"midi": 47.93,
+"conf": 0.063,
+"phrase": true
+},
+{
+"fam": "Harpe",
+"file": "Jaws Harp 12.wav",
+"dur": 0.98,
+"peak": 0.596,
+"stcorr": 1.0,
+"midi": 47.94,
+"conf": 0.023,
+"phrase": true
+},
+{
+"fam": "Harpe",
+"file": "Jaws Harp 2.wav",
+"dur": 0.88,
+"peak": 0.58,
+"stcorr": 1.0,
+"midi": 47.96,
+"conf": 11.99,
+"phrase": true
+},
+{
+"fam": "Harpe",
+"file": "Jaws Harp 3.wav",
+"dur": 0.87,
+"peak": 0.591,
+"stcorr": 1.0,
+"midi": 47.94,
+"conf": 0.016,
+"phrase": true
+},
+{
+"fam": "Harpe",
+"file": "Jaws Harp 4.wav",
+"dur": 0.55,
+"peak": 0.591,
+"stcorr": 1.0,
+"midi": 47.95,
+"conf": 0.045,
+"phrase": true
+},
+{
+"fam": "Harpe",
+"file": "Jaws Harp 5.wav",
+"dur": 1.2,
+"peak": 0.538,
+"stcorr": 1.0,
+"midi": 47.95,
+"conf": 38.162,
+"phrase": true
+},
+{
+"fam": "Harpe",
+"file": "Jaws Harp 6.wav",
+"dur": 0.87,
+"peak": 0.555,
+"stcorr": 1.0,
+"midi": 47.97,
+"conf": 0.032,
+"phrase": true
+},
+{
+"fam": "Harpe",
+"file": "Jaws Harp 7.wav",
+"dur": 0.94,
+"peak": 0.553,
+"stcorr": 1.0,
+"midi": 47.97,
+"conf": 0.066,
+"phrase": true
+},
+{
+"fam": "Harpe",
+"file": "Jaws Harp 9.wav",
+"dur": 1.13,
+"peak": 0.32,
+"stcorr": 1.0,
+"midi": 47.95,
+"conf": 0.029,
+"phrase": true
+},
+{
+"fam": "Harpe",
+"file": "LS-HHI Harpsichord Stereo (01).wav",
+"dur": 5.33,
+"peak": 1.0,
+"stcorr": 0.167,
+"midi": 33.07,
+"conf": 0.038,
+"phrase": true
+},
+{
+"fam": "Harpe",
+"file": "LS-HHI Harpsichord Stereo (02).wav",
+"dur": 5.57,
+"peak": 1.0,
+"stcorr": 0.176,
+"midi": 35.07,
+"conf": 0.109,
+"phrase": true
+},
+{
+"fam": "Harpe",
+"file": "LS-HHI Harpsichord Stereo (03).wav",
+"dur": 5.76,
+"peak": 1.0,
+"stcorr": 0.541,
+"midi": 38.08,
+"conf": 0.067,
+"phrase": true
+},
+{
+"fam": "Harpe",
+"file": "LS-HHI Harpsichord Stereo (04).wav",
+"dur": 5.28,
+"peak": 1.0,
+"stcorr": 0.207,
+"midi": 40.03,
+"conf": 0.026,
+"phrase": true
+},
+{
+"fam": "Harpe",
+"file": "LS-HHI Harpsichord Stereo (05).wav",
+"dur": 5.44,
+"peak": 1.0,
+"stcorr": 0.401,
+"midi": 43.08,
+"conf": 0.044,
+"phrase": true
+},
+{
+"fam": "Harpe",
+"file": "LS-HHI Harpsichord Stereo (06).wav",
+"dur": 5.41,
+"peak": 1.0,
+"stcorr": 0.536,
+"midi": 45.07,
+"conf": 0.024,
+"phrase": true
+},
+{
+"fam": "Harpe",
+"file": "LS-HHI Harpsichord Stereo (07).wav",
+"dur": 5.47,
+"peak": 1.0,
+"stcorr": 0.272,
+"midi": 47.03,
+"conf": 0.026,
+"phrase": true
+},
+{
+"fam": "Harpe",
+"file": "LS-HHI Harpsichord Stereo (08).wav",
+"dur": 5.18,
+"peak": 1.0,
+"stcorr": 0.451,
+"midi": 50.08,
+"conf": 0.025,
+"phrase": true
+},
+{
+"fam": "Harpe",
+"file": "LS-HHI Harpsichord Stereo (09).wav",
+"dur": 5.25,
+"peak": 1.0,
+"stcorr": -0.411,
+"midi": 53.08,
+"conf": 0.029,
+"phrase": true
+},
+{
+"fam": "Harpe",
+"file": "LS-HHI Harpsichord Stereo (10).wav",
+"dur": 4.56,
+"peak": 1.0,
+"stcorr": 0.052,
+"midi": 55.09,
+"conf": 0.034,
+"phrase": true
+},
+{
+"fam": "Harpe",
+"file": "LS-HHI Harpsichord Stereo (11).wav",
+"dur": 4.74,
+"peak": 1.0,
+"stcorr": -0.071,
+"midi": 57.07,
+"conf": 0.047,
+"phrase": true
+},
+{
+"fam": "Harpe",
+"file": "LS-HHI Harpsichord Stereo (12).wav",
+"dur": 4.21,
+"peak": 1.0,
+"stcorr": 0.487,
+"midi": 59.36,
+"conf": 0.298,
+"phrase": true
+},
+{
+"fam": "Harpe",
+"file": "LS-HHI Harpsichord Stereo (13).wav",
+"dur": 3.89,
+"peak": 1.0,
+"stcorr": 0.254,
+"midi": 60.09,
+"conf": 0.039,
+"phrase": true
+},
+{
+"fam": "Harpe",
+"file": "LS-HHI Harpsichord Stereo (14).wav",
+"dur": 3.42,
+"peak": 1.0,
+"stcorr": 0.522,
+"midi": 64.1,
+"conf": 0.813,
+"phrase": true
+},
+{
+"fam": "Harpe",
+"file": "LS-HHI Harpsichord Stereo (15).wav",
+"dur": 3.49,
+"peak": 1.0,
+"stcorr": -0.334,
+"midi": 67.09,
+"conf": 0.033,
+"phrase": true
+},
+{
+"fam": "Harpe",
+"file": "LS-HHI Harpsichord Stereo (17).wav",
+"dur": 3.29,
+"peak": 1.0,
+"stcorr": -0.285,
+"midi": 71.08,
+"conf": 0.084,
+"phrase": true
+},
+{
+"fam": "Harpe",
+"file": "LS-HHI Harpsichord Stereo (18).wav",
+"dur": 3.24,
+"peak": 1.0,
+"stcorr": 0.041,
+"midi": 74.06,
+"conf": 0.02,
+"phrase": true
+},
+{
+"fam": "Harpe",
+"file": "LS-HHI Harpsichord Stereo (19).wav",
+"dur": 3.91,
+"peak": 1.0,
+"stcorr": 0.644,
+"midi": 76.09,
+"conf": 0.035,
+"phrase": true
+},
+{
+"fam": "Harpe",
+"file": "LS-HHI Harpsichord Stereo (20).wav",
+"dur": 3.47,
+"peak": 1.0,
+"stcorr": -0.472,
+"midi": 79.08,
+"conf": 0.039,
+"phrase": true
+},
+{
+"fam": "Harpe",
+"file": "LS-HHI Harpsichord Stereo (21).wav",
+"dur": 2.95,
+"peak": 1.0,
+"stcorr": 0.81,
+"midi": 81.04,
+"conf": 0.017,
+"phrase": true
+},
+{
+"fam": "Harpe",
+"file": "LS-HHI Harpsichord Stereo (22).wav",
+"dur": 3.48,
+"peak": 1.0,
+"stcorr": -0.263,
+"midi": 83.08,
+"conf": 0.033,
+"phrase": true
+},
+{
+"fam": "Harpe",
+"file": "LS-HHI Harpsichord Stereo (23).wav",
+"dur": 2.91,
+"peak": 1.0,
+"stcorr": 0.517,
+"midi": 85.05,
+"conf": 0.026,
+"phrase": true
+},
+{
+"fam": "Kalimba Mbira",
+"file": "685[kb]121_ambient-kalimba2.wav.mp3",
+"dur": 3.97,
+"peak": 0.247,
+"stcorr": 1.0,
+"midi": 49.88,
+"conf": 0.151,
+"phrase": true
+},
+{
+"fam": "Kalimba Mbira",
+"file": "687[kb]121_ambient-kalimba1.wav.mp3",
+"dur": 3.98,
+"peak": 0.321,
+"stcorr": 1.0,
+"midi": 37.99,
+"conf": 0.226,
+"phrase": true
+},
+{
+"fam": "Koto Sitar",
+"file": "1033[kb]160_rattling-guitar-and-sitar.aif.mp3",
+"dur": 6.0,
+"peak": 0.483,
+"stcorr": 1.0,
+"midi": 42.98,
+"conf": 0.109,
+"phrase": true
+},
+{
+"fam": "Koto Sitar",
+"file": "132_B_GuzChord_SP_01.wav",
+"dur": 5.72,
+"peak": 0.944,
+"stcorr": 0.947,
+"midi": 36.39,
+"conf": 23.644,
+"phrase": true
+},
+{
+"fam": "Koto Sitar",
+"file": "469[kb]178_tabla-and-sitar.wav.mp3",
+"dur": 2.7,
+"peak": 0.677,
+"stcorr": 1.0,
+"midi": 45.46,
+"conf": 0.482,
+"phrase": true
+},
+{
+"fam": "Koto Sitar",
+"file": "865[kb]096_sitar-drone-rhythm.wav.mp3",
+"dur": 5.0,
+"peak": 0.556,
+"stcorr": 1.0,
+"midi": 36.16,
+"conf": 0.151,
+"phrase": true
+},
+{
+"fam": "Koto Sitar",
+"file": "A6-97-127_Dehumanised.wav",
+"dur": 3.94,
+"peak": 0.47,
+"stcorr": 0.973,
+"midi": 88.26,
+"conf": 7.065,
+"phrase": false
+},
+{
+"fam": "Koto Sitar",
+"file": "A7-97-127_Dehumanised.wav",
+"dur": 2.67,
+"peak": 0.57,
+"stcorr": 0.991,
+"midi": 93.61,
+"conf": 0.125,
+"phrase": false
+},
+{
+"fam": "Koto Sitar",
+"file": "ASTRAL CHOP.wav",
+"dur": 3.69,
+"peak": 0.646,
+"stcorr": 0.995,
+"midi": 37.02,
+"conf": 6.334,
+"phrase": false
+},
+{
+"fam": "Koto Sitar",
+"file": "B6-97-127_Dehumanised.wav",
+"dur": 2.11,
+"peak": 0.526,
+"stcorr": 0.965,
+"midi": 95.34,
+"conf": 11.928,
+"phrase": false
+},
+{
+"fam": "Koto Sitar",
+"file": "B7-97-127_Dehumanised.wav",
+"dur": 1.49,
+"peak": 0.577,
+"stcorr": 0.975,
+"midi": null,
+"conf": 1,
+"phrase": false
+},
+{
+"fam": "Koto Sitar",
+"file": "BALI CHOP.wav",
+"dur": 3.69,
+"peak": 0.422,
+"stcorr": 0.972,
+"midi": 34.09,
+"conf": 0.139,
+"phrase": false
+},
+{
+"fam": "Koto Sitar",
+"file": "Bb6-97-127_Dehumanised.wav",
+"dur": 3.35,
+"peak": 0.631,
+"stcorr": 0.972,
+"midi": 94.22,
+"conf": 11.983,
+"phrase": false
+},
+{
+"fam": "Koto Sitar",
+"file": "Bb7-97-127_Dehumanised.wav",
+"dur": 2.69,
+"peak": 0.625,
+"stcorr": 0.971,
+"midi": 94.78,
+"conf": 0.213,
+"phrase": false
+},
+{
+"fam": "Koto Sitar",
+"file": "C6-97-127_Dehumanised.wav",
+"dur": 5.58,
+"peak": 0.641,
+"stcorr": 0.982,
+"midi": 72.25,
+"conf": 11.94,
+"phrase": false
+},
+{
+"fam": "Koto Sitar",
+"file": "C7-97-127_Dehumanised.wav",
+"dur": 2.53,
+"peak": 0.641,
+"stcorr": 0.972,
+"midi": 84.32,
+"conf": 0.123,
+"phrase": false
+},
+{
+"fam": "Koto Sitar",
+"file": "C8-97-127_Dehumanised.wav",
+"dur": 1.52,
+"peak": 0.621,
+"stcorr": 0.983,
+"midi": 96.5,
+"conf": 0.337,
+"phrase": false
+},
+{
+"fam": "Koto Sitar",
+"file": "CYCLES CHOP.wav",
+"dur": 3.7,
+"peak": 0.426,
+"stcorr": 0.001,
+"midi": 60.98,
+"conf": 7.215,
+"phrase": false
+},
+{
+"fam": "Koto Sitar",
+"file": "D7-97-127_Dehumanised.wav",
+"dur": 1.45,
+"peak": 0.641,
+"stcorr": 0.983,
+"midi": 86.33,
+"conf": 0.182,
+"phrase": false
+},
+{
+"fam": "Koto Sitar",
+"file": "D_Guz_Bowed_SP_01.wav",
+"dur": 1.85,
+"peak": 0.944,
+"stcorr": 0.845,
+"midi": 45.18,
+"conf": 7.171,
+"phrase": false
+},
+{
+"fam": "Koto Sitar",
+"file": "Db6-97-127_Dehumanised.wav",
+"dur": 4.95,
+"peak": 0.641,
+"stcorr": 0.961,
+"midi": 85.23,
+"conf": 0.06,
+"phrase": false
+},
+{
+"fam": "Koto Sitar",
+"file": "Db7-97-127_Dehumanised.wav",
+"dur": 2.89,
+"peak": 0.641,
+"stcorr": 0.968,
+"midi": 85.26,
+"conf": 0.12,
+"phrase": false
+},
+{
+"fam": "Koto Sitar",
+"file": "E6-97-127_Dehumanised.wav",
+"dur": 5.75,
+"peak": 0.641,
+"stcorr": 0.93,
+"midi": 83.29,
+"conf": 7.182,
+"phrase": false
+},
+{
+"fam": "Koto Sitar",
+"file": "E7-97-127_Dehumanised.wav",
+"dur": 1.97,
+"peak": 0.641,
+"stcorr": 0.982,
+"midi": 88.28,
+"conf": 0.075,
+"phrase": false
+},
+{
+"fam": "Koto Sitar",
+"file": "E_Guz_BendChord_SP_01.wav",
+"dur": 3.65,
+"peak": 0.944,
+"stcorr": 0.891,
+"midi": null,
+"conf": 1,
+"phrase": true
+},
+{
+"fam": "Koto Sitar",
+"file": "Eb6-97-127_Dehumanised.wav",
+"dur": 4.85,
+"peak": 0.641,
+"stcorr": 0.987,
+"midi": 75.3,
+"conf": 0.073,
+"phrase": false
+},
+{
+"fam": "Koto Sitar",
+"file": "Eb7-97-127_Dehumanised.wav",
+"dur": 1.56,
+"peak": 0.637,
+"stcorr": 0.98,
+"midi": 87.22,
+"conf": 0.229,
+"phrase": false
+},
+{
+"fam": "Koto Sitar",
+"file": "F7-97-127_Dehumanised.wav",
+"dur": 2.27,
+"peak": 0.639,
+"stcorr": 0.985,
+"midi": 89.31,
+"conf": 0.094,
+"phrase": false
+},
+{
+"fam": "Koto Sitar",
+"file": "FANTASTIC PLANET CHOP.wav",
+"dur": 3.71,
+"peak": 0.481,
+"stcorr": 0.981,
+"midi": 42.94,
+"conf": 0.176,
+"phrase": false
+},
+{
+"fam": "Koto Sitar",
+"file": "F_Erhu03_Synth.wav",
+"dur": 2.28,
+"peak": 0.745,
+"stcorr": 0.851,
+"midi": 76.92,
+"conf": 0.282,
+"phrase": false
+},
+{
+"fam": "Koto Sitar",
+"file": "G6-97-127_Dehumanised.wav",
+"dur": 4.15,
+"peak": 0.641,
+"stcorr": 0.968,
+"midi": 91.23,
+"conf": 0.059,
+"phrase": false
+},
+{
+"fam": "Koto Sitar",
+"file": "GIANNI CHOP.wav",
+"dur": 3.69,
+"peak": 0.533,
+"stcorr": 1.0,
+"midi": 36.57,
+"conf": 0.193,
+"phrase": false
+},
+{
+"fam": "Koto Sitar",
+"file": "Gb6-97-127_Dehumanised.wav",
+"dur": 3.11,
+"peak": 0.557,
+"stcorr": 0.99,
+"midi": 90.23,
+"conf": 12.166,
+"phrase": false
+},
+{
+"fam": "Koto Sitar",
+"file": "Gb7-97-127_Dehumanised.wav",
+"dur": 2.51,
+"peak": 0.641,
+"stcorr": 0.98,
+"midi": 90.41,
+"conf": 0.187,
+"phrase": false
+},
+{
+"fam": "Koto Sitar",
+"file": "SOUDIERE 1976 SUB.wav",
+"dur": 2.02,
+"peak": 1.196,
+"stcorr": 1.0,
+"midi": 32.85,
+"conf": 0.041,
+"phrase": false
+},
+{
+"fam": "Koto Sitar",
+"file": "SOUDIERE 808 5.wav",
+"dur": 1.51,
+"peak": 1.192,
+"stcorr": 1.0,
+"midi": null,
+"conf": 1,
+"phrase": false
+},
+{
+"fam": "Koto Sitar",
+"file": "SOUDIERE 808 6.wav",
+"dur": 4.42,
+"peak": 0.938,
+"stcorr": 1.0,
+"midi": null,
+"conf": 1,
+"phrase": false
+},
+{
+"fam": "Koto Sitar",
+"file": "SOUDIERE 808 7.wav",
+"dur": 2.76,
+"peak": 1.272,
+"stcorr": 1.0,
+"midi": null,
+"conf": 1,
+"phrase": false
+},
+{
+"fam": "Koto Sitar",
+"file": "SOUDIERE MEMPHIS SUB.wav",
+"dur": 1.85,
+"peak": 0.77,
+"stcorr": 1.0,
+"midi": 33.28,
+"conf": 0.136,
+"phrase": false
+},
+{
+"fam": "Koto Sitar",
+"file": "SOUDIERE SPINZ 808 2.wav",
+"dur": 1.76,
+"peak": 2.51,
+"stcorr": 1.0,
+"midi": null,
+"conf": 1,
+"phrase": false
+},
+{
+"fam": "Koto Sitar",
+"file": "SOUDIERE STEREO 808.wav",
+"dur": 1.77,
+"peak": 0.824,
+"stcorr": 0.972,
+"midi": 36.34,
+"conf": 0.333,
+"phrase": false
+},
+{
+"fam": "Koto Sitar",
+"file": "SOUDIERE SUB 3.wav",
+"dur": 3.22,
+"peak": 1.054,
+"stcorr": 1.0,
+"midi": null,
+"conf": 1,
+"phrase": false
+},
+{
+"fam": "Koto Sitar",
+"file": "SOUDIERE ZAY 808 2.wav",
+"dur": 0.95,
+"peak": 2.813,
+"stcorr": 1.0,
+"midi": null,
+"conf": 1,
+"phrase": false
+},
+{
+"fam": "Koto Sitar",
+"file": "SOUDIERE ZAY 808.wav",
+"dur": 0.99,
+"peak": 1.842,
+"stcorr": 1.0,
+"midi": null,
+"conf": 1,
+"phrase": false
+},
+{
+"fam": "Koto Sitar",
+"file": "Sitar-c.wav",
+"dur": 1.23,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 63.25,
+"conf": 0.061,
+"phrase": false
+},
+{
+"fam": "Koto Sitar",
+"file": "Sitar_1R.wav",
+"dur": 0.79,
+"peak": 0.218,
+"stcorr": 0.73,
+"midi": 68.02,
+"conf": 0.021,
+"phrase": false
+},
+{
+"fam": "Koto Sitar",
+"file": "kotomio2(L).wav",
+"dur": 0.98,
+"peak": 0.319,
+"stcorr": 0.631,
+"midi": 62.15,
+"conf": 0.034,
+"phrase": false
+},
+{
+"fam": "Marimba",
+"file": "A 3 Lang - Dm - 135.wav",
+"dur": 4.55,
+"peak": 0.19,
+"stcorr": 1.0,
+"midi": 81.02,
+"conf": 0.049,
+"phrase": false
+},
+{
+"fam": "Marimba",
+"file": "A 4.wav",
+"dur": 0.34,
+"peak": 0.221,
+"stcorr": 1.0,
+"midi": null,
+"conf": 1,
+"phrase": false
+},
+{
+"fam": "Marimba",
+"file": "A#1 Laut.wav",
+"dur": 0.71,
+"peak": 0.239,
+"stcorr": -0.113,
+"midi": 57.99,
+"conf": 0.023,
+"phrase": false
+},
+{
+"fam": "Marimba",
+"file": "A1 Laut.wav",
+"dur": 1.05,
+"peak": 0.247,
+"stcorr": 0.082,
+"midi": 57.03,
+"conf": 0.025,
+"phrase": false
+},
+{
+"fam": "Marimba",
+"file": "A3 Laut.wav",
+"dur": 0.54,
+"peak": 0.405,
+"stcorr": -0.945,
+"midi": 81.04,
+"conf": 0.024,
+"phrase": false
+},
+{
+"fam": "Marimba",
+"file": "A4 Laut.wav",
+"dur": 0.45,
+"peak": 0.69,
+"stcorr": -0.488,
+"midi": 93.07,
+"conf": 0.048,
+"phrase": false
+},
+{
+"fam": "Marimba",
+"file": "C 3.wav",
+"dur": 0.62,
+"peak": 0.314,
+"stcorr": 1.0,
+"midi": 83.94,
+"conf": 0.091,
+"phrase": false
+},
+{
+"fam": "Marimba",
+"file": "C#1 Laut.wav",
+"dur": 1.39,
+"peak": 0.699,
+"stcorr": -0.212,
+"midi": 49.05,
+"conf": 0.098,
+"phrase": false
+},
+{
+"fam": "Marimba",
+"file": "C#2 Laut.wav",
+"dur": 1.08,
+"peak": 1.0,
+"stcorr": -0.485,
+"midi": 61.02,
+"conf": 0.029,
+"phrase": false
+},
+{
+"fam": "Marimba",
+"file": "C#3 Laut.wav",
+"dur": 0.96,
+"peak": 0.558,
+"stcorr": 0.591,
+"midi": 73.04,
+"conf": 0.005,
+"phrase": false
+},
+{
+"fam": "Marimba",
+"file": "C#4 Laut.wav",
+"dur": 0.48,
+"peak": 0.463,
+"stcorr": -0.139,
+"midi": 85.04,
+"conf": 0.009,
+"phrase": false
+},
+{
+"fam": "Marimba",
+"file": "C2 Laut.wav",
+"dur": 0.94,
+"peak": 0.225,
+"stcorr": -0.175,
+"midi": 60.0,
+"conf": 0.033,
+"phrase": false
+},
+{
+"fam": "Marimba",
+"file": "C3 Laut.wav",
+"dur": 1.02,
+"peak": 0.598,
+"stcorr": 0.957,
+"midi": 72.04,
+"conf": 0.034,
+"phrase": false
+},
+{
+"fam": "Marimba",
+"file": "D 2.wav",
+"dur": 0.92,
+"peak": 0.328,
+"stcorr": 1.0,
+"midi": 73.96,
+"conf": 0.012,
+"phrase": false
+},
+{
+"fam": "Marimba",
+"file": "D 3.wav",
+"dur": 0.64,
+"peak": 0.354,
+"stcorr": 1.0,
+"midi": 85.89,
+"conf": 0.183,
+"phrase": false
+},
+{
+"fam": "Marimba",
+"file": "D# 3 Lang - G#m.wav",
+"dur": 3.67,
+"peak": 0.074,
+"stcorr": 1.0,
+"midi": 87.07,
+"conf": 0.084,
+"phrase": false
+},
+{
+"fam": "Marimba",
+"file": "D#1 Laut.wav",
+"dur": 1.12,
+"peak": 0.898,
+"stcorr": -0.592,
+"midi": 51.04,
+"conf": 1.813,
+"phrase": false
+},
+{
+"fam": "Marimba",
+"file": "D1 Laut.wav",
+"dur": 0.64,
+"peak": 0.332,
+"stcorr": 0.558,
+"midi": 50.04,
+"conf": 0.13,
+"phrase": false
+},
+{
+"fam": "Marimba",
+"file": "D3 Laut.wav",
+"dur": 1.04,
+"peak": 0.563,
+"stcorr": 0.173,
+"midi": 74.02,
+"conf": 0.005,
+"phrase": false
+},
+{
+"fam": "Marimba",
+"file": "E 2.wav",
+"dur": 0.73,
+"peak": 0.157,
+"stcorr": 1.0,
+"midi": 75.95,
+"conf": 0.018,
+"phrase": false
+},
+{
+"fam": "Marimba",
+"file": "E 3 Lang - Em.wav",
+"dur": 5.98,
+"peak": 0.118,
+"stcorr": 1.0,
+"midi": 88.05,
+"conf": 0.017,
+"phrase": false
+},
+{
+"fam": "Marimba",
+"file": "E 4.wav",
+"dur": 0.42,
+"peak": 0.188,
+"stcorr": 1.0,
+"midi": null,
+"conf": 1,
+"phrase": false
+},
+{
+"fam": "Marimba",
+"file": "E3 Laut.wav",
+"dur": 1.17,
+"peak": 0.639,
+"stcorr": -0.779,
+"midi": 76.0,
+"conf": 0.009,
+"phrase": false
+},
+{
+"fam": "Marimba",
+"file": "E4 Laut.wav",
+"dur": 0.49,
+"peak": 0.402,
+"stcorr": 0.248,
+"midi": 88.04,
+"conf": 0.026,
+"phrase": false
+},
+{
+"fam": "Marimba",
+"file": "F 4 Lang - A#m.wav",
+"dur": 5.46,
+"peak": 0.22,
+"stcorr": 1.0,
+"midi": 89.07,
+"conf": 0.058,
+"phrase": false
+},
+{
+"fam": "Marimba",
+"file": "F 4.wav",
+"dur": 0.66,
+"peak": 0.222,
+"stcorr": 1.0,
+"midi": null,
+"conf": 1,
+"phrase": false
+},
+{
+"fam": "Marimba",
+"file": "F# 3 Lang - F#m - 135.wav",
+"dur": 5.08,
+"peak": 0.108,
+"stcorr": 1.0,
+"midi": 78.03,
+"conf": 0.055,
+"phrase": false
+},
+{
+"fam": "Marimba",
+"file": "F#1 Laut.wav",
+"dur": 1.37,
+"peak": 0.181,
+"stcorr": 0.143,
+"midi": 54.01,
+"conf": 0.076,
+"phrase": false
+},
+{
+"fam": "Marimba",
+"file": "F#3 Laut.wav",
+"dur": 0.86,
+"peak": 0.797,
+"stcorr": -0.735,
+"midi": 78.02,
+"conf": 0.012,
+"phrase": false
+},
+{
+"fam": "Marimba",
+"file": "F#4 Laut.wav",
+"dur": 0.41,
+"peak": 0.201,
+"stcorr": 0.057,
+"midi": 90.03,
+"conf": 0.176,
+"phrase": false
+},
+{
+"fam": "Marimba",
+"file": "F1 Laut.wav",
+"dur": 0.94,
+"peak": 0.358,
+"stcorr": 0.501,
+"midi": 52.98,
+"conf": 0.054,
+"phrase": false
+},
+{
+"fam": "Marimba",
+"file": "F4 Laut.wav",
+"dur": 0.49,
+"peak": 0.568,
+"stcorr": 0.123,
+"midi": 89.02,
+"conf": 0.037,
+"phrase": false
+},
+{
+"fam": "Marimba",
+"file": "G 1.wav",
+"dur": 0.87,
+"peak": 0.197,
+"stcorr": 1.0,
+"midi": 66.97,
+"conf": 0.104,
+"phrase": false
+},
+{
+"fam": "Marimba",
+"file": "G 3 Lang - Cm - 135.wav",
+"dur": 4.85,
+"peak": 0.114,
+"stcorr": 1.0,
+"midi": 79.04,
+"conf": 0.062,
+"phrase": false
+},
+{
+"fam": "Marimba",
+"file": "G# 3 Lang - C#m - 135.wav",
+"dur": 4.92,
+"peak": 0.089,
+"stcorr": 1.0,
+"midi": 80.02,
+"conf": 0.085,
+"phrase": false
+},
+{
+"fam": "Marimba",
+"file": "G#1 Laut.wav",
+"dur": 1.28,
+"peak": 0.227,
+"stcorr": -0.115,
+"midi": 55.98,
+"conf": 0.037,
+"phrase": false
+},
+{
+"fam": "Marimba",
+"file": "G1 Laut.wav",
+"dur": 1.11,
+"peak": 0.403,
+"stcorr": 0.328,
+"midi": 54.97,
+"conf": 0.045,
+"phrase": false
+},
+{
+"fam": "Marimba",
+"file": "G2 Laut.wav",
+"dur": 1.14,
+"peak": 0.409,
+"stcorr": 0.655,
+"midi": 67.01,
+"conf": 0.007,
+"phrase": false
+},
+{
+"fam": "Marimba",
+"file": "G3 Laut.wav",
+"dur": 0.94,
+"peak": 0.388,
+"stcorr": -0.77,
+"midi": 79.08,
+"conf": 0.024,
+"phrase": false
+},
+{
+"fam": "Marimba",
+"file": "G4 Laut.wav",
+"dur": 0.49,
+"peak": 0.536,
+"stcorr": -0.386,
+"midi": 91.04,
+"conf": 0.006,
+"phrase": false
+},
+{
+"fam": "Marimba",
+"file": "H 2.wav",
+"dur": 0.52,
+"peak": 0.255,
+"stcorr": 1.0,
+"midi": 82.91,
+"conf": 0.08,
+"phrase": false
+},
+{
+"fam": "Marimba",
+"file": "H 3.wav",
+"dur": 0.49,
+"peak": 0.108,
+"stcorr": 1.0,
+"midi": 95.11,
+"conf": 0.055,
+"phrase": false
+},
+{
+"fam": "Marimba",
+"file": "H 4.wav",
+"dur": 0.13,
+"peak": 0.436,
+"stcorr": 1.0,
+"midi": null,
+"conf": 1,
+"phrase": false
+},
+{
+"fam": "Marimba",
+"file": "H2 Laut.wav",
+"dur": 1.03,
+"peak": 0.609,
+"stcorr": 0.933,
+"midi": 71.02,
+"conf": 0.007,
+"phrase": false
+},
+{
+"fam": "Marimba",
+"file": "H3 Laut.wav",
+"dur": 0.54,
+"peak": 0.445,
+"stcorr": 0.081,
+"midi": 83.03,
+"conf": 0.027,
+"phrase": false
+},
+{
+"fam": "Music Box",
+"file": "140_C_MusicBox_3-4_SP_01.wav",
+"dur": 5.14,
+"peak": 0.944,
+"stcorr": 0.397,
+"midi": 69.6,
+"conf": 18.639,
+"phrase": true
+},
+{
+"fam": "Music Box",
+"file": "MusicBox2_hall_ch6_01.wav",
+"dur": 3.35,
+"peak": 0.218,
+"stcorr": 0.057,
+"midi": 93.14,
+"conf": 0.053,
+"phrase": false
+},
+{
+"fam": "Orgue",
+"file": "LS-HHI Organ Synth 1 (03) C4.wav",
+"dur": 0.86,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 48.0,
+"conf": 0.0,
+"phrase": false
+},
+{
+"fam": "Orgue",
+"file": "LS-HHI Organ Synth 2 (06) F#5.wav",
+"dur": 1.65,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 66.0,
+"conf": 0.0,
+"phrase": false
+},
+{
+"fam": "Orgue",
+"file": "LS-HHI Organ Synth 3 (01) C3.wav",
+"dur": 0.95,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 36.0,
+"conf": 0.0,
+"phrase": false
+},
+{
+"fam": "Orgue",
+"file": "LS-HHI Organ Synth 4 (06) E6.wav",
+"dur": 0.69,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 51.9,
+"conf": 0.157,
+"phrase": false
+},
+{
+"fam": "Orgue",
+"file": "LS-HHI Organ Synth 4 (09) A#7.wav",
+"dur": 0.74,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 42.0,
+"conf": 0.005,
+"phrase": false
+},
+{
+"fam": "Orgue",
+"file": "LS-HHI Organs 10 (09).wav",
+"dur": 4.96,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 72.04,
+"conf": 0.012,
+"phrase": false
+},
+{
+"fam": "Orgue",
+"file": "LS-HHI Organs 11 (02).wav",
+"dur": 3.01,
+"peak": 1.0,
+"stcorr": 0.778,
+"midi": 39.0,
+"conf": 0.001,
+"phrase": false
+},
+{
+"fam": "Orgue",
+"file": "LS-HHI Organs 11 (08).wav",
+"dur": 3.0,
+"peak": 1.0,
+"stcorr": 0.375,
+"midi": 57.0,
+"conf": 0.01,
+"phrase": false
+},
+{
+"fam": "Orgue",
+"file": "LS-HHI Organs 11 (16).wav",
+"dur": 3.0,
+"peak": 1.0,
+"stcorr": 0.04,
+"midi": 81.0,
+"conf": 0.005,
+"phrase": false
+},
+{
+"fam": "Orgue",
+"file": "LS-HHI Organs 12 (01).wav",
+"dur": 3.01,
+"peak": 1.0,
+"stcorr": 0.803,
+"midi": 36.01,
+"conf": 0.002,
+"phrase": false
+},
+{
+"fam": "Orgue",
+"file": "LS-HHI Organs 1B (07).wav",
+"dur": 4.0,
+"peak": 1.0,
+"stcorr": -0.284,
+"midi": 54.95,
+"conf": 0.068,
+"phrase": false
+},
+{
+"fam": "Orgue",
+"file": "LS-HHI Organs 1B (15).wav",
+"dur": 4.0,
+"peak": 1.0,
+"stcorr": 0.053,
+"midi": 73.99,
+"conf": 0.009,
+"phrase": false
+},
+{
+"fam": "Orgue",
+"file": "LS-HHI Organs 1B (18).wav",
+"dur": 4.0,
+"peak": 1.0,
+"stcorr": -0.424,
+"midi": 84.02,
+"conf": 0.012,
+"phrase": false
+},
+{
+"fam": "Orgue",
+"file": "LS-HHI Organs 2A (18).wav",
+"dur": 3.05,
+"peak": 1.0,
+"stcorr": 0.273,
+"midi": 74.98,
+"conf": 0.091,
+"phrase": false
+},
+{
+"fam": "Orgue",
+"file": "LS-HHI Organs 2A (20).wav",
+"dur": 3.05,
+"peak": 1.0,
+"stcorr": 0.277,
+"midi": 80.97,
+"conf": 0.073,
+"phrase": false
+},
+{
+"fam": "Orgue",
+"file": "LS-HHI Organs 2C (09).wav",
+"dur": 3.04,
+"peak": 1.0,
+"stcorr": 0.662,
+"midi": 48.04,
+"conf": 1.321,
+"phrase": false
+},
+{
+"fam": "Orgue",
+"file": "LS-HHI Organs 2D (09).wav",
+"dur": 3.04,
+"peak": 1.0,
+"stcorr": 0.594,
+"midi": 47.99,
+"conf": 0.042,
+"phrase": false
+},
+{
+"fam": "Orgue",
+"file": "LS-HHI Organs 2D (13).wav",
+"dur": 3.04,
+"peak": 1.0,
+"stcorr": 0.445,
+"midi": 59.98,
+"conf": 0.008,
+"phrase": false
+},
+{
+"fam": "Orgue",
+"file": "LS-HHI Organs 2F (04).wav",
+"dur": 3.03,
+"peak": 1.0,
+"stcorr": 0.62,
+"midi": 32.98,
+"conf": 0.026,
+"phrase": false
+},
+{
+"fam": "Orgue",
+"file": "LS-HHI Organs 2F (17).wav",
+"dur": 3.04,
+"peak": 1.0,
+"stcorr": 0.553,
+"midi": 91.03,
+"conf": 0.017,
+"phrase": false
+},
+{
+"fam": "Orgue",
+"file": "LS-HHI Organs 2G (05).wav",
+"dur": 3.05,
+"peak": 1.0,
+"stcorr": 0.722,
+"midi": 37.05,
+"conf": 0.132,
+"phrase": false
+},
+{
+"fam": "Orgue",
+"file": "LS-HHI Organs 2G (06).wav",
+"dur": 3.05,
+"peak": 1.0,
+"stcorr": 0.701,
+"midi": 40.08,
+"conf": 0.098,
+"phrase": false
+},
+{
+"fam": "Orgue",
+"file": "LS-HHI Organs 6B (04).wav",
+"dur": 1.55,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 42.0,
+"conf": 0.002,
+"phrase": false
+},
+{
+"fam": "Orgue",
+"file": "LS-HHI Organs 6C (05).wav",
+"dur": 1.53,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 35.98,
+"conf": 0.005,
+"phrase": false
+},
+{
+"fam": "Orgue",
+"file": "LS-HHI Organs 6C (07).wav",
+"dur": 0.89,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 48.04,
+"conf": 0.02,
+"phrase": false
+},
+{
+"fam": "Orgue",
+"file": "LS-HHI Organs 6D (03).wav",
+"dur": 0.75,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 35.97,
+"conf": 0.001,
+"phrase": false
+},
+{
+"fam": "Orgue",
+"file": "LS-HHI Organs 6D (04).wav",
+"dur": 0.89,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 41.98,
+"conf": 0.003,
+"phrase": false
+},
+{
+"fam": "Orgue",
+"file": "LS-HHI Organs B (08).wav",
+"dur": 3.04,
+"peak": 1.0,
+"stcorr": 0.548,
+"midi": 90.72,
+"conf": 30.722,
+"phrase": false
+},
+{
+"fam": "Orgue",
+"file": "LS-HHI Organs B (15).wav",
+"dur": 3.03,
+"peak": 1.0,
+"stcorr": 0.319,
+"midi": 87.02,
+"conf": 11.919,
+"phrase": false
+},
+{
+"fam": "Orgue",
+"file": "LS-HHI Wood Organ (16).wav",
+"dur": 1.02,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 92.18,
+"conf": 0.121,
+"phrase": false
+},
+{
+"fam": "Orgue",
+"file": "LS-HHI Wood Organ (17).wav",
+"dur": 1.08,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 92.98,
+"conf": 0.144,
+"phrase": false
+},
+{
+"fam": "Orgue",
+"file": "LS-HHI Wood Organ (20).wav",
+"dur": 1.11,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 78.08,
+"conf": 0.011,
+"phrase": false
+},
+{
+"fam": "Orgue",
+"file": "Mellorgan A Riff 01.wav",
+"dur": 1.33,
+"peak": 0.591,
+"stcorr": -0.356,
+"midi": 68.46,
+"conf": 20.757,
+"phrase": true
+},
+{
+"fam": "Orgue",
+"file": "Mellorgan B6.wav",
+"dur": 2.37,
+"peak": 0.313,
+"stcorr": -0.151,
+"midi": 95.07,
+"conf": 12.128,
+"phrase": false
+},
+{
+"fam": "Orgue",
+"file": "Mellorgan C4.wav",
+"dur": 2.45,
+"peak": 0.643,
+"stcorr": 0.177,
+"midi": 59.98,
+"conf": 0.138,
+"phrase": false
+},
+{
+"fam": "Orgue",
+"file": "Mellorgan D6.wav",
+"dur": 2.39,
+"peak": 0.426,
+"stcorr": 0.077,
+"midi": 86.04,
+"conf": 11.958,
+"phrase": false
+},
+{
+"fam": "Orgue",
+"file": "Mellorgan E2.wav",
+"dur": 2.46,
+"peak": 0.968,
+"stcorr": 0.763,
+"midi": 40.0,
+"conf": 0.126,
+"phrase": false
+},
+{
+"fam": "Orgue",
+"file": "OP - Raw - Spoon 2.wav",
+"dur": 0.2,
+"peak": 0.147,
+"stcorr": 1.0,
+"midi": 96.17,
+"conf": 0.004,
+"phrase": false
+},
+{
+"fam": "Orgue",
+"file": "db3_vl2_rr2.wav",
+"dur": 0.46,
+"peak": 0.173,
+"stcorr": 1.0,
+"midi": 61.39,
+"conf": 0.062,
+"phrase": false
+},
+{
+"fam": "Orgue",
+"file": "eb3_oscillator_tuned.wav",
+"dur": 4.93,
+"peak": 0.104,
+"stcorr": 1.0,
+"midi": 51.0,
+"conf": 0.003,
+"phrase": false
+},
+{
+"fam": "Orgue",
+"file": "gb3_dist.wav",
+"dur": 4.71,
+"peak": 0.089,
+"stcorr": 1.0,
+"midi": 54.0,
+"conf": 0.06,
+"phrase": false
+},
+{
+"fam": "Orgue",
+"file": "gb3_release_rr3_2.wav",
+"dur": 0.23,
+"peak": 0.101,
+"stcorr": 1.0,
+"midi": null,
+"conf": 1,
+"phrase": false
+},
+{
+"fam": "Orgue",
+"file": "organ tutti D5.wav",
+"dur": 4.91,
+"peak": 0.329,
+"stcorr": 0.024,
+"midi": 73.92,
+"conf": 0.075,
+"phrase": false
+},
+{
+"fam": "Orgue",
+"file": "release tutti C2.wav",
+"dur": 3.3,
+"peak": 0.339,
+"stcorr": 0.452,
+"midi": 35.98,
+"conf": 0.053,
+"phrase": false
+},
+{
+"fam": "Orgue",
+"file": "release tutti C4.wav",
+"dur": 2.3,
+"peak": 0.225,
+"stcorr": -0.259,
+"midi": 54.94,
+"conf": 7.074,
+"phrase": false
+},
+{
+"fam": "Piano",
+"file": "2485[kb]chill-piano-100-A13Dma9.wav.mp3",
+"dur": 9.55,
+"peak": 0.447,
+"stcorr": 1.0,
+"midi": 34.98,
+"conf": 7.328,
+"phrase": true
+},
+{
+"fam": "Piano",
+"file": "448611__tedagame__e6.wav",
+"dur": 2.71,
+"peak": 0.688,
+"stcorr": 1.0,
+"midi": 87.85,
+"conf": 0.027,
+"phrase": false
+},
+{
+"fam": "Piano",
+"file": "9 Woodwinds.mp3",
+"dur": 92.71,
+"peak": 0.54,
+"stcorr": 0.878,
+"midi": null,
+"conf": 1,
+"phrase": false
+},
+{
+"fam": "Piano",
+"file": "Ab6-97-127_Dehumanised.wav",
+"dur": 3.6,
+"peak": 0.294,
+"stcorr": 1.0,
+"midi": 80.16,
+"conf": 0.084,
+"phrase": false
+},
+{
+"fam": "Piano",
+"file": "Bb6-1-48_Dehumanised.wav",
+"dur": 5.85,
+"peak": 0.195,
+"stcorr": 1.0,
+"midi": 75.16,
+"conf": 31.101,
+"phrase": false
+},
+{
+"fam": "Piano",
+"file": "Bb7-49-96_Dehumanised.wav",
+"dur": 2.89,
+"peak": 0.157,
+"stcorr": 1.0,
+"midi": 93.43,
+"conf": 0.131,
+"phrase": false
+},
+{
+"fam": "Piano",
+"file": "C7-97-127_Dehumanised.wav",
+"dur": 2.59,
+"peak": 0.312,
+"stcorr": 1.0,
+"midi": 84.17,
+"conf": 0.034,
+"phrase": false
+},
+{
+"fam": "Piano",
+"file": "Cymatics - Baby Einstein Piano 21.wav",
+"dur": 0.3,
+"peak": 0.721,
+"stcorr": 0.971,
+"midi": 55.12,
+"conf": 0.327,
+"phrase": false
+},
+{
+"fam": "Piano",
+"file": "Cymatics - Baby Einstein Piano 8.wav",
+"dur": 2.14,
+"peak": 0.747,
+"stcorr": 0.94,
+"midi": 66.48,
+"conf": 0.556,
+"phrase": false
+},
+{
+"fam": "Piano",
+"file": "Cymatics - Baby Einstein Piano 9.wav",
+"dur": 0.66,
+"peak": 0.726,
+"stcorr": 0.963,
+"midi": 62.8,
+"conf": 9.337,
+"phrase": false
+},
+{
+"fam": "Piano",
+"file": "Diginoiz_-_MVP3_Track_5_One_Shot_Keys.wav",
+"dur": 1.87,
+"peak": 0.124,
+"stcorr": 0.393,
+"midi": 52.06,
+"conf": 0.343,
+"phrase": false
+},
+{
+"fam": "Piano",
+"file": "Keys_09.wav",
+"dur": 0.88,
+"peak": 0.284,
+"stcorr": 1.0,
+"midi": 35.7,
+"conf": 1.216,
+"phrase": false
+},
+{
+"fam": "Piano",
+"file": "LC_BC_Synth_C_GlitchPiano_02.wav",
+"dur": 1.6,
+"peak": 1.0,
+"stcorr": 0.623,
+"midi": 84.05,
+"conf": 0.027,
+"phrase": false
+},
+{
+"fam": "Piano",
+"file": "LC_GMBN_Synth_Piano_Am_02.wav",
+"dur": 1.33,
+"peak": 1.0,
+"stcorr": 0.072,
+"midi": 57.03,
+"conf": 12.054,
+"phrase": false
+},
+{
+"fam": "Piano",
+"file": "LS-HHI Piano Bright A (10).wav",
+"dur": 5.66,
+"peak": 1.0,
+"stcorr": 0.107,
+"midi": 51.1,
+"conf": 0.174,
+"phrase": false
+},
+{
+"fam": "Piano",
+"file": "LS-HHI Piano Bright B (20).wav",
+"dur": 3.96,
+"peak": 1.0,
+"stcorr": 0.815,
+"midi": 81.05,
+"conf": 0.024,
+"phrase": false
+},
+{
+"fam": "Piano",
+"file": "LS-HHI Piano Bright C (39).wav",
+"dur": 2.68,
+"peak": 1.0,
+"stcorr": 0.094,
+"midi": 92.11,
+"conf": 0.124,
+"phrase": false
+},
+{
+"fam": "Piano",
+"file": "LS-HHI Piano Bright C (41).wav",
+"dur": 2.39,
+"peak": 1.0,
+"stcorr": 0.596,
+"midi": 95.0,
+"conf": 0.027,
+"phrase": false
+},
+{
+"fam": "Piano",
+"file": "LS-HHI Piano Bright D (04).wav",
+"dur": 5.94,
+"peak": 1.0,
+"stcorr": 0.398,
+"midi": 33.05,
+"conf": 0.123,
+"phrase": false
+},
+{
+"fam": "Piano",
+"file": "LS-HHI Piano Bright D (29).wav",
+"dur": 1.03,
+"peak": 1.0,
+"stcorr": 0.406,
+"midi": 96.27,
+"conf": 0.085,
+"phrase": false
+},
+{
+"fam": "Piano",
+"file": "LS-HHI Piano Chords 1 (02).wav",
+"dur": 2.38,
+"peak": 1.0,
+"stcorr": 0.953,
+"midi": 33.03,
+"conf": 0.017,
+"phrase": true
+},
+{
+"fam": "Piano",
+"file": "LS-HHI Piano Chords 1 (19).wav",
+"dur": 3.11,
+"peak": 1.0,
+"stcorr": 0.913,
+"midi": 35.08,
+"conf": 0.09,
+"phrase": true
+},
+{
+"fam": "Piano",
+"file": "LS-HHI Piano Chords 1 (20).wav",
+"dur": 3.15,
+"peak": 1.0,
+"stcorr": 0.953,
+"midi": 42.02,
+"conf": 0.023,
+"phrase": true
+},
+{
+"fam": "Piano",
+"file": "LS-HHI Piano Chords 2 (15).wav",
+"dur": 3.97,
+"peak": 1.0,
+"stcorr": 0.963,
+"midi": 51.92,
+"conf": 0.207,
+"phrase": true
+},
+{
+"fam": "Piano",
+"file": "LS-HHI Piano Chorus (04).wav",
+"dur": 5.93,
+"peak": 1.0,
+"stcorr": 0.061,
+"midi": 32.93,
+"conf": 0.111,
+"phrase": true
+},
+{
+"fam": "Piano",
+"file": "LS-HHI Piano Dark (05).wav",
+"dur": 5.9,
+"peak": 1.0,
+"stcorr": 0.109,
+"midi": 35.98,
+"conf": 0.021,
+"phrase": false
+},
+{
+"fam": "Piano",
+"file": "LS-HHI Piano Dark (07).wav",
+"dur": 5.86,
+"peak": 1.0,
+"stcorr": 0.088,
+"midi": 42.09,
+"conf": 0.05,
+"phrase": false
+},
+{
+"fam": "Piano",
+"file": "LS-HHI Piano Dark (16).wav",
+"dur": 4.9,
+"peak": 1.0,
+"stcorr": 0.647,
+"midi": 69.04,
+"conf": 0.025,
+"phrase": false
+},
+{
+"fam": "Piano",
+"file": "LS-HHI Piano Dark (24).wav",
+"dur": 1.34,
+"peak": 1.0,
+"stcorr": -0.875,
+"midi": 93.35,
+"conf": 0.091,
+"phrase": false
+},
+{
+"fam": "Piano",
+"file": "LS-HHI Piano Dark (25).wav",
+"dur": 1.71,
+"peak": 1.0,
+"stcorr": -0.74,
+"midi": 96.18,
+"conf": 0.006,
+"phrase": false
+},
+{
+"fam": "Piano",
+"file": "Piano (3).wav",
+"dur": 1.21,
+"peak": 0.199,
+"stcorr": 1.0,
+"midi": 39.06,
+"conf": 0.174,
+"phrase": false
+},
+{
+"fam": "Piano",
+"file": "Piano - Lofi.wav",
+"dur": 1.51,
+"peak": 0.403,
+"stcorr": 0.848,
+"midi": 60.11,
+"conf": 0.135,
+"phrase": false
+},
+{
+"fam": "Piano",
+"file": "Piano - Vintage.wav",
+"dur": 1.28,
+"peak": 0.286,
+"stcorr": 0.92,
+"midi": 60.12,
+"conf": 0.024,
+"phrase": false
+},
+{
+"fam": "Piano",
+"file": "Piano 2.wav",
+"dur": 5.54,
+"peak": 0.09,
+"stcorr": -0.611,
+"midi": 60.1,
+"conf": 0.03,
+"phrase": false
+},
+{
+"fam": "Piano",
+"file": "Piano 4.wav",
+"dur": 3.69,
+"peak": 0.099,
+"stcorr": 1.0,
+"midi": 60.15,
+"conf": 0.125,
+"phrase": false
+},
+{
+"fam": "Piano",
+"file": "Sh_Bongo 030.wav",
+"dur": 0.22,
+"peak": 1.0,
+"stcorr": -0.118,
+"midi": 52.01,
+"conf": 17.659,
+"phrase": false
+},
+{
+"fam": "Piano",
+"file": "cheapdirtypiano.wav",
+"dur": 2.26,
+"peak": 0.831,
+"stcorr": 1.0,
+"midi": 82.0,
+"conf": 50.707,
+"phrase": false
+},
+{
+"fam": "Piano",
+"file": "chill-piano-90-Gm7C7alt.wav",
+"dur": 5.33,
+"peak": 1.0,
+"stcorr": 0.135,
+"midi": null,
+"conf": 1,
+"phrase": false
+},
+{
+"fam": "Piano",
+"file": "grand f a3.wav",
+"dur": 2.67,
+"peak": 0.99,
+"stcorr": 0.295,
+"midi": 45.03,
+"conf": 0.084,
+"phrase": false
+},
+{
+"fam": "Piano",
+"file": "grand p c4.wav",
+"dur": 2.07,
+"peak": 0.99,
+"stcorr": 0.416,
+"midi": 47.98,
+"conf": 0.093,
+"phrase": false
+},
+{
+"fam": "Piano",
+"file": "grand p g#2.wav",
+"dur": 2.38,
+"peak": 0.99,
+"stcorr": 0.305,
+"midi": 32.02,
+"conf": 0.118,
+"phrase": false
+},
+{
+"fam": "Piano",
+"file": "keys_07.wav",
+"dur": 0.85,
+"peak": 0.247,
+"stcorr": 1.0,
+"midi": 32.9,
+"conf": 0.234,
+"phrase": false
+},
+{
+"fam": "Piano",
+"file": "keys_14.wav",
+"dur": 1.12,
+"peak": 0.423,
+"stcorr": 1.0,
+"midi": 45.05,
+"conf": 13.076,
+"phrase": false
+},
+{
+"fam": "Piano",
+"file": "keys_34.wav",
+"dur": 0.32,
+"peak": 0.423,
+"stcorr": 1.0,
+"midi": 40.51,
+"conf": 0.152,
+"phrase": false
+},
+{
+"fam": "Piano",
+"file": "soft-hipass-echopiano.wav",
+"dur": 2.8,
+"peak": 0.288,
+"stcorr": 1.0,
+"midi": 39.52,
+"conf": 13.531,
+"phrase": false
+},
+{
+"fam": "Pluck",
+"file": "123 pluck atmospher rnb.mp3",
+"dur": 15.6,
+"peak": 0.975,
+"stcorr": 0.425,
+"midi": 33.69,
+"conf": 2.083,
+"phrase": true
+},
+{
+"fam": "Pluck",
+"file": "181[kb]114_chord-pluck-strum.wav.mp3",
+"dur": 2.1,
+"peak": 0.22,
+"stcorr": 1.0,
+"midi": 44.11,
+"conf": 11.938,
+"phrase": true
+},
+{
+"fam": "Pluck",
+"file": "Diginoiz_-_MVP3_Track_3_One_Shot_Plucks.wav",
+"dur": 3.15,
+"peak": 0.262,
+"stcorr": 0.631,
+"midi": 38.61,
+"conf": 0.293,
+"phrase": false
+},
+{
+"fam": "Pluck",
+"file": "FL_DHS_KIT01_Drop Pluck.wav",
+"dur": 0.24,
+"peak": 0.967,
+"stcorr": -0.185,
+"midi": 70.91,
+"conf": 0.191,
+"phrase": false
+},
+{
+"fam": "Pluck",
+"file": "F_SuperPluck_Synth.wav",
+"dur": 3.05,
+"peak": 0.791,
+"stcorr": 0.396,
+"midi": 64.95,
+"conf": 0.088,
+"phrase": false
+},
+{
+"fam": "Pluck",
+"file": "LC_CPTL_Synth_Em_Pluck.wav",
+"dur": 5.07,
+"peak": 1.0,
+"stcorr": -0.319,
+"midi": 63.86,
+"conf": 0.103,
+"phrase": false
+},
+{
+"fam": "Pluck",
+"file": "LS-HHI Acoustic Pluck (01).wav",
+"dur": 0.45,
+"peak": 1.0,
+"stcorr": 0.635,
+"midi": 47.95,
+"conf": 0.075,
+"phrase": false
+},
+{
+"fam": "Pluck",
+"file": "LS-HHI Acoustic Pluck (02).wav",
+"dur": 0.46,
+"peak": 1.0,
+"stcorr": 0.635,
+"midi": 51.0,
+"conf": 0.052,
+"phrase": false
+},
+{
+"fam": "Pluck",
+"file": "LS-HHI Acoustic Pluck (03).wav",
+"dur": 0.42,
+"peak": 1.0,
+"stcorr": 0.633,
+"midi": 53.95,
+"conf": 0.157,
+"phrase": false
+},
+{
+"fam": "Pluck",
+"file": "LS-HHI Acoustic Pluck (05).wav",
+"dur": 0.43,
+"peak": 1.0,
+"stcorr": 0.748,
+"midi": 48.06,
+"conf": 0.041,
+"phrase": false
+},
+{
+"fam": "Pluck",
+"file": "LS-HHI Acoustic Pluck (07).wav",
+"dur": 0.53,
+"peak": 1.0,
+"stcorr": 0.535,
+"midi": 53.97,
+"conf": 0.176,
+"phrase": false
+},
+{
+"fam": "Pluck",
+"file": "LS-HHI Acoustic Pluck (09).wav",
+"dur": 0.33,
+"peak": 1.0,
+"stcorr": 0.432,
+"midi": 60.06,
+"conf": 0.034,
+"phrase": false
+},
+{
+"fam": "Pluck",
+"file": "LS-HHI Acoustic Pluck (10).wav",
+"dur": 0.37,
+"peak": 1.0,
+"stcorr": 0.263,
+"midi": 63.02,
+"conf": 0.104,
+"phrase": false
+},
+{
+"fam": "Pluck",
+"file": "LS-HHI Acoustic Pluck (11).wav",
+"dur": 0.32,
+"peak": 1.0,
+"stcorr": 0.833,
+"midi": 65.95,
+"conf": 0.073,
+"phrase": false
+},
+{
+"fam": "Pluck",
+"file": "LS-HHI Acoustic Pluck (14).wav",
+"dur": 0.32,
+"peak": 1.0,
+"stcorr": -0.036,
+"midi": 75.13,
+"conf": 0.123,
+"phrase": false
+},
+{
+"fam": "Pluck",
+"file": "LS-HHI Acoustic Pluck (15).wav",
+"dur": 0.2,
+"peak": 1.0,
+"stcorr": -0.63,
+"midi": 77.99,
+"conf": 0.062,
+"phrase": false
+},
+{
+"fam": "Pluck",
+"file": "LS-HHI Acoustic Pluck (17).wav",
+"dur": 0.2,
+"peak": 1.0,
+"stcorr": 0.103,
+"midi": 83.93,
+"conf": 0.003,
+"phrase": false
+},
+{
+"fam": "Pluck",
+"file": "LS-HHI Acoustic Pluck (18).wav",
+"dur": 0.19,
+"peak": 1.0,
+"stcorr": 0.12,
+"midi": 86.92,
+"conf": 0.006,
+"phrase": false
+},
+{
+"fam": "Pluck",
+"file": "LS-HHI Acoustic Pluck (19).wav",
+"dur": 0.16,
+"peak": 1.0,
+"stcorr": 0.135,
+"midi": null,
+"conf": 1,
+"phrase": false
+},
+{
+"fam": "Pluck",
+"file": "LS-HHI Acoustic Pluck (20).wav",
+"dur": 0.14,
+"peak": 1.0,
+"stcorr": 0.152,
+"midi": null,
+"conf": 1,
+"phrase": false
+},
+{
+"fam": "Pluck",
+"file": "LS-HHI Acoustic Pluck (21).wav",
+"dur": 0.13,
+"peak": 1.0,
+"stcorr": 0.161,
+"midi": null,
+"conf": 1,
+"phrase": false
+},
+{
+"fam": "Pluck",
+"file": "LS-HHI Ethnic Chorus Pluck (04).wav",
+"dur": 3.45,
+"peak": 1.0,
+"stcorr": 0.87,
+"midi": 47.06,
+"conf": 0.052,
+"phrase": true
+},
+{
+"fam": "Pluck",
+"file": "LS-HHI Ethnic Chorus Pluck (05).wav",
+"dur": 3.8,
+"peak": 1.0,
+"stcorr": 0.924,
+"midi": 49.02,
+"conf": 0.025,
+"phrase": true
+},
+{
+"fam": "Pluck",
+"file": "LS-HHI Ethnic Chorus Pluck (06).wav",
+"dur": 3.62,
+"peak": 1.0,
+"stcorr": 0.7,
+"midi": 52.01,
+"conf": 0.017,
+"phrase": true
+},
+{
+"fam": "Pluck",
+"file": "LS-HHI Ethnic Chorus Pluck (07).wav",
+"dur": 3.17,
+"peak": 1.0,
+"stcorr": 0.791,
+"midi": 53.98,
+"conf": 0.07,
+"phrase": true
+},
+{
+"fam": "Pluck",
+"file": "LS-HHI Ethnic Chorus Pluck (08).wav",
+"dur": 4.17,
+"peak": 1.0,
+"stcorr": 0.623,
+"midi": 55.02,
+"conf": 0.027,
+"phrase": true
+},
+{
+"fam": "Pluck",
+"file": "LS-HHI Ethnic Chorus Pluck (09).wav",
+"dur": 3.23,
+"peak": 1.0,
+"stcorr": 0.493,
+"midi": 60.03,
+"conf": 0.018,
+"phrase": true
+},
+{
+"fam": "Pluck",
+"file": "LS-HHI Ethnic Chorus Pluck (11).wav",
+"dur": 2.83,
+"peak": 1.0,
+"stcorr": 0.427,
+"midi": 63.94,
+"conf": 0.016,
+"phrase": true
+},
+{
+"fam": "Pluck",
+"file": "LS-HHI Ethnic Chorus Pluck (12).wav",
+"dur": 2.06,
+"peak": 1.0,
+"stcorr": 0.735,
+"midi": 67.05,
+"conf": 0.045,
+"phrase": true
+},
+{
+"fam": "Pluck",
+"file": "LS-HHI Pluck 2 (01).wav",
+"dur": 3.88,
+"peak": 1.0,
+"stcorr": 1.0,
+"midi": 42.86,
+"conf": 0.038,
+"phrase": false
+},
+{
+"fam": "Pluck",
+"file": "LS-HHI Pluck 2 (02).wav",
+"dur": 3.58,
+"peak": 1.0,
+"stcorr": 1.0,
+"midi": 49.85,
+"conf": 0.009,
+"phrase": false
+},
+{
+"fam": "Pluck",
+"file": "LS-HHI Pluck 2 (03).wav",
+"dur": 4.03,
+"peak": 1.0,
+"stcorr": 1.0,
+"midi": 54.87,
+"conf": 0.029,
+"phrase": false
+},
+{
+"fam": "Pluck",
+"file": "LS-HHI Pluck 2 (04).wav",
+"dur": 3.67,
+"peak": 1.0,
+"stcorr": 1.0,
+"midi": 58.78,
+"conf": 0.054,
+"phrase": false
+},
+{
+"fam": "Pluck",
+"file": "LS-HHI Pluck 2 (05).wav",
+"dur": 3.45,
+"peak": 1.0,
+"stcorr": 1.0,
+"midi": 61.82,
+"conf": 0.026,
+"phrase": false
+},
+{
+"fam": "Pluck",
+"file": "LS-HHI Pluck 2 (06).wav",
+"dur": 3.47,
+"peak": 1.0,
+"stcorr": 1.0,
+"midi": 66.84,
+"conf": 12.066,
+"phrase": false
+},
+{
+"fam": "Pluck",
+"file": "LS-HHI Pluck 3A (01).wav",
+"dur": 4.13,
+"peak": 1.0,
+"stcorr": 1.0,
+"midi": 45.01,
+"conf": 0.032,
+"phrase": false
+},
+{
+"fam": "Pluck",
+"file": "LS-HHI Pluck 3A (02).wav",
+"dur": 3.9,
+"peak": 1.0,
+"stcorr": 1.0,
+"midi": 50.1,
+"conf": 0.025,
+"phrase": false
+},
+{
+"fam": "Pluck",
+"file": "LS-HHI Pluck 3A (03).wav",
+"dur": 3.5,
+"peak": 1.0,
+"stcorr": 1.0,
+"midi": 54.08,
+"conf": 0.013,
+"phrase": false
+},
+{
+"fam": "Pluck",
+"file": "LS-HHI Pluck 3A (05).wav",
+"dur": 3.78,
+"peak": 1.0,
+"stcorr": 1.0,
+"midi": 62.05,
+"conf": 0.027,
+"phrase": false
+},
+{
+"fam": "Pluck",
+"file": "LS-HHI Pluck 3A (07).wav",
+"dur": 3.83,
+"peak": 1.0,
+"stcorr": 1.0,
+"midi": 69.0,
+"conf": 0.009,
+"phrase": false
+},
+{
+"fam": "Pluck",
+"file": "LS-HHI Pluck 3A (08).wav",
+"dur": 3.62,
+"peak": 1.0,
+"stcorr": 1.0,
+"midi": 74.04,
+"conf": 0.021,
+"phrase": false
+},
+{
+"fam": "Pluck",
+"file": "Pluck - Kirby.wav",
+"dur": 1.5,
+"peak": 0.475,
+"stcorr": 0.427,
+"midi": 59.96,
+"conf": 0.031,
+"phrase": false
+},
+{
+"fam": "Pluck",
+"file": "Pluck - Mario.wav",
+"dur": 0.39,
+"peak": 0.501,
+"stcorr": 0.962,
+"midi": 48.13,
+"conf": 18.895,
+"phrase": false
+},
+{
+"fam": "Pluck",
+"file": "Pluck - Ratchet.wav",
+"dur": 2.32,
+"peak": 0.357,
+"stcorr": 0.69,
+"midi": 60.01,
+"conf": 0.045,
+"phrase": false
+},
+{
+"fam": "Pluck",
+"file": "Plucking Synth_JD.wav",
+"dur": 3.62,
+"peak": 0.143,
+"stcorr": -0.091,
+"midi": 71.03,
+"conf": 7.094,
+"phrase": false
+},
+{
+"fam": "Rhodes EPiano",
+"file": "1091[kb]152_mellow-jazzy-rhodes2.wav.mp3",
+"dur": 5.79,
+"peak": 0.519,
+"stcorr": 1.0,
+"midi": 43.81,
+"conf": 14.26,
+"phrase": true
+},
+{
+"fam": "Rhodes EPiano",
+"file": "1272[kb]130_electric-piano-Amin-Dor2.wav.mp3",
+"dur": 7.35,
+"peak": 0.467,
+"stcorr": 1.0,
+"midi": 45.98,
+"conf": 1.071,
+"phrase": true
+},
+{
+"fam": "Rhodes EPiano",
+"file": "818[kb]101_jazz-sevenths-epiano.wav.mp3",
+"dur": 4.74,
+"peak": 0.625,
+"stcorr": 1.0,
+"midi": 41.91,
+"conf": 3.882,
+"phrase": true
+},
+{
+"fam": "Rhodes EPiano",
+"file": "Cymatics - Fisher Price Piano 13.wav",
+"dur": 0.96,
+"peak": 0.915,
+"stcorr": 0.939,
+"midi": 44.58,
+"conf": 10.484,
+"phrase": false
+},
+{
+"fam": "Rhodes EPiano",
+"file": "Cymatics - Fisher Price Piano 15.wav",
+"dur": 0.47,
+"peak": 0.762,
+"stcorr": 0.954,
+"midi": null,
+"conf": 1,
+"phrase": false
+},
+{
+"fam": "Rhodes EPiano",
+"file": "Cymatics - Fisher Price Piano 8.wav",
+"dur": 1.0,
+"peak": 0.779,
+"stcorr": 0.937,
+"midi": 96.19,
+"conf": 47.254,
+"phrase": false
+},
+{
+"fam": "Rhodes EPiano",
+"file": "LS-HHI Electric Piano 1 (07) G5.wav",
+"dur": 3.3,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 79.0,
+"conf": 0.01,
+"phrase": false
+},
+{
+"fam": "Rhodes EPiano",
+"file": "LS-HHI Electric Piano 1 (10) C#7.wav",
+"dur": 2.86,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 97.07,
+"conf": 0.105,
+"phrase": false
+},
+{
+"fam": "Rhodes EPiano",
+"file": "LS-HHI Electric Piano 2 (10) F#5.wav",
+"dur": 3.42,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 78.09,
+"conf": 0.001,
+"phrase": false
+},
+{
+"fam": "Rhodes EPiano",
+"file": "LS-HHI Electric Piano 3A (13).wav",
+"dur": 1.6,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 84.1,
+"conf": 0.024,
+"phrase": false
+},
+{
+"fam": "Rhodes EPiano",
+"file": "LS-HHI Electric Piano 3B (02).wav",
+"dur": 5.99,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 39.0,
+"conf": 0.026,
+"phrase": false
+},
+{
+"fam": "Rhodes EPiano",
+"file": "LS-HHI Electric Piano 3B (04).wav",
+"dur": 5.98,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 47.97,
+"conf": 0.039,
+"phrase": false
+},
+{
+"fam": "Rhodes EPiano",
+"file": "LS-HHI Electric Piano 3B (05).wav",
+"dur": 5.99,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 52.01,
+"conf": 0.001,
+"phrase": false
+},
+{
+"fam": "Rhodes EPiano",
+"file": "LS-HHI Electric Piano 3B (08).wav",
+"dur": 5.97,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 60.0,
+"conf": 0.001,
+"phrase": false
+},
+{
+"fam": "Rhodes EPiano",
+"file": "LS-HHI Electric Piano 3B (11).wav",
+"dur": 5.94,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 67.01,
+"conf": 0.004,
+"phrase": false
+},
+{
+"fam": "Rhodes EPiano",
+"file": "LS-HHI Electric Piano 3B (15).wav",
+"dur": 5.37,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 77.98,
+"conf": 0.001,
+"phrase": false
+},
+{
+"fam": "Rhodes EPiano",
+"file": "LS-HHI Electric Piano 3B (21).wav",
+"dur": 2.13,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 96.01,
+"conf": 0.002,
+"phrase": false
+},
+{
+"fam": "Rhodes EPiano",
+"file": "LS-HHI Electric Piano 4A (06).wav",
+"dur": 5.98,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 48.04,
+"conf": 0.02,
+"phrase": false
+},
+{
+"fam": "Rhodes EPiano",
+"file": "LS-HHI Electric Piano 4A (07).wav",
+"dur": 5.97,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 50.02,
+"conf": 0.036,
+"phrase": false
+},
+{
+"fam": "Rhodes EPiano",
+"file": "LS-HHI Electric Piano 4A (08).wav",
+"dur": 5.98,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 55.02,
+"conf": 0.021,
+"phrase": false
+},
+{
+"fam": "Rhodes EPiano",
+"file": "LS-HHI Electric Piano 4A (17).wav",
+"dur": 4.84,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 79.0,
+"conf": 0.001,
+"phrase": false
+},
+{
+"fam": "Rhodes EPiano",
+"file": "LS-HHI Electric Piano 4A (21).wav",
+"dur": 3.95,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 88.02,
+"conf": 0.004,
+"phrase": false
+},
+{
+"fam": "Rhodes EPiano",
+"file": "LS-HHI Electric Piano 4A (22).wav",
+"dur": 2.93,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 91.0,
+"conf": 0.003,
+"phrase": false
+},
+{
+"fam": "Rhodes EPiano",
+"file": "LS-HHI Electric Piano 4B (01).wav",
+"dur": 5.92,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 29.5,
+"conf": 0.375,
+"phrase": false
+},
+{
+"fam": "Rhodes EPiano",
+"file": "LS-HHI Electric Piano 4B (03).wav",
+"dur": 5.99,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 35.97,
+"conf": 0.014,
+"phrase": false
+},
+{
+"fam": "Rhodes EPiano",
+"file": "LS-HHI Electric Piano 4B (18).wav",
+"dur": 3.96,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 74.0,
+"conf": 0.001,
+"phrase": false
+},
+{
+"fam": "Rhodes EPiano",
+"file": "LS-HHI Electric Piano 4B (19).wav",
+"dur": 5.5,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 76.01,
+"conf": 0.001,
+"phrase": false
+},
+{
+"fam": "Rhodes EPiano",
+"file": "LS-HHI Electric Piano 4B (20).wav",
+"dur": 3.25,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 78.98,
+"conf": 0.002,
+"phrase": false
+},
+{
+"fam": "Rhodes EPiano",
+"file": "LS-HHI Electric Piano 4C (09).wav",
+"dur": 3.18,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 73.0,
+"conf": 0.009,
+"phrase": false
+},
+{
+"fam": "Rhodes EPiano",
+"file": "LS-HHI Electric Piano 4C (15).wav",
+"dur": 2.32,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 89.02,
+"conf": 0.015,
+"phrase": false
+},
+{
+"fam": "Rhodes EPiano",
+"file": "LS-HHI Electric Piano 4C (16).wav",
+"dur": 1.83,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 92.05,
+"conf": 0.015,
+"phrase": false
+},
+{
+"fam": "Rhodes EPiano",
+"file": "LS-HHI Electric Piano 4D (07).wav",
+"dur": 2.21,
+"peak": 1.0,
+"stcorr": 1.0,
+"midi": 73.25,
+"conf": 0.01,
+"phrase": false
+},
+{
+"fam": "Rhodes EPiano",
+"file": "LS-HHI Electric Piano 4D (08).wav",
+"dur": 3.02,
+"peak": 1.0,
+"stcorr": 1.0,
+"midi": 75.23,
+"conf": 0.005,
+"phrase": false
+},
+{
+"fam": "Rhodes EPiano",
+"file": "LS-HHI Electric Piano 4D (09).wav",
+"dur": 2.15,
+"peak": 1.0,
+"stcorr": 0.997,
+"midi": 85.25,
+"conf": 0.004,
+"phrase": false
+},
+{
+"fam": "Rhodes EPiano",
+"file": "LS-HHI Electric Piano 5 (05).wav",
+"dur": 2.13,
+"peak": 1.0,
+"stcorr": 1.0,
+"midi": 65.05,
+"conf": 0.0,
+"phrase": false
+},
+{
+"fam": "Rhodes EPiano",
+"file": "LS-HHI Electric Piano 5 (06).wav",
+"dur": 2.13,
+"peak": 1.0,
+"stcorr": 1.0,
+"midi": 68.05,
+"conf": 0.0,
+"phrase": false
+},
+{
+"fam": "Rhodes EPiano",
+"file": "LS-HHI Electric Piano 5 (11).wav",
+"dur": 1.63,
+"peak": 1.0,
+"stcorr": 1.0,
+"midi": 83.05,
+"conf": 0.004,
+"phrase": false
+},
+{
+"fam": "Rhodes EPiano",
+"file": "LS-HHI Electric Piano 6 (04).wav",
+"dur": 3.84,
+"peak": 1.0,
+"stcorr": 1.0,
+"midi": 41.99,
+"conf": 0.001,
+"phrase": false
+},
+{
+"fam": "Rhodes EPiano",
+"file": "LS-HHI Electric Piano 6 (05).wav",
+"dur": 3.86,
+"peak": 1.0,
+"stcorr": 1.0,
+"midi": 47.99,
+"conf": 0.001,
+"phrase": false
+},
+{
+"fam": "Rhodes EPiano",
+"file": "LS-HHI Electric Piano 6 (07).wav",
+"dur": 4.31,
+"peak": 1.0,
+"stcorr": 1.0,
+"midi": 59.99,
+"conf": 0.001,
+"phrase": false
+},
+{
+"fam": "Rhodes EPiano",
+"file": "Suitcase Rhodes.mp3",
+"dur": 122.3,
+"peak": 1.038,
+"stcorr": 0.928,
+"midi": 33.94,
+"conf": 0.128,
+"phrase": false
+},
+{
+"fam": "Rhodes EPiano",
+"file": "christmas_rhodes.wav",
+"dur": 4.8,
+"peak": 0.999,
+"stcorr": -0.206,
+"midi": 73.87,
+"conf": 11.856,
+"phrase": false
+},
+{
+"fam": "Rhodes EPiano",
+"file": "epiano-two-chords.wav",
+"dur": 2.36,
+"peak": 0.96,
+"stcorr": 1.0,
+"midi": 39.18,
+"conf": 1.914,
+"phrase": true
+},
+{
+"fam": "Rhodes EPiano",
+"file": "epiano.wav",
+"dur": 2.34,
+"peak": 0.458,
+"stcorr": 0.836,
+"midi": 40.98,
+"conf": 4.128,
+"phrase": false
+},
+{
+"fam": "Rhodes EPiano",
+"file": "sf2_smpl.wav",
+"dur": 2.28,
+"peak": 0.698,
+"stcorr": 1.0,
+"midi": 77.37,
+"conf": 22.972,
+"phrase": false
+},
+{
+"fam": "Saxophone",
+"file": "1148[kb]alto-sax-melody1.aif.mp3",
+"dur": 6.66,
+"peak": 0.677,
+"stcorr": 1.0,
+"midi": 67.7,
+"conf": 12.081,
+"phrase": true
+},
+{
+"fam": "Saxophone",
+"file": "1218[kb]tenor-sax-ballady.aif.mp3",
+"dur": 5.96,
+"peak": 0.04,
+"stcorr": 1.0,
+"midi": 70.8,
+"conf": 1.509,
+"phrase": true
+},
+{
+"fam": "Saxophone",
+"file": "1279[kb]alto-sax-melody2.aif.mp3",
+"dur": 7.41,
+"peak": 0.691,
+"stcorr": 1.0,
+"midi": 62.49,
+"conf": 6.691,
+"phrase": true
+},
+{
+"fam": "Saxophone",
+"file": "201[kb]sax_goes_dowwwn.aif.mp3",
+"dur": 2.3,
+"peak": 0.675,
+"stcorr": 1.0,
+"midi": 51.12,
+"conf": 0.696,
+"phrase": true
+},
+{
+"fam": "Saxophone",
+"file": "495[kb]chico-on-sax-1.aif.mp3",
+"dur": 5.75,
+"peak": 0.839,
+"stcorr": 1.0,
+"midi": 67.7,
+"conf": 5.226,
+"phrase": true
+},
+{
+"fam": "Saxophone",
+"file": "62[kb]sax_blurt.aif.mp3",
+"dur": 0.73,
+"peak": 0.718,
+"stcorr": 1.0,
+"midi": 38.82,
+"conf": 12.023,
+"phrase": true
+},
+{
+"fam": "Saxophone",
+"file": "918[kb]090_breathy-jazz-sax-1.wav.mp3",
+"dur": 4.84,
+"peak": 0.584,
+"stcorr": 1.0,
+"midi": 50.05,
+"conf": 1.026,
+"phrase": true
+},
+{
+"fam": "Saxophone",
+"file": "LS-HHI Saxophone (01).wav",
+"dur": 5.37,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 35.97,
+"conf": 0.011,
+"phrase": false
+},
+{
+"fam": "Saxophone",
+"file": "LS-HHI Saxophone (03).wav",
+"dur": 5.79,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 43.98,
+"conf": 0.038,
+"phrase": false
+},
+{
+"fam": "Saxophone",
+"file": "LS-HHI Saxophone (04).wav",
+"dur": 5.71,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 45.92,
+"conf": 0.127,
+"phrase": false
+},
+{
+"fam": "Saxophone",
+"file": "LS-HHI Saxophone (14).wav",
+"dur": 5.9,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 84.78,
+"conf": 0.149,
+"phrase": false
+},
+{
+"fam": "Saxophone",
+"file": "LS-HHI Saxophone Solo (01).wav",
+"dur": 1.0,
+"peak": 0.699,
+"stcorr": 1.0,
+"midi": 68.28,
+"conf": 1.055,
+"phrase": false
+},
+{
+"fam": "Saxophone",
+"file": "LS-HHI Saxophone Solo (03).wav",
+"dur": 0.67,
+"peak": 0.699,
+"stcorr": 1.0,
+"midi": 68.92,
+"conf": 0.923,
+"phrase": false
+},
+{
+"fam": "Saxophone",
+"file": "LS-HHI Saxophone Solo (04).wav",
+"dur": 0.96,
+"peak": 0.699,
+"stcorr": 1.0,
+"midi": 62.86,
+"conf": 0.395,
+"phrase": false
+},
+{
+"fam": "Saxophone",
+"file": "LS-HHI Saxophone Solo (07).wav",
+"dur": 0.73,
+"peak": 0.699,
+"stcorr": 1.0,
+"midi": 68.83,
+"conf": 0.995,
+"phrase": false
+},
+{
+"fam": "Saxophone",
+"file": "LS-HHI Saxophone Solo (10).wav",
+"dur": 0.41,
+"peak": 0.699,
+"stcorr": 1.0,
+"midi": 66.97,
+"conf": 3.859,
+"phrase": false
+},
+{
+"fam": "Saxophone",
+"file": "LS-HHI Saxophone Solo (11).wav",
+"dur": 0.63,
+"peak": 0.699,
+"stcorr": 1.0,
+"midi": 67.07,
+"conf": 1.976,
+"phrase": false
+},
+{
+"fam": "Saxophone",
+"file": "LS-HHI Saxophone Solo (14).wav",
+"dur": 0.56,
+"peak": 0.699,
+"stcorr": 1.0,
+"midi": 72.72,
+"conf": 19.565,
+"phrase": false
+},
+{
+"fam": "Saxophone",
+"file": "LS-HHI Saxophone Solo (15).wav",
+"dur": 0.24,
+"peak": 0.699,
+"stcorr": 1.0,
+"midi": 71.68,
+"conf": 0.014,
+"phrase": false
+},
+{
+"fam": "Saxophone",
+"file": "LS-HHI Saxophone Solo (16).wav",
+"dur": 0.57,
+"peak": 0.699,
+"stcorr": 1.0,
+"midi": 73.93,
+"conf": 0.123,
+"phrase": false
+},
+{
+"fam": "Saxophone",
+"file": "LS-HHI Saxophone Solo (18).wav",
+"dur": 1.93,
+"peak": 0.699,
+"stcorr": 1.0,
+"midi": 71.8,
+"conf": 1.358,
+"phrase": false
+},
+{
+"fam": "Saxophone",
+"file": "LS-HHI Saxophone Solo (22).wav",
+"dur": 2.63,
+"peak": 0.699,
+"stcorr": 1.0,
+"midi": 61.86,
+"conf": 0.272,
+"phrase": false
+},
+{
+"fam": "Saxophone",
+"file": "LS-HHI Saxophone Solo (24).wav",
+"dur": 2.81,
+"peak": 0.699,
+"stcorr": 1.0,
+"midi": 69.04,
+"conf": 0.628,
+"phrase": false
+},
+{
+"fam": "Saxophone",
+"file": "LS-HHI Saxophone Solo (26).wav",
+"dur": 3.07,
+"peak": 0.699,
+"stcorr": 1.0,
+"midi": 67.03,
+"conf": 0.058,
+"phrase": false
+},
+{
+"fam": "Saxophone",
+"file": "LS-HHI Saxophone Solo (28).wav",
+"dur": 1.22,
+"peak": 0.699,
+"stcorr": 1.0,
+"midi": 56.96,
+"conf": 0.033,
+"phrase": false
+},
+{
+"fam": "Saxophone",
+"file": "LS-HHI Saxophone Solo (29).wav",
+"dur": 2.53,
+"peak": 0.699,
+"stcorr": 1.0,
+"midi": 56.05,
+"conf": 1.187,
+"phrase": false
+},
+{
+"fam": "Saxophone",
+"file": "LS-HHI Saxophone Solo (32).wav",
+"dur": 0.31,
+"peak": 0.699,
+"stcorr": 1.0,
+"midi": 71.94,
+"conf": 0.022,
+"phrase": false
+},
+{
+"fam": "Saxophone",
+"file": "LS-HHI Saxophone Solo (33).wav",
+"dur": 0.3,
+"peak": 0.699,
+"stcorr": 1.0,
+"midi": 79.53,
+"conf": 1.486,
+"phrase": false
+},
+{
+"fam": "Saxophone",
+"file": "LS-HHI Saxophone Solo (34).wav",
+"dur": 0.3,
+"peak": 0.699,
+"stcorr": 1.0,
+"midi": 79.93,
+"conf": 1.265,
+"phrase": false
+},
+{
+"fam": "Saxophone",
+"file": "LS-HHI Saxophone Solo (37).wav",
+"dur": 1.65,
+"peak": 0.699,
+"stcorr": 1.0,
+"midi": 79.1,
+"conf": 0.431,
+"phrase": false
+},
+{
+"fam": "Saxophone",
+"file": "LS-HHI Saxophone Solo (39).wav",
+"dur": 4.45,
+"peak": 0.699,
+"stcorr": 1.0,
+"midi": 68.94,
+"conf": 0.106,
+"phrase": false
+},
+{
+"fam": "Saxophone",
+"file": "LS-HHI Saxophone Solo (41).wav",
+"dur": 2.17,
+"peak": 0.699,
+"stcorr": 1.0,
+"midi": 68.96,
+"conf": 0.087,
+"phrase": false
+},
+{
+"fam": "Saxophone",
+"file": "LS-HHI Saxophone Solo (44).wav",
+"dur": 0.47,
+"peak": 0.699,
+"stcorr": 1.0,
+"midi": 88.16,
+"conf": 0.018,
+"phrase": false
+},
+{
+"fam": "Saxophone",
+"file": "LS-HHI Saxophone Solo (45).wav",
+"dur": 1.63,
+"peak": 0.699,
+"stcorr": 1.0,
+"midi": 73.23,
+"conf": 0.574,
+"phrase": false
+},
+{
+"fam": "Saxophone",
+"file": "LS-HHI Saxophone Solo (49).wav",
+"dur": 3.04,
+"peak": 0.699,
+"stcorr": 1.0,
+"midi": 59.99,
+"conf": 1.91,
+"phrase": false
+},
+{
+"fam": "Saxophone",
+"file": "LS-HHI Saxophone Solo (55).wav",
+"dur": 2.01,
+"peak": 0.699,
+"stcorr": 1.0,
+"midi": 66.93,
+"conf": 1.323,
+"phrase": false
+},
+{
+"fam": "Saxophone",
+"file": "Sax130mj01-Bb.wav",
+"dur": 2.92,
+"peak": 0.83,
+"stcorr": 0.841,
+"midi": 67.24,
+"conf": 2.352,
+"phrase": false
+},
+{
+"fam": "Saxophone",
+"file": "Sax130mj04-Bb.wav",
+"dur": 4.13,
+"peak": 0.724,
+"stcorr": 0.791,
+"midi": 62.31,
+"conf": 0.271,
+"phrase": false
+},
+{
+"fam": "Saxophone",
+"file": "alto_sax3.wav",
+"dur": 1.36,
+"peak": 0.316,
+"stcorr": 1.0,
+"midi": 75.39,
+"conf": 0.057,
+"phrase": false
+},
+{
+"fam": "Saxophone",
+"file": "alto_sax9.wav",
+"dur": 3.45,
+"peak": 0.355,
+"stcorr": 1.0,
+"midi": 53.85,
+"conf": 0.147,
+"phrase": false
+},
+{
+"fam": "Saxophone",
+"file": "alto_saxa.wav",
+"dur": 3.63,
+"peak": 0.424,
+"stcorr": 1.0,
+"midi": 63.14,
+"conf": 0.24,
+"phrase": false
+},
+{
+"fam": "Saxophone",
+"file": "saxon_84_pt2_jesus.wav",
+"dur": 1.43,
+"peak": 0.902,
+"stcorr": 0.956,
+"midi": 61.2,
+"conf": 0.513,
+"phrase": false
+},
+{
+"fam": "Saxophone",
+"file": "saxon_84_pt2_jesus_2.wav",
+"dur": 1.43,
+"peak": 0.902,
+"stcorr": 0.947,
+"midi": 61.2,
+"conf": 0.515,
+"phrase": false
+},
+{
+"fam": "Saxophone",
+"file": "saxy 1.2.wav",
+"dur": 3.61,
+"peak": 0.605,
+"stcorr": 0.986,
+"midi": 38.12,
+"conf": 16.006,
+"phrase": false
+},
+{
+"fam": "Saxophone",
+"file": "saxy 1.wav",
+"dur": 3.63,
+"peak": 0.728,
+"stcorr": 0.986,
+"midi": 54.22,
+"conf": 0.234,
+"phrase": false
+},
+{
+"fam": "Synth",
+"file": "1575[kb]105_eflat-synth-sevenths.wav.mp3",
+"dur": 9.14,
+"peak": 0.482,
+"stcorr": 1.0,
+"midi": null,
+"conf": 1,
+"phrase": true
+},
+{
+"fam": "Synth",
+"file": "782[kb]106_giant-80s-minneapolis-synth.wav.mp3",
+"dur": 4.52,
+"peak": 0.66,
+"stcorr": 1.0,
+"midi": null,
+"conf": 1,
+"phrase": true
+},
+{
+"fam": "Synth",
+"file": "Chord 5 Gremino Jungle Samplepack vol 2.wav",
+"dur": 4.05,
+"peak": 0.81,
+"stcorr": 0.282,
+"midi": null,
+"conf": 1,
+"phrase": true
+},
+{
+"fam": "Synth",
+"file": "Chord Echoes (1).wav",
+"dur": 1.54,
+"peak": 0.966,
+"stcorr": 0.582,
+"midi": 54.34,
+"conf": 0.223,
+"phrase": true
+},
+{
+"fam": "Synth",
+"file": "Chord Echoes (2).wav",
+"dur": 1.54,
+"peak": 0.966,
+"stcorr": 0.077,
+"midi": 52.25,
+"conf": 16.299,
+"phrase": true
+},
+{
+"fam": "Synth",
+"file": "Chord Echoes (5).wav",
+"dur": 1.55,
+"peak": 0.966,
+"stcorr": 0.396,
+"midi": 68.91,
+"conf": 32.951,
+"phrase": true
+},
+{
+"fam": "Synth",
+"file": "Chord Echoes (6).wav",
+"dur": 1.32,
+"peak": 0.964,
+"stcorr": 0.237,
+"midi": 57.17,
+"conf": 16.359,
+"phrase": true
+},
+{
+"fam": "Synth",
+"file": "Chords 4.wav",
+"dur": 0.55,
+"peak": 0.56,
+"stcorr": 0.236,
+"midi": null,
+"conf": 1,
+"phrase": true
+},
+{
+"fam": "Synth",
+"file": "Ep2 Worm f5.wav",
+"dur": 0.06,
+"peak": 0.634,
+"stcorr": 1.0,
+"midi": null,
+"conf": 1,
+"phrase": false
+},
+{
+"fam": "Synth",
+"file": "FEAR.wav",
+"dur": 4.63,
+"peak": 0.204,
+"stcorr": 0.97,
+"midi": 36.09,
+"conf": 0.231,
+"phrase": false
+},
+{
+"fam": "Synth",
+"file": "Favor 001 A#min7.wav",
+"dur": 2.94,
+"peak": 0.589,
+"stcorr": 0.057,
+"midi": 49.04,
+"conf": 29.171,
+"phrase": false
+},
+{
+"fam": "Synth",
+"file": "Fresh_Am_01.wav",
+"dur": 4.71,
+"peak": 0.729,
+"stcorr": 0.705,
+"midi": 33.05,
+"conf": 12.179,
+"phrase": false
+},
+{
+"fam": "Synth",
+"file": "Haze_Am_01.wav",
+"dur": 3.58,
+"peak": 0.712,
+"stcorr": 0.466,
+"midi": 36.37,
+"conf": 0.363,
+"phrase": false
+},
+{
+"fam": "Synth",
+"file": "Hustlin_A_01.wav",
+"dur": 1.49,
+"peak": 0.648,
+"stcorr": 0.885,
+"midi": 40.03,
+"conf": 7.079,
+"phrase": false
+},
+{
+"fam": "Synth",
+"file": "JJ_Synth_Shot_02_C#.wav",
+"dur": 0.89,
+"peak": 0.716,
+"stcorr": -0.63,
+"midi": 73.2,
+"conf": 0.284,
+"phrase": false
+},
+{
+"fam": "Synth",
+"file": "Jasmine_Amin7_01.wav",
+"dur": 3.81,
+"peak": 0.977,
+"stcorr": 1.0,
+"midi": 39.61,
+"conf": 1.858,
+"phrase": false
+},
+{
+"fam": "Synth",
+"file": "Just_Do_It_G_01.wav",
+"dur": 2.09,
+"peak": 0.83,
+"stcorr": -0.077,
+"midi": 43.07,
+"conf": 0.265,
+"phrase": false
+},
+{
+"fam": "Synth",
+"file": "LC_GMBN_Synth_Air_G_02.wav",
+"dur": 1.35,
+"peak": 1.0,
+"stcorr": 0.833,
+"midi": null,
+"conf": 1,
+"phrase": false
+},
+{
+"fam": "Synth",
+"file": "LC_GMBN_Synth_China_Dm_05.wav",
+"dur": 4.02,
+"peak": 1.0,
+"stcorr": 0.66,
+"midi": 85.82,
+"conf": 11.761,
+"phrase": false
+},
+{
+"fam": "Synth",
+"file": "LC_GMBN_Synth_Lead_E_02.wav",
+"dur": 1.71,
+"peak": 1.0,
+"stcorr": 1.0,
+"midi": 63.95,
+"conf": 0.018,
+"phrase": false
+},
+{
+"fam": "Synth",
+"file": "LC_GMBN_Synth_Province_G.wav",
+"dur": 3.07,
+"peak": 1.0,
+"stcorr": 0.232,
+"midi": 62.09,
+"conf": 9.997,
+"phrase": false
+},
+{
+"fam": "Synth",
+"file": "LC_GMBN_Synth_Saw_F_02.wav",
+"dur": 1.7,
+"peak": 1.0,
+"stcorr": 1.0,
+"midi": null,
+"conf": 1,
+"phrase": false
+},
+{
+"fam": "Synth",
+"file": "LC_GMBN_Synth_Smooth_B.wav",
+"dur": 1.41,
+"peak": 1.0,
+"stcorr": 0.963,
+"midi": 46.97,
+"conf": 0.274,
+"phrase": false
+},
+{
+"fam": "Synth",
+"file": "LS-HHI Analog Synth 19 (04) F#4.wav",
+"dur": 3.63,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 53.97,
+"conf": 0.263,
+"phrase": false
+},
+{
+"fam": "Synth",
+"file": "LS-HHI Analog Synth 20 (07) F#5.wav",
+"dur": 4.54,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 65.97,
+"conf": 0.301,
+"phrase": false
+},
+{
+"fam": "Synth",
+"file": "LS-HHI Analog Synth 5 (04) C4.wav",
+"dur": 4.4,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 48.09,
+"conf": 0.011,
+"phrase": false
+},
+{
+"fam": "Synth",
+"file": "LS-HHI Lead Synth 2 (07) F#4.wav",
+"dur": 2.38,
+"peak": 1.0,
+"stcorr": 1.0,
+"midi": 54.1,
+"conf": 0.033,
+"phrase": false
+},
+{
+"fam": "Synth",
+"file": "LS-HHI Saw Synth 2 (07) C6.wav",
+"dur": 3.93,
+"peak": 1.0,
+"stcorr": 1.0,
+"midi": 72.02,
+"conf": 0.007,
+"phrase": false
+},
+{
+"fam": "Synth",
+"file": "LS-HHI Square Saw Synth (05) C4.wav",
+"dur": 4.32,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 47.99,
+"conf": 0.004,
+"phrase": false
+},
+{
+"fam": "Synth",
+"file": "LS-HHI Square Synth 1 (05) C4.wav",
+"dur": 0.59,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 48.0,
+"conf": 0.0,
+"phrase": false
+},
+{
+"fam": "Synth",
+"file": "LS-HHI Square Synth 1 (07) C5.wav",
+"dur": 0.88,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 60.0,
+"conf": 0.004,
+"phrase": false
+},
+{
+"fam": "Synth",
+"file": "LS-HHI Square Synth 2 (07) C6.wav",
+"dur": 4.85,
+"peak": 1.0,
+"stcorr": 1.0,
+"midi": 72.02,
+"conf": 0.003,
+"phrase": false
+},
+{
+"fam": "Synth",
+"file": "LlW Synth 15.wav",
+"dur": 0.35,
+"peak": 0.729,
+"stcorr": 0.145,
+"midi": null,
+"conf": 1,
+"phrase": false
+},
+{
+"fam": "Synth",
+"file": "Milky Way [Medium] [Fmin9].wav",
+"dur": 3.42,
+"peak": 0.262,
+"stcorr": -0.008,
+"midi": 41.09,
+"conf": 0.431,
+"phrase": false
+},
+{
+"fam": "Synth",
+"file": "Perfume 002 Bm9.wav",
+"dur": 1.66,
+"peak": 0.367,
+"stcorr": 0.513,
+"midi": null,
+"conf": 1,
+"phrase": false
+},
+{
+"fam": "Synth",
+"file": "Pyrex Lead.wav",
+"dur": 3.73,
+"peak": 0.655,
+"stcorr": 0.99,
+"midi": 35.96,
+"conf": 12.171,
+"phrase": false
+},
+{
+"fam": "Synth",
+"file": "Skin_So_Soft_Gmin7_01.wav",
+"dur": 2.4,
+"peak": 0.975,
+"stcorr": 1.0,
+"midi": 34.06,
+"conf": 0.345,
+"phrase": false
+},
+{
+"fam": "Synth",
+"file": "Sound23 a#4.wav",
+"dur": 0.2,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 76.98,
+"conf": 0.003,
+"phrase": false
+},
+{
+"fam": "Synth",
+"file": "SynthTom01.wav",
+"dur": 0.53,
+"peak": 1.0,
+"stcorr": 0.983,
+"midi": 58.16,
+"conf": 1.966,
+"phrase": false
+},
+{
+"fam": "Synth",
+"file": "Synth_C_CryForHelp.wav",
+"dur": 2.64,
+"peak": 0.859,
+"stcorr": 0.293,
+"midi": 48.04,
+"conf": 0.361,
+"phrase": false
+},
+{
+"fam": "Synth",
+"file": "Train F#m [c# f# a].wav",
+"dur": 3.43,
+"peak": 0.539,
+"stcorr": 0.792,
+"midi": null,
+"conf": 1,
+"phrase": false
+},
+{
+"fam": "Synth",
+"file": "Twisted_Fm_01.wav",
+"dur": 2.4,
+"peak": 0.976,
+"stcorr": -0.103,
+"midi": 37.13,
+"conf": 5.221,
+"phrase": false
+},
+{
+"fam": "Synth",
+"file": "Voix lead 1_01-09.mp3",
+"dur": 2.4,
+"peak": 0.095,
+"stcorr": 1.0,
+"midi": 57.17,
+"conf": 0.341,
+"phrase": false
+},
+{
+"fam": "Synth",
+"file": "Wake_Up_G_01.wav",
+"dur": 4.76,
+"peak": 0.617,
+"stcorr": -0.064,
+"midi": 49.97,
+"conf": 12.07,
+"phrase": false
+},
+{
+"fam": "Synth",
+"file": "sean13 g#6.wav",
+"dur": 0.08,
+"peak": 0.316,
+"stcorr": 1.0,
+"midi": null,
+"conf": 1,
+"phrase": false
+},
+{
+"fam": "Trombone",
+"file": "DreChron TubaHit.wav",
+"dur": 0.92,
+"peak": 0.893,
+"stcorr": 0.505,
+"midi": 31.61,
+"conf": 0.34,
+"phrase": false
+},
+{
+"fam": "Trombone",
+"file": "Tromb130mj01-C.wav",
+"dur": 1.3,
+"peak": 0.996,
+"stcorr": 0.83,
+"midi": 63.52,
+"conf": 0.413,
+"phrase": false
+},
+{
+"fam": "Trombone",
+"file": "Tromb130mj01-G.wav",
+"dur": 3.69,
+"peak": 0.996,
+"stcorr": 0.815,
+"midi": 64.53,
+"conf": 0.681,
+"phrase": false
+},
+{
+"fam": "Trombone",
+"file": "Tromb130mj03-Bb.wav",
+"dur": 3.99,
+"peak": 0.996,
+"stcorr": 0.82,
+"midi": 55.34,
+"conf": 2.703,
+"phrase": false
+},
+{
+"fam": "Trombone",
+"file": "Tromb130mj03-F.wav",
+"dur": 2.47,
+"peak": 0.996,
+"stcorr": 0.839,
+"midi": 59.81,
+"conf": 0.064,
+"phrase": false
+},
+{
+"fam": "Trombone",
+"file": "Tromb130mj04-C.wav",
+"dur": 4.15,
+"peak": 0.996,
+"stcorr": 0.828,
+"midi": 59.95,
+"conf": 2.827,
+"phrase": false
+},
+{
+"fam": "Trombone",
+"file": "Tromb130mj04-G.wav",
+"dur": 4.74,
+"peak": 0.996,
+"stcorr": 0.832,
+"midi": 64.6,
+"conf": 0.44,
+"phrase": false
+},
+{
+"fam": "Trombone",
+"file": "sf2_smpl.wav",
+"dur": 0.26,
+"peak": 0.701,
+"stcorr": 1.0,
+"midi": 75.89,
+"conf": 2.609,
+"phrase": false
+},
+{
+"fam": "Trompette",
+"file": "462[kb]179_acid-trumpet-bebop-down.wav.mp3",
+"dur": 2.68,
+"peak": 0.525,
+"stcorr": 1.0,
+"midi": 70.32,
+"conf": 6.627,
+"phrase": true
+},
+{
+"fam": "Trompette",
+"file": "467[kb]177_acid-jazz-trumpet-line.wav.mp3",
+"dur": 2.7,
+"peak": 0.505,
+"stcorr": 1.0,
+"midi": 72.02,
+"conf": 0.048,
+"phrase": true
+},
+{
+"fam": "Trompette",
+"file": "498[kb]083_trumpetturnaround.aif.mp3",
+"dur": 2.89,
+"peak": 0.788,
+"stcorr": 1.0,
+"midi": null,
+"conf": 1,
+"phrase": true
+},
+{
+"fam": "Trompette",
+"file": "Pharrell Trumpet.wav",
+"dur": 2.61,
+"peak": 0.806,
+"stcorr": 0.953,
+"midi": 42.06,
+"conf": 0.268,
+"phrase": false
+},
+{
+"fam": "Trompette",
+"file": "Trompette.wav",
+"dur": 5.86,
+"peak": 0.388,
+"stcorr": 0.899,
+"midi": 38.38,
+"conf": 0.439,
+"phrase": false
+},
+{
+"fam": "Trompette",
+"file": "Trump130mj01-D.wav",
+"dur": 2.18,
+"peak": 0.745,
+"stcorr": 0.819,
+"midi": 69.02,
+"conf": 4.967,
+"phrase": false
+},
+{
+"fam": "Trompette",
+"file": "Trump130mj02-Bb.wav",
+"dur": 3.06,
+"peak": 0.72,
+"stcorr": 0.846,
+"midi": 73.95,
+"conf": 0.082,
+"phrase": false
+},
+{
+"fam": "Trompette",
+"file": "Trump130mj02-F.wav",
+"dur": 3.18,
+"peak": 0.716,
+"stcorr": 0.874,
+"midi": 64.14,
+"conf": 1.932,
+"phrase": false
+},
+{
+"fam": "Trompette",
+"file": "Trumpet (1).wav",
+"dur": 2.95,
+"peak": 0.954,
+"stcorr": 1.0,
+"midi": 73.5,
+"conf": 1.642,
+"phrase": false
+},
+{
+"fam": "Trompette",
+"file": "Trumpet (10).wav",
+"dur": 5.42,
+"peak": 0.975,
+"stcorr": 0.999,
+"midi": 69.16,
+"conf": 0.051,
+"phrase": false
+},
+{
+"fam": "Trompette",
+"file": "Trumpet (11).wav",
+"dur": 2.7,
+"peak": 0.895,
+"stcorr": 1.0,
+"midi": 72.01,
+"conf": 19.067,
+"phrase": false
+},
+{
+"fam": "Trompette",
+"file": "Trumpet (12).wav",
+"dur": 2.66,
+"peak": 0.891,
+"stcorr": 1.0,
+"midi": 70.32,
+"conf": 6.61,
+"phrase": false
+},
+{
+"fam": "Trompette",
+"file": "Trumpet (13).wav",
+"dur": 0.92,
+"peak": 0.929,
+"stcorr": 1.0,
+"midi": 56.55,
+"conf": 1.225,
+"phrase": false
+},
+{
+"fam": "Trompette",
+"file": "Trumpet (14).wav",
+"dur": 3.68,
+"peak": 0.954,
+"stcorr": 1.0,
+"midi": 75.09,
+"conf": 0.116,
+"phrase": false
+},
+{
+"fam": "Trompette",
+"file": "Trumpet (15).wav",
+"dur": 3.38,
+"peak": 0.951,
+"stcorr": 1.0,
+"midi": 65.05,
+"conf": 0.042,
+"phrase": false
+},
+{
+"fam": "Trompette",
+"file": "Trumpet (2).wav",
+"dur": 2.6,
+"peak": 0.924,
+"stcorr": 1.0,
+"midi": 75.23,
+"conf": 3.306,
+"phrase": false
+},
+{
+"fam": "Trompette",
+"file": "Trumpet (3).wav",
+"dur": 3.42,
+"peak": 0.98,
+"stcorr": 1.0,
+"midi": 69.91,
+"conf": 9.765,
+"phrase": false
+},
+{
+"fam": "Trompette",
+"file": "Trumpet (4).wav",
+"dur": 3.45,
+"peak": 0.98,
+"stcorr": 1.0,
+"midi": 71.75,
+"conf": 17.725,
+"phrase": false
+},
+{
+"fam": "Trompette",
+"file": "Trumpet (5).wav",
+"dur": 2.34,
+"peak": 0.742,
+"stcorr": 1.0,
+"midi": 72.59,
+"conf": 3.512,
+"phrase": false
+},
+{
+"fam": "Trompette",
+"file": "Trumpet (6).wav",
+"dur": 3.09,
+"peak": 0.743,
+"stcorr": 1.0,
+"midi": 70.18,
+"conf": 0.108,
+"phrase": false
+},
+{
+"fam": "Trompette",
+"file": "Trumpet (7).wav",
+"dur": 2.93,
+"peak": 0.955,
+"stcorr": 1.0,
+"midi": 70.24,
+"conf": 0.127,
+"phrase": false
+},
+{
+"fam": "Trompette",
+"file": "Trumpet (8).wav",
+"dur": 3.04,
+"peak": 0.956,
+"stcorr": 1.0,
+"midi": 69.27,
+"conf": 4.29,
+"phrase": false
+},
+{
+"fam": "Trompette",
+"file": "Trumpet (9).wav",
+"dur": 0.75,
+"peak": 0.738,
+"stcorr": 1.0,
+"midi": 72.11,
+"conf": 0.092,
+"phrase": false
+},
+{
+"fam": "Trompette",
+"file": "regea trumpet 2.wav",
+"dur": 3.1,
+"peak": 0.461,
+"stcorr": 1.0,
+"midi": 56.7,
+"conf": 2.897,
+"phrase": false
+},
+{
+"fam": "Trompette",
+"file": "sf2_smpl.wav",
+"dur": 3.22,
+"peak": 0.656,
+"stcorr": 1.0,
+"midi": 56.67,
+"conf": 2.83,
+"phrase": false
+},
+{
+"fam": "Trompette",
+"file": "sf2_smpl_1.wav",
+"dur": 5.75,
+"peak": 0.704,
+"stcorr": 1.0,
+"midi": 91.12,
+"conf": 0.036,
+"phrase": false
+},
+{
+"fam": "Trompette",
+"file": "trojan_trumpets2.wav",
+"dur": 1.59,
+"peak": 0.942,
+"stcorr": 1.0,
+"midi": 33.63,
+"conf": 27.948,
+"phrase": false
+},
+{
+"fam": "Trompette",
+"file": "trojan_trumpets22.wav",
+"dur": 1.5,
+"peak": 0.944,
+"stcorr": 1.0,
+"midi": 33.57,
+"conf": 0.306,
+"phrase": false
+},
+{
+"fam": "Vibraphone",
+"file": "2651[kb]125_oscillating-vibes-chords.aif.mp3",
+"dur": 15.36,
+"peak": 0.368,
+"stcorr": 1.0,
+"midi": 35.91,
+"conf": 4.04,
+"phrase": true
+},
+{
+"fam": "Vibraphone",
+"file": "2800[kb]090_tokyo-night-vibes.wav.mp3",
+"dur": 10.67,
+"peak": 0.251,
+"stcorr": 1.0,
+"midi": 32.92,
+"conf": 0.273,
+"phrase": true
+},
+{
+"fam": "Vibraphone",
+"file": "519[kb]080_keep-it-simple-vibes.wav.mp3",
+"dur": 3.01,
+"peak": 0.68,
+"stcorr": 1.0,
+"midi": 57.33,
+"conf": 0.181,
+"phrase": true
+},
+{
+"fam": "Vibraphone",
+"file": "Piano 1 Gremino Jungle Samplepack vol 2.wav",
+"dur": 3.15,
+"peak": 0.803,
+"stcorr": 0.158,
+"midi": null,
+"conf": 1,
+"phrase": false
+},
+{
+"fam": "Vibraphone",
+"file": "Piano 3 Gremino Jungle Samplepack vol 2.wav",
+"dur": 5.22,
+"peak": 0.767,
+"stcorr": 0.687,
+"midi": 36.05,
+"conf": 24.201,
+"phrase": false
+},
+{
+"fam": "Vibraphone",
+"file": "Piano 4 Gremino Jungle Samplepack vol 2.wav",
+"dur": 4.87,
+"peak": 0.68,
+"stcorr": 0.25,
+"midi": 45.08,
+"conf": 7.055,
+"phrase": false
+},
+{
+"fam": "Vibraphone",
+"file": "VIBRAPHONE.wav",
+"dur": 4.24,
+"peak": 0.772,
+"stcorr": 0.748,
+"midi": 72.08,
+"conf": 0.038,
+"phrase": false
+},
+{
+"fam": "Vibraphone",
+"file": "Vibes 2 Gremino Jungle Samplepack vol 2.wav",
+"dur": 4.9,
+"peak": 0.52,
+"stcorr": 0.727,
+"midi": 44.48,
+"conf": 1.24,
+"phrase": false
+},
+{
+"fam": "Xylophone",
+"file": "A (10).wav",
+"dur": 0.58,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 74.05,
+"conf": 0.023,
+"phrase": false
+},
+{
+"fam": "Xylophone",
+"file": "A (11).wav",
+"dur": 0.66,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 75.07,
+"conf": 0.006,
+"phrase": false
+},
+{
+"fam": "Xylophone",
+"file": "A (13).wav",
+"dur": 0.4,
+"peak": 0.689,
+"stcorr": 1.0,
+"midi": 77.1,
+"conf": 0.029,
+"phrase": false
+},
+{
+"fam": "Xylophone",
+"file": "A (16).wav",
+"dur": 0.38,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 80.05,
+"conf": 0.008,
+"phrase": false
+},
+{
+"fam": "Xylophone",
+"file": "A (19).wav",
+"dur": 0.31,
+"peak": 0.536,
+"stcorr": 1.0,
+"midi": 83.06,
+"conf": 0.007,
+"phrase": false
+},
+{
+"fam": "Xylophone",
+"file": "A (23).wav",
+"dur": 0.31,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 87.07,
+"conf": 0.003,
+"phrase": false
+},
+{
+"fam": "Xylophone",
+"file": "A (26).wav",
+"dur": 0.29,
+"peak": 0.635,
+"stcorr": 1.0,
+"midi": 90.06,
+"conf": 0.01,
+"phrase": false
+},
+{
+"fam": "Xylophone",
+"file": "A (33).wav",
+"dur": 0.25,
+"peak": 0.581,
+"stcorr": 1.0,
+"midi": 97.05,
+"conf": 0.077,
+"phrase": false
+},
+{
+"fam": "Xylophone",
+"file": "A (34).wav",
+"dur": 0.26,
+"peak": 0.551,
+"stcorr": 1.0,
+"midi": 86.09,
+"conf": 0.032,
+"phrase": false
+},
+{
+"fam": "Xylophone",
+"file": "A (40).wav",
+"dur": 0.26,
+"peak": 0.37,
+"stcorr": 1.0,
+"midi": 92.16,
+"conf": 0.05,
+"phrase": false
+},
+{
+"fam": "Xylophone",
+"file": "A (5).wav",
+"dur": 0.73,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 69.07,
+"conf": 0.071,
+"phrase": false
+},
+{
+"fam": "Xylophone",
+"file": "B (11).wav",
+"dur": 0.69,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 75.07,
+"conf": 0.007,
+"phrase": false
+},
+{
+"fam": "Xylophone",
+"file": "B (15).wav",
+"dur": 0.38,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 79.08,
+"conf": 0.012,
+"phrase": false
+},
+{
+"fam": "Xylophone",
+"file": "B (19).wav",
+"dur": 0.31,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 83.02,
+"conf": 0.014,
+"phrase": false
+},
+{
+"fam": "Xylophone",
+"file": "B (26).wav",
+"dur": 0.29,
+"peak": 0.469,
+"stcorr": 1.0,
+"midi": 90.07,
+"conf": 0.005,
+"phrase": false
+},
+{
+"fam": "Xylophone",
+"file": "B (3).wav",
+"dur": 0.9,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 67.08,
+"conf": 0.044,
+"phrase": false
+},
+{
+"fam": "Xylophone",
+"file": "B (41).wav",
+"dur": 0.26,
+"peak": 0.285,
+"stcorr": 1.0,
+"midi": 93.16,
+"conf": 0.034,
+"phrase": false
+},
+{
+"fam": "Xylophone",
+"file": "B (5).wav",
+"dur": 0.71,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 69.04,
+"conf": 0.106,
+"phrase": false
+},
+{
+"fam": "Xylophone",
+"file": "B (8).wav",
+"dur": 0.53,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 72.03,
+"conf": 0.114,
+"phrase": false
+},
+{
+"fam": "Xylophone",
+"file": "C (19).wav",
+"dur": 0.31,
+"peak": 0.693,
+"stcorr": 1.0,
+"midi": 83.03,
+"conf": 0.014,
+"phrase": false
+},
+{
+"fam": "Xylophone",
+"file": "C (2).wav",
+"dur": 0.74,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 66.07,
+"conf": 0.016,
+"phrase": false
+},
+{
+"fam": "Xylophone",
+"file": "C (34).wav",
+"dur": 0.27,
+"peak": 0.495,
+"stcorr": 1.0,
+"midi": 86.09,
+"conf": 0.03,
+"phrase": false
+},
+{
+"fam": "Xylophone",
+"file": "C (35).wav",
+"dur": 0.24,
+"peak": 0.433,
+"stcorr": 1.0,
+"midi": 86.99,
+"conf": 0.066,
+"phrase": false
+},
+{
+"fam": "Xylophone",
+"file": "C (39).wav",
+"dur": 0.26,
+"peak": 0.369,
+"stcorr": 1.0,
+"midi": 91.11,
+"conf": 0.045,
+"phrase": false
+},
+{
+"fam": "Xylophone",
+"file": "C (40).wav",
+"dur": 0.26,
+"peak": 0.446,
+"stcorr": 1.0,
+"midi": 92.17,
+"conf": 0.049,
+"phrase": false
+},
+{
+"fam": "Xylophone",
+"file": "C (42).wav",
+"dur": 0.24,
+"peak": 0.389,
+"stcorr": 1.0,
+"midi": 94.2,
+"conf": 0.095,
+"phrase": false
+},
+{
+"fam": "Xylophone",
+"file": "Cymatics - Toy Xylophone 3.wav",
+"dur": 1.3,
+"peak": 1.0,
+"stcorr": 0.791,
+"midi": 92.26,
+"conf": 0.061,
+"phrase": false
+},
+{
+"fam": "Xylophone",
+"file": "D (13).wav",
+"dur": 0.43,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 77.11,
+"conf": 0.009,
+"phrase": false
+},
+{
+"fam": "Xylophone",
+"file": "D (19).wav",
+"dur": 0.3,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 83.02,
+"conf": 0.014,
+"phrase": false
+},
+{
+"fam": "Xylophone",
+"file": "D (2).wav",
+"dur": 0.72,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 66.07,
+"conf": 0.025,
+"phrase": false
+},
+{
+"fam": "Xylophone",
+"file": "D (21).wav",
+"dur": 0.29,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 85.13,
+"conf": 0.047,
+"phrase": false
+},
+{
+"fam": "Xylophone",
+"file": "D (25).wav",
+"dur": 0.29,
+"peak": 0.506,
+"stcorr": 1.0,
+"midi": 89.07,
+"conf": 0.008,
+"phrase": false
+},
+{
+"fam": "Xylophone",
+"file": "D (27).wav",
+"dur": 0.25,
+"peak": 0.592,
+"stcorr": 1.0,
+"midi": 91.02,
+"conf": 0.027,
+"phrase": false
+},
+{
+"fam": "Xylophone",
+"file": "D (31).wav",
+"dur": 0.28,
+"peak": 0.469,
+"stcorr": 1.0,
+"midi": 95.09,
+"conf": 0.021,
+"phrase": false
+},
+{
+"fam": "Xylophone",
+"file": "D (40).wav",
+"dur": 0.26,
+"peak": 0.42,
+"stcorr": 1.0,
+"midi": 92.15,
+"conf": 0.048,
+"phrase": false
+},
+{
+"fam": "Xylophone",
+"file": "D (42).wav",
+"dur": 0.24,
+"peak": 0.433,
+"stcorr": 1.0,
+"midi": 94.2,
+"conf": 0.11,
+"phrase": false
+},
+{
+"fam": "Xylophone",
+"file": "D (6).wav",
+"dur": 0.52,
+"peak": 0.629,
+"stcorr": 1.0,
+"midi": 70.05,
+"conf": 0.019,
+"phrase": false
+},
+{
+"fam": "Xylophone",
+"file": "E (1).wav",
+"dur": 0.53,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 65.1,
+"conf": 0.02,
+"phrase": false
+},
+{
+"fam": "Xylophone",
+"file": "E (15).wav",
+"dur": 0.39,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 79.07,
+"conf": 0.044,
+"phrase": false
+},
+{
+"fam": "Xylophone",
+"file": "E (26).wav",
+"dur": 0.29,
+"peak": 0.403,
+"stcorr": 1.0,
+"midi": 90.06,
+"conf": 0.007,
+"phrase": false
+},
+{
+"fam": "Xylophone",
+"file": "E (30).wav",
+"dur": 0.27,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 93.98,
+"conf": 0.016,
+"phrase": false
+},
+{
+"fam": "Xylophone",
+"file": "E (34).wav",
+"dur": 0.27,
+"peak": 0.584,
+"stcorr": 1.0,
+"midi": 86.09,
+"conf": 0.03,
+"phrase": false
+},
+{
+"fam": "Xylophone",
+"file": "E (42).wav",
+"dur": 0.24,
+"peak": 0.376,
+"stcorr": 1.0,
+"midi": 94.17,
+"conf": 0.107,
+"phrase": false
+},
+{
+"fam": "Xylophone",
+"file": "E (43).wav",
+"dur": 0.33,
+"peak": 0.21,
+"stcorr": 1.0,
+"midi": 95.19,
+"conf": 0.056,
+"phrase": false
+},
+{
+"fam": "Xylophone",
+"file": "E (5).wav",
+"dur": 0.7,
+"peak": 0.707,
+"stcorr": 1.0,
+"midi": 69.07,
+"conf": 0.06,
+"phrase": false
+}
+]

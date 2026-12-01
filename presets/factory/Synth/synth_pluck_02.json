@@ -1,0 +1,23 @@
+{
+  "name": "Synth - Pluck 02",
+  "category": "Synth",
+  "group": "Plucks",
+  "tags": [
+    "pluck",
+    "pluck",
+    "sample"
+  ],
+  "sound": {
+    "source": "file:OS/pluck/pluck_kirby_1_C4.ogg",
+    "rootNote": 60,
+    "tune": -4.0,
+    "transpose": 0
+  },
+  "params": {
+    "amp.attack": 0.5,
+    "amp.decay": 4000,
+    "amp.sustain": 1.0,
+    "amp.release": 250,
+    "voice.mode": "poly"
+  }
+}

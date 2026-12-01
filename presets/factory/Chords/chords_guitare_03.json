@@ -1,0 +1,23 @@
+{
+  "name": "Chords - Guitare 03",
+  "category": "Chords",
+  "group": "Guitares",
+  "tags": [
+    "guitare",
+    "guitare",
+    "sample"
+  ],
+  "sound": {
+    "source": "file:OS/guitare/ls_hhi_ac_guitar_1_Ds3.ogg",
+    "rootNote": 51,
+    "tune": 1.0,
+    "transpose": 0
+  },
+  "params": {
+    "amp.attack": 0.5,
+    "amp.decay": 4000,
+    "amp.sustain": 1.0,
+    "amp.release": 250,
+    "voice.mode": "poly"
+  }
+}

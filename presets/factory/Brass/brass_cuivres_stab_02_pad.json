@@ -1,0 +1,30 @@
+{
+  "name": "Brass - Cuivres Stab 02 Pad",
+  "category": "Brass",
+  "group": "One-shots",
+  "tags": [
+    "cuivres",
+    "cuivres brass",
+    "sample",
+    "pad",
+    "synthé à base d'échantillons"
+  ],
+  "sound": {
+    "source": "file:OS/cuivres_brass/stab_gremino_jungle_samplepack_vol_1_Fs2.ogg",
+    "rootNote": 42,
+    "tune": 1.0,
+    "transpose": 0
+  },
+  "params": {
+    "amp.attack": 450,
+    "amp.decay": 400,
+    "amp.sustain": 1.0,
+    "amp.release": 1800,
+    "voice.mode": "poly",
+    "reverb.mix": 0.4,
+    "filter": 4200,
+    "reverb.size": 0.8,
+    "chorus.on": true,
+    "chorus.mix": 0.3
+  }
+}

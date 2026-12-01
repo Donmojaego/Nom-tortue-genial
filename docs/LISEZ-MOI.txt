@@ -20,3 +20,9 @@ Clavier de l'ordinateur (dans la fenêtre du plugin) :
 Le plugin fonctionne sans Internet et sans compte.
 Version 0.1 : les sons d'usine sont synthétisés (808, sub, synthés, drums, FX)
 et les pianos électriques sont provisoires, en attendant les vrais enregistrements.
+
+NOUVEAU EN 0.5.0
+- 344 presets à base d'échantillons (one-shots et soundfonts), compressés en Ogg : ~23 Mo sur le disque.
+  Seul le preset chargé occupe la mémoire vive.
+- Niveau de sortie baissé de 2 dB ; le potard Volume monte toujours jusqu'à +6 dB.
+- Paramètres : bloc « Licence » (activation Room Labs prévue dans une prochaine version, rien à faire aujourd'hui).

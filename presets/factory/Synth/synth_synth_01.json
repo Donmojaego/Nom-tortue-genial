@@ -1,0 +1,23 @@
+{
+  "name": "Synth - Synth 01",
+  "category": "Synth",
+  "group": "One-shots",
+  "tags": [
+    "synth",
+    "synth",
+    "sample"
+  ],
+  "sound": {
+    "source": "file:OS/synth/fear_1_C2.ogg",
+    "rootNote": 36,
+    "tune": 9.0,
+    "transpose": 0
+  },
+  "params": {
+    "amp.attack": 1,
+    "amp.decay": 4000,
+    "amp.sustain": 1.0,
+    "amp.release": 500,
+    "voice.mode": "poly"
+  }
+}

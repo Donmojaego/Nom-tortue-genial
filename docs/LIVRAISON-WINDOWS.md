@@ -94,3 +94,7 @@ iscc /DAppVersion={{VERSION}} "/DBuildDir=..\..\build\TortueGenial_artefacts\Rel
 ```
 
 Les mêmes étapes tournent automatiquement sur GitHub à chaque envoi (`.github/workflows/build.yml`).
+
+
+## Échantillons (v0.5.0)
+Le dossier `Samples` (Ogg Vorbis) doit rester à côté de `TortueGenial.vst3` / `TortueGenial.exe` dans cette version portable. Avec l'installeur, il est copié dans `C:\Program Files\TortueGenial\Samples`. Le zip « VST3 seul » ne contient pas les échantillons : utiliser l'installeur.

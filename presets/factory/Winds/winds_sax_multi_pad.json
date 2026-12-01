@@ -1,0 +1,60 @@
+{
+  "name": "Winds - Sax Multi Pad",
+  "category": "Winds",
+  "group": "Bois à anche",
+  "tags": [
+    "sax",
+    "saxophone",
+    "sample",
+    "multi",
+    "pad",
+    "synthé à base d'échantillons"
+  ],
+  "sound": {
+    "source": "multi",
+    "rootNote": -1,
+    "transpose": 0,
+    "zones": [
+      {
+        "file": "OS/saxophone_ls_hhi_saxophone/C2.ogg",
+        "root": 36,
+        "tune": -3.0,
+        "lo": 24,
+        "hi": 40
+      },
+      {
+        "file": "OS/saxophone_ls_hhi_saxophone/Gs2.ogg",
+        "root": 44,
+        "tune": -2.0,
+        "lo": 41,
+        "hi": 45
+      },
+      {
+        "file": "OS/saxophone_ls_hhi_saxophone/As2.ogg",
+        "root": 46,
+        "tune": -8.0,
+        "lo": 46,
+        "hi": 65
+      },
+      {
+        "file": "OS/saxophone_ls_hhi_saxophone/Cs6.ogg",
+        "root": 85,
+        "tune": -22.0,
+        "lo": 66,
+        "hi": 97
+      }
+    ]
+  },
+  "params": {
+    "amp.attack": 450,
+    "amp.decay": 400,
+    "amp.sustain": 1.0,
+    "amp.release": 1800,
+    "voice.mode": "poly",
+    "reverb.mix": 0.4,
+    "filter": 4200,
+    "reverb.size": 0.8,
+    "chorus.on": true,
+    "chorus.mix": 0.3
+  }
+}

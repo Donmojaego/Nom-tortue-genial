@@ -1,0 +1,94 @@
+{
+  "name": "Synth - Pluck Multi Echo",
+  "category": "Synth",
+  "group": "Plucks",
+  "tags": [
+    "pluck",
+    "pluck",
+    "sample",
+    "multi",
+    "echo",
+    "synthé à base d'échantillons"
+  ],
+  "sound": {
+    "source": "multi",
+    "rootNote": -1,
+    "transpose": 0,
+    "zones": [
+      {
+        "file": "OS/pluck_ls_hhi_pluck/G2.ogg",
+        "root": 43,
+        "tune": -14.0,
+        "lo": 31,
+        "hi": 44
+      },
+      {
+        "file": "OS/pluck_ls_hhi_pluck/A2.ogg",
+        "root": 45,
+        "tune": 1.0,
+        "lo": 45,
+        "hi": 47
+      },
+      {
+        "file": "OS/pluck_ls_hhi_pluck/D3.ogg",
+        "root": 50,
+        "tune": -15.0,
+        "lo": 48,
+        "hi": 52
+      },
+      {
+        "file": "OS/pluck_ls_hhi_pluck/Fs3.ogg",
+        "root": 54,
+        "tune": 8.0,
+        "lo": 53,
+        "hi": 54
+      },
+      {
+        "file": "OS/pluck_ls_hhi_pluck/G3.ogg",
+        "root": 55,
+        "tune": -13.0,
+        "lo": 55,
+        "hi": 57
+      },
+      {
+        "file": "OS/pluck_ls_hhi_pluck/B3.ogg",
+        "root": 59,
+        "tune": -22.0,
+        "lo": 58,
+        "hi": 60
+      },
+      {
+        "file": "OS/pluck_ls_hhi_pluck/D4.ogg",
+        "root": 62,
+        "tune": -18.0,
+        "lo": 61,
+        "hi": 65
+      },
+      {
+        "file": "OS/pluck_ls_hhi_pluck/A4.ogg",
+        "root": 69,
+        "tune": 0.0,
+        "lo": 66,
+        "hi": 71
+      },
+      {
+        "file": "OS/pluck_ls_hhi_pluck/D5.ogg",
+        "root": 74,
+        "tune": 4.0,
+        "lo": 72,
+        "hi": 86
+      }
+    ]
+  },
+  "params": {
+    "amp.attack": 0.5,
+    "amp.decay": 4000,
+    "amp.sustain": 1.0,
+    "amp.release": 250,
+    "voice.mode": "poly",
+    "delay.on": true,
+    "delay.mix": 0.25,
+    "delay.time": 0.375,
+    "reverb.mix": 0.2
+  }
+}

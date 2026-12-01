@@ -1,0 +1,24 @@
+{
+  "name": "Brass - Cuivres Ensemble 01",
+  "category": "Brass",
+  "group": "One-shots",
+  "tags": [
+    "cuivres",
+    "cuivres brass",
+    "sample"
+  ],
+  "sound": {
+    "source": "file:OS/cuivres_brass/ls_hhi_brass_ensemble_1_E3.ogg",
+    "rootNote": 52,
+    "tune": -5.0,
+    "transpose": 0
+  },
+  "params": {
+    "amp.attack": 8,
+    "amp.decay": 400,
+    "amp.sustain": 1.0,
+    "amp.release": 280,
+    "voice.mode": "poly",
+    "reverb.mix": 0.12
+  }
+}

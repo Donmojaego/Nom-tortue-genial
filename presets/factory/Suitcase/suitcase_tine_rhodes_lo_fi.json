@@ -1,0 +1,201 @@
+{
+  "name": "Suitcase - Tine Rhodes Lo-Fi",
+  "category": "Suitcase",
+  "group": "Pianos électriques",
+  "tags": [
+    "suitcase",
+    "soundfont",
+    "multi",
+    "lo-fi",
+    "synthé à base d'échantillons"
+  ],
+  "sound": {
+    "source": "multi",
+    "rootNote": -1,
+    "transpose": 0,
+    "zones": [
+      {
+        "file": "SF/tine_rhodes/00_Ds2.ogg",
+        "root": 39,
+        "tune": 2.0,
+        "lo": 21,
+        "hi": 39,
+        "loopStart": 11447,
+        "loopEnd": 11768
+      },
+      {
+        "file": "SF/tine_rhodes/01_Ds2.ogg",
+        "root": 39,
+        "tune": 2.0,
+        "lo": 40,
+        "hi": 43,
+        "loopStart": 11447,
+        "loopEnd": 11768
+      },
+      {
+        "file": "SF/tine_rhodes/02_A2.ogg",
+        "root": 45,
+        "tune": 2.3,
+        "lo": 44,
+        "hi": 48,
+        "loopStart": 7185,
+        "loopEnd": 7412
+      },
+      {
+        "file": "SF/tine_rhodes/03_Ds3.ogg",
+        "root": 51,
+        "tune": 0.1,
+        "lo": 49,
+        "hi": 52,
+        "loopStart": 4428,
+        "loopEnd": 4589
+      },
+      {
+        "file": "SF/tine_rhodes/04_Fs3.ogg",
+        "root": 54,
+        "tune": 1.2,
+        "lo": 53,
+        "hi": 53,
+        "loopStart": 8135,
+        "loopEnd": 8270
+      },
+      {
+        "file": "SF/tine_rhodes/05_Fs3.ogg",
+        "root": 54,
+        "tune": 1.2,
+        "lo": 54,
+        "hi": 54,
+        "loopStart": 8135,
+        "loopEnd": 8270
+      },
+      {
+        "file": "SF/tine_rhodes/06_Fs3.ogg",
+        "root": 54,
+        "tune": 1.2,
+        "lo": 55,
+        "hi": 56,
+        "loopStart": 8135,
+        "loopEnd": 8270
+      },
+      {
+        "file": "SF/tine_rhodes/07_C4.ogg",
+        "root": 60,
+        "tune": 0.5,
+        "lo": 57,
+        "hi": 57,
+        "loopStart": 6015,
+        "loopEnd": 6111
+      },
+      {
+        "file": "SF/tine_rhodes/08_C4.ogg",
+        "root": 60,
+        "tune": 0.5,
+        "lo": 58,
+        "hi": 59,
+        "loopStart": 6015,
+        "loopEnd": 6111
+      },
+      {
+        "file": "SF/tine_rhodes/09_C4.ogg",
+        "root": 60,
+        "tune": 0.5,
+        "lo": 60,
+        "hi": 60,
+        "loopStart": 6015,
+        "loopEnd": 6111
+      },
+      {
+        "file": "SF/tine_rhodes/10_C4.ogg",
+        "root": 60,
+        "tune": 0.5,
+        "lo": 61,
+        "hi": 61,
+        "loopStart": 6015,
+        "loopEnd": 6111
+      },
+      {
+        "file": "SF/tine_rhodes/11_Ds4.ogg",
+        "root": 63,
+        "tune": 0.5,
+        "lo": 62,
+        "hi": 64,
+        "loopStart": 5949,
+        "loopEnd": 6032
+      },
+      {
+        "file": "SF/tine_rhodes/12_Fs4.ogg",
+        "root": 66,
+        "tune": 0.5,
+        "lo": 65,
+        "hi": 66,
+        "loopStart": 6465,
+        "loopEnd": 6535
+      },
+      {
+        "file": "SF/tine_rhodes/13_Fs4.ogg",
+        "root": 66,
+        "tune": 0.5,
+        "lo": 67,
+        "hi": 69,
+        "loopStart": 6465,
+        "loopEnd": 6535
+      },
+      {
+        "file": "SF/tine_rhodes/14_C5.ogg",
+        "root": 72,
+        "tune": -0.0,
+        "lo": 70,
+        "hi": 71
+      },
+      {
+        "file": "SF/tine_rhodes/15_C5.ogg",
+        "root": 72,
+        "tune": -0.0,
+        "lo": 72,
+        "hi": 73
+      },
+      {
+        "file": "SF/tine_rhodes/16_C5.ogg",
+        "root": 72,
+        "tune": -0.0,
+        "lo": 74,
+        "hi": 79
+      },
+      {
+        "file": "SF/tine_rhodes/17_A5.ogg",
+        "root": 81,
+        "tune": -0.0,
+        "lo": 80,
+        "hi": 80
+      },
+      {
+        "file": "SF/tine_rhodes/18_A5.ogg",
+        "root": 81,
+        "tune": -0.0,
+        "lo": 81,
+        "hi": 98
+      },
+      {
+        "file": "SF/tine_rhodes/19_Ds7.ogg",
+        "root": 99,
+        "tune": -0.0,
+        "lo": 99,
+        "hi": 108
+      }
+    ]
+  },
+  "params": {
+    "amp.attack": 1,
+    "amp.decay": 4000,
+    "amp.sustain": 0.2,
+    "amp.release": 650,
+    "voice.mode": "poly",
+    "reverb.mix": 0.14,
+    "filter": 3000,
+    "drive.on": true,
+    "drive.gain": 0.3,
+    "drive.mix": 0.35,
+    "chorus.on": true,
+    "chorus.mix": 0.2
+  }
+}

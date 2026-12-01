@@ -1,0 +1,24 @@
+{
+  "name": "Organ - Orgue Bois 02",
+  "category": "Organ",
+  "group": "One-shots",
+  "tags": [
+    "orgue",
+    "orgue",
+    "sample"
+  ],
+  "sound": {
+    "source": "file:OS/orgue/ls_hhi_wood_organ_2_Gs6.ogg",
+    "rootNote": 92,
+    "tune": 18.0,
+    "transpose": 0
+  },
+  "params": {
+    "amp.attack": 8,
+    "amp.decay": 400,
+    "amp.sustain": 1.0,
+    "amp.release": 280,
+    "voice.mode": "poly",
+    "reverb.mix": 0.12
+  }
+}

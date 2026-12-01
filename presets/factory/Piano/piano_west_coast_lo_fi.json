@@ -1,0 +1,222 @@
+{
+  "name": "Piano - West Coast Lo-Fi",
+  "category": "Piano",
+  "group": "Pianos à queue",
+  "tags": [
+    "piano",
+    "soundfont",
+    "multi",
+    "lo-fi",
+    "synthé à base d'échantillons"
+  ],
+  "sound": {
+    "source": "multi",
+    "rootNote": -1,
+    "transpose": 0,
+    "zones": [
+      {
+        "file": "SF/west_coast/00_Cs4.ogg",
+        "root": 61,
+        "tune": 12.1,
+        "lo": 0,
+        "hi": 28,
+        "loopStart": 20801,
+        "loopEnd": 20959
+      },
+      {
+        "file": "SF/west_coast/01_Cs4.ogg",
+        "root": 61,
+        "tune": 12.1,
+        "lo": 29,
+        "hi": 34,
+        "loopStart": 20801,
+        "loopEnd": 20959
+      },
+      {
+        "file": "SF/west_coast/02_Cs4.ogg",
+        "root": 61,
+        "tune": 12.1,
+        "lo": 35,
+        "hi": 38,
+        "loopStart": 20801,
+        "loopEnd": 20959
+      },
+      {
+        "file": "SF/west_coast/03_Cs4.ogg",
+        "root": 61,
+        "tune": 12.1,
+        "lo": 39,
+        "hi": 44,
+        "loopStart": 20801,
+        "loopEnd": 20959
+      },
+      {
+        "file": "SF/west_coast/04_Cs4.ogg",
+        "root": 61,
+        "tune": 12.1,
+        "lo": 45,
+        "hi": 51,
+        "loopStart": 20801,
+        "loopEnd": 20959
+      },
+      {
+        "file": "SF/west_coast/05_Cs4.ogg",
+        "root": 61,
+        "tune": 12.1,
+        "lo": 52,
+        "hi": 56,
+        "loopStart": 20801,
+        "loopEnd": 20959
+      },
+      {
+        "file": "SF/west_coast/06_A4.ogg",
+        "root": 69,
+        "tune": 2.4,
+        "lo": 57,
+        "hi": 57,
+        "loopStart": 13868,
+        "loopEnd": 13969
+      },
+      {
+        "file": "SF/west_coast/07_A4.ogg",
+        "root": 69,
+        "tune": 2.4,
+        "lo": 58,
+        "hi": 62,
+        "loopStart": 13868,
+        "loopEnd": 13969
+      },
+      {
+        "file": "SF/west_coast/08_A4.ogg",
+        "root": 69,
+        "tune": 2.4,
+        "lo": 63,
+        "hi": 63,
+        "loopStart": 13868,
+        "loopEnd": 13969
+      },
+      {
+        "file": "SF/west_coast/09_A4.ogg",
+        "root": 69,
+        "tune": 2.4,
+        "lo": 64,
+        "hi": 64,
+        "loopStart": 13868,
+        "loopEnd": 13969
+      },
+      {
+        "file": "SF/west_coast/10_A4.ogg",
+        "root": 69,
+        "tune": 2.4,
+        "lo": 65,
+        "hi": 65,
+        "loopStart": 13868,
+        "loopEnd": 13969
+      },
+      {
+        "file": "SF/west_coast/11_A5.ogg",
+        "root": 81,
+        "tune": -28.0,
+        "lo": 66,
+        "hi": 69,
+        "loopStart": 17553,
+        "loopEnd": 17655
+      },
+      {
+        "file": "SF/west_coast/12_A5.ogg",
+        "root": 81,
+        "tune": -28.0,
+        "lo": 70,
+        "hi": 74,
+        "loopStart": 17553,
+        "loopEnd": 17655
+      },
+      {
+        "file": "SF/west_coast/13_A5.ogg",
+        "root": 81,
+        "tune": -28.0,
+        "lo": 75,
+        "hi": 76,
+        "loopStart": 17553,
+        "loopEnd": 17655
+      },
+      {
+        "file": "SF/west_coast/14_F6.ogg",
+        "root": 89,
+        "tune": 40.7,
+        "lo": 77,
+        "hi": 79
+      },
+      {
+        "file": "SF/west_coast/15_F6.ogg",
+        "root": 89,
+        "tune": 40.7,
+        "lo": 80,
+        "hi": 83
+      },
+      {
+        "file": "SF/west_coast/16_C7.ogg",
+        "root": 96,
+        "tune": 7.0,
+        "lo": 84,
+        "hi": 86
+      },
+      {
+        "file": "SF/west_coast/17_C7.ogg",
+        "root": 96,
+        "tune": 7.0,
+        "lo": 87,
+        "hi": 89
+      },
+      {
+        "file": "SF/west_coast/18_C7.ogg",
+        "root": 96,
+        "tune": 7.0,
+        "lo": 90,
+        "hi": 90
+      },
+      {
+        "file": "SF/west_coast/19_C7.ogg",
+        "root": 96,
+        "tune": 7.0,
+        "lo": 91,
+        "hi": 91
+      },
+      {
+        "file": "SF/west_coast/20_C7.ogg",
+        "root": 96,
+        "tune": 7.0,
+        "lo": 92,
+        "hi": 94
+      },
+      {
+        "file": "SF/west_coast/21_C7.ogg",
+        "root": 96,
+        "tune": 7.0,
+        "lo": 95,
+        "hi": 105
+      },
+      {
+        "file": "SF/west_coast/22_Cs8.ogg",
+        "root": 109,
+        "tune": -13.0,
+        "lo": 106,
+        "hi": 108
+      }
+    ]
+  },
+  "params": {
+    "amp.attack": 1,
+    "amp.decay": 4000,
+    "amp.sustain": 0.2,
+    "amp.release": 650,
+    "voice.mode": "poly",
+    "reverb.mix": 0.14,
+    "filter": 3000,
+    "drive.on": true,
+    "drive.gain": 0.3,
+    "drive.mix": 0.35,
+    "chorus.on": true,
+    "chorus.mix": 0.2
+  }
+}

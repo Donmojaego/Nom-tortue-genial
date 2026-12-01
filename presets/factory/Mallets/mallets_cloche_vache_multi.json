@@ -1,0 +1,61 @@
+{
+  "name": "Mallets - Cloche à vache Multi",
+  "category": "Mallets",
+  "group": "Percussions",
+  "tags": [
+    "cloche",
+    "bells",
+    "sample",
+    "multi"
+  ],
+  "sound": {
+    "source": "multi",
+    "rootNote": -1,
+    "transpose": 0,
+    "zones": [
+      {
+        "file": "OS/bells_lpsp_cowbells/D4.ogg",
+        "root": 62,
+        "tune": -33.0,
+        "lo": 50,
+        "hi": 66
+      },
+      {
+        "file": "OS/bells_lpsp_cowbells/As4.ogg",
+        "root": 70,
+        "tune": 44.0,
+        "lo": 67,
+        "hi": 73
+      },
+      {
+        "file": "OS/bells_lpsp_cowbells/E5.ogg",
+        "root": 76,
+        "tune": 8.0,
+        "lo": 74,
+        "hi": 78
+      },
+      {
+        "file": "OS/bells_lpsp_cowbells/Gs5.ogg",
+        "root": 80,
+        "tune": -28.0,
+        "lo": 79,
+        "hi": 80
+      },
+      {
+        "file": "OS/bells_lpsp_cowbells/A5.ogg",
+        "root": 81,
+        "tune": 30.0,
+        "lo": 81,
+        "hi": 93
+      }
+    ]
+  },
+  "params": {
+    "amp.attack": 0.5,
+    "amp.decay": 4000,
+    "amp.sustain": 1.0,
+    "amp.release": 600,
+    "voice.mode": "poly",
+    "reverb.mix": 0.15
+  }
+}

@@ -1,4 +1,5 @@
 #include "PluginEditor.h"
+#include "licence/RLLicence.h"
 #include <BinaryData.h>
 
 // ---------------------------------------------------------------------------
@@ -73,6 +74,7 @@ TortueGenialEditor::TortueGenialEditor (TortueGenialProcessor& p)
         .withNativeIntegrationEnabled()
         .withInitialisationData ("prefs", mergedPrefs())
         .withInitialisationData ("version", TG_VERSION_STRING)
+        .withInitialisationData ("licence", rl::Licence().toUi())
         .withInitialisationData ("tour", juce::SystemStats::getEnvironmentVariable ("TG_UI_TOUR", {}).isNotEmpty())
         .withResourceProvider ([this] (const juce::String& url) { return serve (url); })
         .withNativeFunction ("getState", [this] (const juce::Array<juce::var>&, WBC::NativeFunctionCompletion done)

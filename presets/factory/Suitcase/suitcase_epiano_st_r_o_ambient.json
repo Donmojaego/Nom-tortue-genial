@@ -1,0 +1,57 @@
+{
+  "name": "Suitcase - Epiano Stéréo Ambient",
+  "category": "Suitcase",
+  "group": "Pianos électriques",
+  "tags": [
+    "suitcase",
+    "soundfont",
+    "multi",
+    "ambient",
+    "synthé à base d'échantillons"
+  ],
+  "sound": {
+    "source": "multi",
+    "rootNote": -1,
+    "transpose": 0,
+    "zones": [
+      {
+        "file": "SF/epiano_stereo/00_E2.ogg",
+        "root": 40,
+        "tune": 4.9,
+        "lo": 24,
+        "hi": 51,
+        "loopStart": 70261,
+        "loopEnd": 82055
+      },
+      {
+        "file": "SF/epiano_stereo/01_E3.ogg",
+        "root": 52,
+        "tune": -2.1,
+        "lo": 52,
+        "hi": 63,
+        "loopStart": 78672,
+        "loopEnd": 87516
+      },
+      {
+        "file": "SF/epiano_stereo/02_E4.ogg",
+        "root": 64,
+        "tune": 0.2,
+        "lo": 64,
+        "hi": 88,
+        "loopStart": 79004,
+        "loopEnd": 87839
+      }
+    ]
+  },
+  "params": {
+    "amp.attack": 160,
+    "amp.decay": 4000,
+    "amp.sustain": 0.5,
+    "amp.release": 2400,
+    "voice.mode": "poly",
+    "reverb.mix": 0.45,
+    "reverb.size": 0.85,
+    "reverb.decay": 4.5,
+    "width": 1.4
+  }
+}

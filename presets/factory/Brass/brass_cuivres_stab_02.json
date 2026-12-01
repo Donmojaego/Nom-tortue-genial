@@ -1,0 +1,24 @@
+{
+  "name": "Brass - Cuivres Stab 02",
+  "category": "Brass",
+  "group": "One-shots",
+  "tags": [
+    "cuivres",
+    "cuivres brass",
+    "sample"
+  ],
+  "sound": {
+    "source": "file:OS/cuivres_brass/stab_gremino_jungle_samplepack_vol_1_Fs2.ogg",
+    "rootNote": 42,
+    "tune": 1.0,
+    "transpose": 0
+  },
+  "params": {
+    "amp.attack": 8,
+    "amp.decay": 400,
+    "amp.sustain": 1.0,
+    "amp.release": 280,
+    "voice.mode": "poly",
+    "reverb.mix": 0.12
+  }
+}

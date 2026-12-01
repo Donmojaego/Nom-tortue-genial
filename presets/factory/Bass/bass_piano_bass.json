@@ -1,0 +1,57 @@
+{
+  "name": "Bass - Piano Bass",
+  "category": "Bass",
+  "group": "Multi-échantillons",
+  "tags": [
+    "bass",
+    "soundfont",
+    "multi"
+  ],
+  "sound": {
+    "source": "multi",
+    "rootNote": -1,
+    "transpose": 0,
+    "zones": [
+      {
+        "file": "SF/piano_bass/00_Ds2.ogg",
+        "root": 39,
+        "tune": 2.1,
+        "lo": 21,
+        "hi": 35,
+        "loopStart": 54542,
+        "loopEnd": 68639
+      },
+      {
+        "file": "SF/piano_bass/01_Ds2.ogg",
+        "root": 39,
+        "tune": 2.1,
+        "lo": 36,
+        "hi": 74,
+        "loopStart": 54542,
+        "loopEnd": 68639
+      },
+      {
+        "file": "SF/piano_bass/02_Ds4.ogg",
+        "root": 63,
+        "tune": -0.0,
+        "lo": 75,
+        "hi": 98
+      },
+      {
+        "file": "SF/piano_bass/03_Ds6.ogg",
+        "root": 87,
+        "tune": -0.0,
+        "lo": 99,
+        "hi": 108
+      }
+    ]
+  },
+  "params": {
+    "amp.attack": 0.5,
+    "amp.decay": 4000,
+    "amp.sustain": 1.0,
+    "amp.release": 120,
+    "voice.mode": "mono",
+    "reverb.on": false
+  }
+}

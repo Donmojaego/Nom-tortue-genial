@@ -1,0 +1,241 @@
+{
+  "name": "Piano - Grand Italien Lo-Fi",
+  "category": "Piano",
+  "group": "Pianos à queue",
+  "tags": [
+    "piano",
+    "soundfont",
+    "multi",
+    "lo-fi",
+    "synthé à base d'échantillons"
+  ],
+  "sound": {
+    "source": "multi",
+    "rootNote": -1,
+    "transpose": 0,
+    "zones": [
+      {
+        "file": "SF/grand_italien/00_A0.ogg",
+        "root": 21,
+        "tune": -0.0,
+        "lo": 18,
+        "hi": 22,
+        "loopStart": 62213,
+        "loopEnd": 80705
+      },
+      {
+        "file": "SF/grand_italien/01_C1.ogg",
+        "root": 24,
+        "tune": 11.2,
+        "lo": 23,
+        "hi": 25,
+        "loopStart": 43543,
+        "loopEnd": 59498
+      },
+      {
+        "file": "SF/grand_italien/02_Ds1.ogg",
+        "root": 27,
+        "tune": 1.7,
+        "lo": 26,
+        "hi": 28,
+        "loopStart": 63916,
+        "loopEnd": 83767
+      },
+      {
+        "file": "SF/grand_italien/03_Fs1.ogg",
+        "root": 30,
+        "tune": 1.1,
+        "lo": 29,
+        "hi": 33,
+        "loopStart": 63918,
+        "loopEnd": 96265
+      },
+      {
+        "file": "SF/grand_italien/04_C2.ogg",
+        "root": 36,
+        "tune": 2.8,
+        "lo": 34,
+        "hi": 37,
+        "loopStart": 63403,
+        "loopEnd": 101397
+      },
+      {
+        "file": "SF/grand_italien/05_Ds2.ogg",
+        "root": 39,
+        "tune": 5.6,
+        "lo": 38,
+        "hi": 40,
+        "loopStart": 57483,
+        "loopEnd": 81958
+      },
+      {
+        "file": "SF/grand_italien/06_Fs2.ogg",
+        "root": 42,
+        "tune": 4.5,
+        "lo": 41,
+        "hi": 43,
+        "loopStart": 88736,
+        "loopEnd": 109516
+      },
+      {
+        "file": "SF/grand_italien/07_A2.ogg",
+        "root": 45,
+        "tune": 4.6,
+        "lo": 44,
+        "hi": 48,
+        "loopStart": 77673,
+        "loopEnd": 85979
+      },
+      {
+        "file": "SF/grand_italien/08_Ds3.ogg",
+        "root": 51,
+        "tune": 7.1,
+        "lo": 49,
+        "hi": 52,
+        "loopStart": 57110,
+        "loopEnd": 78091
+      },
+      {
+        "file": "SF/grand_italien/09_Fs3.ogg",
+        "root": 54,
+        "tune": 11.7,
+        "lo": 53,
+        "hi": 55,
+        "loopStart": 76604,
+        "loopEnd": 92292
+      },
+      {
+        "file": "SF/grand_italien/10_A3.ogg",
+        "root": 57,
+        "tune": 5.5,
+        "lo": 56,
+        "hi": 58,
+        "loopStart": 69416,
+        "loopEnd": 105905
+      },
+      {
+        "file": "SF/grand_italien/11_C4.ogg",
+        "root": 60,
+        "tune": 10.8,
+        "lo": 59,
+        "hi": 63,
+        "loopStart": 72561,
+        "loopEnd": 96012
+      },
+      {
+        "file": "SF/grand_italien/12_Fs4.ogg",
+        "root": 66,
+        "tune": 7.8,
+        "lo": 64,
+        "hi": 67,
+        "loopStart": 90807,
+        "loopEnd": 115864
+      },
+      {
+        "file": "SF/grand_italien/13_A4.ogg",
+        "root": 69,
+        "tune": 9.7,
+        "lo": 68,
+        "hi": 70,
+        "loopStart": 64784,
+        "loopEnd": 111970
+      },
+      {
+        "file": "SF/grand_italien/14_C5.ogg",
+        "root": 72,
+        "tune": 3.8,
+        "lo": 71,
+        "hi": 73,
+        "loopStart": 74575,
+        "loopEnd": 78787
+      },
+      {
+        "file": "SF/grand_italien/15_Ds5.ogg",
+        "root": 75,
+        "tune": 2.5,
+        "lo": 74,
+        "hi": 78,
+        "loopStart": 64922,
+        "loopEnd": 78421
+      },
+      {
+        "file": "SF/grand_italien/16_A5.ogg",
+        "root": 81,
+        "tune": 4.7,
+        "lo": 79,
+        "hi": 82,
+        "loopStart": 43666,
+        "loopEnd": 71836
+      },
+      {
+        "file": "SF/grand_italien/17_C6.ogg",
+        "root": 84,
+        "tune": 8.4,
+        "lo": 83,
+        "hi": 85,
+        "loopStart": 71621,
+        "loopEnd": 78476
+      },
+      {
+        "file": "SF/grand_italien/18_Ds6.ogg",
+        "root": 87,
+        "tune": 8.1,
+        "lo": 86,
+        "hi": 88,
+        "loopStart": 57151,
+        "loopEnd": 70246
+      },
+      {
+        "file": "SF/grand_italien/19_Fs6.ogg",
+        "root": 90,
+        "tune": 7.2,
+        "lo": 89,
+        "hi": 93,
+        "loopStart": 71949,
+        "loopEnd": 81410
+      },
+      {
+        "file": "SF/grand_italien/20_C7.ogg",
+        "root": 96,
+        "tune": 11.5,
+        "lo": 94,
+        "hi": 97
+      },
+      {
+        "file": "SF/grand_italien/21_Ds7.ogg",
+        "root": 99,
+        "tune": -1184.3,
+        "lo": 98,
+        "hi": 100
+      },
+      {
+        "file": "SF/grand_italien/22_Fs7.ogg",
+        "root": 102,
+        "tune": -1175.6,
+        "lo": 101,
+        "hi": 103
+      },
+      {
+        "file": "SF/grand_italien/23_A7.ogg",
+        "root": 105,
+        "tune": -1162.7,
+        "lo": 104,
+        "hi": 106
+      }
+    ]
+  },
+  "params": {
+    "amp.attack": 1,
+    "amp.decay": 4000,
+    "amp.sustain": 0.2,
+    "amp.release": 650,
+    "voice.mode": "poly",
+    "reverb.mix": 0.14,
+    "filter": 3000,
+    "drive.on": true,
+    "drive.gain": 0.3,
+    "drive.mix": 0.35,
+    "chorus.on": true,
+    "chorus.mix": 0.2
+  }
+}

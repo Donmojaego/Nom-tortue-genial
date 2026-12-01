@@ -1,0 +1,103 @@
+{
+  "name": "Bass - Basse Synth Multi",
+  "category": "Bass",
+  "group": "Multi-échantillons",
+  "tags": [
+    "basse",
+    "basse",
+    "sample",
+    "multi"
+  ],
+  "sound": {
+    "source": "multi",
+    "rootNote": -1,
+    "transpose": 0,
+    "zones": [
+      {
+        "file": "OS/basse_ls_hhi_synth_bass/A0.ogg",
+        "root": 21,
+        "tune": -8.0,
+        "lo": 15,
+        "hi": 22
+      },
+      {
+        "file": "OS/basse_ls_hhi_synth_bass/C1.ogg",
+        "root": 24,
+        "tune": 3.0,
+        "lo": 23,
+        "hi": 26
+      },
+      {
+        "file": "OS/basse_ls_hhi_synth_bass/E1.ogg",
+        "root": 28,
+        "tune": -16.0,
+        "lo": 27,
+        "hi": 28
+      },
+      {
+        "file": "OS/basse_ls_hhi_synth_bass/F1.ogg",
+        "root": 29,
+        "tune": -7.0,
+        "lo": 29,
+        "hi": 30
+      },
+      {
+        "file": "OS/basse_ls_hhi_synth_bass/G1.ogg",
+        "root": 31,
+        "tune": 1.0,
+        "lo": 31,
+        "hi": 33
+      },
+      {
+        "file": "OS/basse_ls_hhi_synth_bass/C2.ogg",
+        "root": 36,
+        "tune": -5.0,
+        "lo": 34,
+        "hi": 37
+      },
+      {
+        "file": "OS/basse_ls_hhi_synth_bass/D2.ogg",
+        "root": 38,
+        "tune": 14.0,
+        "lo": 38,
+        "hi": 39
+      },
+      {
+        "file": "OS/basse_ls_hhi_synth_bass/E2.ogg",
+        "root": 40,
+        "tune": 1.0,
+        "lo": 40,
+        "hi": 41
+      },
+      {
+        "file": "OS/basse_ls_hhi_synth_bass/Fs2.ogg",
+        "root": 42,
+        "tune": -2.0,
+        "lo": 42,
+        "hi": 45
+      },
+      {
+        "file": "OS/basse_ls_hhi_synth_bass/C3.ogg",
+        "root": 48,
+        "tune": 0.0,
+        "lo": 46,
+        "hi": 60
+      },
+      {
+        "file": "OS/basse_ls_hhi_synth_bass/C5.ogg",
+        "root": 72,
+        "tune": -1.0,
+        "lo": 61,
+        "hi": 78
+      }
+    ]
+  },
+  "params": {
+    "amp.attack": 0.5,
+    "amp.decay": 4000,
+    "amp.sustain": 1.0,
+    "amp.release": 120,
+    "voice.mode": "mono",
+    "reverb.on": false
+  }
+}

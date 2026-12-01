@@ -1,0 +1,23 @@
+{
+  "name": "Synth - Synth Saw Square 01",
+  "category": "Synth",
+  "group": "One-shots",
+  "tags": [
+    "synth",
+    "synth",
+    "sample"
+  ],
+  "sound": {
+    "source": "file:OS/synth/ls_hhi_square_saw_synth_1_C3.ogg",
+    "rootNote": 48,
+    "tune": -1.0,
+    "transpose": 0
+  },
+  "params": {
+    "amp.attack": 1,
+    "amp.decay": 4000,
+    "amp.sustain": 1.0,
+    "amp.release": 500,
+    "voice.mode": "poly"
+  }
+}

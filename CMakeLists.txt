@@ -1,6 +1,6 @@
 cmake_minimum_required(VERSION 3.22)
 
-project(TortueGenial VERSION 0.4.0 LANGUAGES C CXX)
+project(TortueGenial VERSION 0.5.0 LANGUAGES C CXX)
 
 set(CMAKE_CXX_STANDARD 20)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
@@ -80,13 +80,19 @@ if(MSVC)
     target_compile_options(TortueGenial PRIVATE /utf-8)
 endif()
 
+# Licence Moonbase : préparée, désactivée tant que le compte Room Labs n'est pas prêt
+option(TG_LICENCE_MOONBASE "Activer la licence Moonbase" OFF)
+set(TG_MOONBASE_PRODUCT_ID "" CACHE STRING "Identifiant produit Moonbase (vide tant que le compte n'existe pas)")
+
 target_compile_definitions(TortueGenial PUBLIC
     JUCE_USE_CURL=0
     JUCE_USE_WIN_WEBVIEW2_WITH_STATIC_LINKING=1
     JUCE_VST3_CAN_REPLACE_VST2=0
     JUCE_DISPLAY_SPLASH_SCREEN=0
     JUCE_REPORT_APP_USAGE=0
-    TG_VERSION_STRING="${PROJECT_VERSION}")
+    TG_VERSION_STRING="${PROJECT_VERSION}"
+    TG_LICENCE_MOONBASE=$<BOOL:${TG_LICENCE_MOONBASE}>
+    TG_MOONBASE_PRODUCT_ID="${TG_MOONBASE_PRODUCT_ID}")
 
 target_link_libraries(TortueGenial
     PRIVATE
@@ -115,7 +121,7 @@ if(TG_BUILD_TESTS)
         source/engine/SessionFx.cpp
         source/presets/PresetManager.cpp)
     target_include_directories(TortueGenialRenderTest PRIVATE source)
-    target_compile_definitions(TortueGenialRenderTest PRIVATE JUCE_USE_CURL=0 JUCE_WEB_BROWSER=0 TG_HEADLESS=1 TG_VERSION_STRING="${PROJECT_VERSION}" JucePlugin_Name="Tortue Genial")
+    target_compile_definitions(TortueGenialRenderTest PRIVATE JUCE_USE_CURL=0 JUCE_WEB_BROWSER=0 TG_HEADLESS=1 TG_VERSION_STRING="${PROJECT_VERSION}" JucePlugin_Name="Tortue Genial" TG_SAMPLES_DIR="${CMAKE_CURRENT_SOURCE_DIR}/samples")
     target_link_libraries(TortueGenialRenderTest PRIVATE
         TortueGenialData juce::juce_audio_utils juce::juce_audio_formats juce::juce_dsp
         juce::juce_recommended_config_flags)

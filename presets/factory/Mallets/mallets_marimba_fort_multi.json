@@ -1,0 +1,194 @@
+{
+  "name": "Mallets - Marimba Fort Multi",
+  "category": "Mallets",
+  "group": "Marimba",
+  "tags": [
+    "marimba",
+    "marimba",
+    "sample",
+    "multi"
+  ],
+  "sound": {
+    "source": "multi",
+    "rootNote": -1,
+    "transpose": 0,
+    "zones": [
+      {
+        "file": "OS/marimba_laut/Cs3.ogg",
+        "root": 49,
+        "tune": 5.0,
+        "lo": 37,
+        "hi": 49
+      },
+      {
+        "file": "OS/marimba_laut/D3.ogg",
+        "root": 50,
+        "tune": 4.0,
+        "lo": 50,
+        "hi": 51
+      },
+      {
+        "file": "OS/marimba_laut/F3.ogg",
+        "root": 53,
+        "tune": -2.0,
+        "lo": 52,
+        "hi": 53
+      },
+      {
+        "file": "OS/marimba_laut/Fs3.ogg",
+        "root": 54,
+        "tune": 1.0,
+        "lo": 54,
+        "hi": 54
+      },
+      {
+        "file": "OS/marimba_laut/G3.ogg",
+        "root": 55,
+        "tune": -3.0,
+        "lo": 55,
+        "hi": 55
+      },
+      {
+        "file": "OS/marimba_laut/Gs3.ogg",
+        "root": 56,
+        "tune": -2.0,
+        "lo": 56,
+        "hi": 56
+      },
+      {
+        "file": "OS/marimba_laut/A3.ogg",
+        "root": 57,
+        "tune": 3.0,
+        "lo": 57,
+        "hi": 57
+      },
+      {
+        "file": "OS/marimba_laut/As3.ogg",
+        "root": 58,
+        "tune": -1.0,
+        "lo": 58,
+        "hi": 59
+      },
+      {
+        "file": "OS/marimba_laut/C4.ogg",
+        "root": 60,
+        "tune": 0.0,
+        "lo": 60,
+        "hi": 60
+      },
+      {
+        "file": "OS/marimba_laut/Cs4.ogg",
+        "root": 61,
+        "tune": 2.0,
+        "lo": 61,
+        "hi": 64
+      },
+      {
+        "file": "OS/marimba_laut/G4.ogg",
+        "root": 67,
+        "tune": 1.0,
+        "lo": 65,
+        "hi": 69
+      },
+      {
+        "file": "OS/marimba_laut/B4.ogg",
+        "root": 71,
+        "tune": 2.0,
+        "lo": 70,
+        "hi": 72
+      },
+      {
+        "file": "OS/marimba_laut/Cs5.ogg",
+        "root": 73,
+        "tune": 4.0,
+        "lo": 73,
+        "hi": 73
+      },
+      {
+        "file": "OS/marimba_laut/D5.ogg",
+        "root": 74,
+        "tune": 2.0,
+        "lo": 74,
+        "hi": 75
+      },
+      {
+        "file": "OS/marimba_laut/E5.ogg",
+        "root": 76,
+        "tune": 0.0,
+        "lo": 76,
+        "hi": 77
+      },
+      {
+        "file": "OS/marimba_laut/Fs5.ogg",
+        "root": 78,
+        "tune": 2.0,
+        "lo": 78,
+        "hi": 78
+      },
+      {
+        "file": "OS/marimba_laut/G5.ogg",
+        "root": 79,
+        "tune": 8.0,
+        "lo": 79,
+        "hi": 80
+      },
+      {
+        "file": "OS/marimba_laut/A5.ogg",
+        "root": 81,
+        "tune": 4.0,
+        "lo": 81,
+        "hi": 82
+      },
+      {
+        "file": "OS/marimba_laut/B5.ogg",
+        "root": 83,
+        "tune": 3.0,
+        "lo": 83,
+        "hi": 84
+      },
+      {
+        "file": "OS/marimba_laut/Cs6.ogg",
+        "root": 85,
+        "tune": 4.0,
+        "lo": 85,
+        "hi": 86
+      },
+      {
+        "file": "OS/marimba_laut/E6.ogg",
+        "root": 88,
+        "tune": 4.0,
+        "lo": 87,
+        "hi": 88
+      },
+      {
+        "file": "OS/marimba_laut/F6.ogg",
+        "root": 89,
+        "tune": 2.0,
+        "lo": 89,
+        "hi": 89
+      },
+      {
+        "file": "OS/marimba_laut/Fs6.ogg",
+        "root": 90,
+        "tune": 3.0,
+        "lo": 90,
+        "hi": 90
+      },
+      {
+        "file": "OS/marimba_laut/G6.ogg",
+        "root": 91,
+        "tune": 4.0,
+        "lo": 91,
+        "hi": 103
+      }
+    ]
+  },
+  "params": {
+    "amp.attack": 0.5,
+    "amp.decay": 4000,
+    "amp.sustain": 1.0,
+    "amp.release": 600,
+    "voice.mode": "poly",
+    "reverb.mix": 0.15
+  }
+}

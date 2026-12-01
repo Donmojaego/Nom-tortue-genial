@@ -1,0 +1,121 @@
+{
+  "name": "Piano - Grand Studio Ambient",
+  "category": "Piano",
+  "group": "Pianos à queue",
+  "tags": [
+    "piano",
+    "soundfont",
+    "multi",
+    "ambient",
+    "synthé à base d'échantillons"
+  ],
+  "sound": {
+    "source": "multi",
+    "rootNote": -1,
+    "transpose": 0,
+    "zones": [
+      {
+        "file": "SF/grand_studio/00_C2.ogg",
+        "root": 36,
+        "tune": -1201.3,
+        "lo": 0,
+        "hi": 39
+      },
+      {
+        "file": "SF/grand_studio/01_Fs2.ogg",
+        "root": 42,
+        "tune": -1192.3,
+        "lo": 40,
+        "hi": 45
+      },
+      {
+        "file": "SF/grand_studio/02_C3.ogg",
+        "root": 48,
+        "tune": -1205.5,
+        "lo": 46,
+        "hi": 51
+      },
+      {
+        "file": "SF/grand_studio/03_Fs3.ogg",
+        "root": 54,
+        "tune": -1197.6,
+        "lo": 52,
+        "hi": 57
+      },
+      {
+        "file": "SF/grand_studio/04_C4.ogg",
+        "root": 60,
+        "tune": -1196.2,
+        "lo": 58,
+        "hi": 63
+      },
+      {
+        "file": "SF/grand_studio/05_Fs4.ogg",
+        "root": 66,
+        "tune": -1192.3,
+        "lo": 64,
+        "hi": 69
+      },
+      {
+        "file": "SF/grand_studio/06_C5.ogg",
+        "root": 72,
+        "tune": -1195.7,
+        "lo": 70,
+        "hi": 75
+      },
+      {
+        "file": "SF/grand_studio/07_Fs5.ogg",
+        "root": 78,
+        "tune": -1194.8,
+        "lo": 76,
+        "hi": 81
+      },
+      {
+        "file": "SF/grand_studio/08_C6.ogg",
+        "root": 84,
+        "tune": -1192.7,
+        "lo": 82,
+        "hi": 87
+      },
+      {
+        "file": "SF/grand_studio/09_Fs6.ogg",
+        "root": 90,
+        "tune": -1188.4,
+        "lo": 88,
+        "hi": 93
+      },
+      {
+        "file": "SF/grand_studio/10_C7.ogg",
+        "root": 96,
+        "tune": -1197.2,
+        "lo": 94,
+        "hi": 99
+      },
+      {
+        "file": "SF/grand_studio/11_Fs7.ogg",
+        "root": 102,
+        "tune": 4.6,
+        "lo": 100,
+        "hi": 105
+      },
+      {
+        "file": "SF/grand_studio/12_C8.ogg",
+        "root": 108,
+        "tune": -1191.9,
+        "lo": 106,
+        "hi": 127
+      }
+    ]
+  },
+  "params": {
+    "amp.attack": 180,
+    "amp.decay": 4000,
+    "amp.sustain": 1.0,
+    "amp.release": 2200,
+    "voice.mode": "poly",
+    "reverb.mix": 0.45,
+    "reverb.size": 0.85,
+    "reverb.decay": 4.5,
+    "width": 1.4
+  }
+}

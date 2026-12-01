@@ -1,0 +1,129 @@
+{
+  "name": "Piano - Full Grand",
+  "category": "Piano",
+  "group": "Pianos à queue",
+  "tags": [
+    "piano",
+    "soundfont",
+    "multi"
+  ],
+  "sound": {
+    "source": "multi",
+    "rootNote": -1,
+    "transpose": 0,
+    "zones": [
+      {
+        "file": "SF/full_grand/00_Ds1.ogg",
+        "root": 27,
+        "tune": -9.7,
+        "lo": 21,
+        "hi": 31
+      },
+      {
+        "file": "SF/full_grand/01_C2.ogg",
+        "root": 36,
+        "tune": -4.5,
+        "lo": 32,
+        "hi": 37
+      },
+      {
+        "file": "SF/full_grand/02_E2.ogg",
+        "root": 40,
+        "tune": -1.2,
+        "lo": 38,
+        "hi": 42
+      },
+      {
+        "file": "SF/full_grand/03_A2.ogg",
+        "root": 45,
+        "tune": 1.0,
+        "lo": 43,
+        "hi": 50
+      },
+      {
+        "file": "SF/full_grand/04_Gs3.ogg",
+        "root": 56,
+        "tune": 4.1,
+        "lo": 51,
+        "hi": 58
+      },
+      {
+        "file": "SF/full_grand/05_Cs4.ogg",
+        "root": 61,
+        "tune": 3.9,
+        "lo": 59,
+        "hi": 63
+      },
+      {
+        "file": "SF/full_grand/06_Fs4.ogg",
+        "root": 66,
+        "tune": 10.7,
+        "lo": 64,
+        "hi": 67
+      },
+      {
+        "file": "SF/full_grand/07_As4.ogg",
+        "root": 70,
+        "tune": 6.5,
+        "lo": 68,
+        "hi": 71
+      },
+      {
+        "file": "SF/full_grand/08_Cs5.ogg",
+        "root": 73,
+        "tune": 14.8,
+        "lo": 72,
+        "hi": 75
+      },
+      {
+        "file": "SF/full_grand/09_F5.ogg",
+        "root": 77,
+        "tune": 5.1,
+        "lo": 76,
+        "hi": 79
+      },
+      {
+        "file": "SF/full_grand/10_As5.ogg",
+        "root": 82,
+        "tune": 6.6,
+        "lo": 80,
+        "hi": 84
+      },
+      {
+        "file": "SF/full_grand/11_D6.ogg",
+        "root": 86,
+        "tune": 5.9,
+        "lo": 85,
+        "hi": 88
+      },
+      {
+        "file": "SF/full_grand/12_Fs6.ogg",
+        "root": 90,
+        "tune": 7.7,
+        "lo": 89,
+        "hi": 92
+      },
+      {
+        "file": "SF/full_grand/13_B6.ogg",
+        "root": 95,
+        "tune": 10.2,
+        "lo": 93,
+        "hi": 99
+      },
+      {
+        "file": "SF/full_grand/14_G7.ogg",
+        "root": 103,
+        "tune": -1180.0,
+        "lo": 100,
+        "hi": 108
+      }
+    ]
+  },
+  "params": {
+    "amp.attack": 1,
+    "amp.decay": 4000,
+    "amp.sustain": 1.0,
+    "amp.release": 500,
+    "voice.mode": "poly"
+  }
+}

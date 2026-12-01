@@ -1,0 +1,221 @@
+{
+  "name": "Piano - Lo-Fi Drama Lo-Fi",
+  "category": "Piano",
+  "group": "Pianos lo-fi",
+  "tags": [
+    "piano",
+    "soundfont",
+    "multi",
+    "lo-fi",
+    "synthé à base d'échantillons"
+  ],
+  "sound": {
+    "source": "multi",
+    "rootNote": -1,
+    "transpose": 0,
+    "zones": [
+      {
+        "file": "SF/lo_fi_drama/00_C8.ogg",
+        "root": 108,
+        "tune": -7595.2,
+        "lo": 21,
+        "hi": 23,
+        "loopStart": 19195,
+        "loopEnd": 32233
+      },
+      {
+        "file": "SF/lo_fi_drama/01_Gs2.ogg",
+        "root": 44,
+        "tune": -1195.2,
+        "lo": 21,
+        "hi": 47,
+        "loopStart": 19195,
+        "loopEnd": 32233
+      },
+      {
+        "file": "SF/lo_fi_drama/02_Cs1.ogg",
+        "root": 25,
+        "tune": 1202.9,
+        "lo": 24,
+        "hi": 29,
+        "loopStart": 27139,
+        "loopEnd": 35787
+      },
+      {
+        "file": "SF/lo_fi_drama/03_F1.ogg",
+        "root": 29,
+        "tune": 1204.6,
+        "lo": 30,
+        "hi": 33,
+        "loopStart": 29000,
+        "loopEnd": 39565
+      },
+      {
+        "file": "SF/lo_fi_drama/04_C2.ogg",
+        "root": 36,
+        "tune": 1203.3,
+        "lo": 34,
+        "hi": 38,
+        "loopStart": 28649,
+        "loopEnd": 35660
+      },
+      {
+        "file": "SF/lo_fi_drama/05_G2.ogg",
+        "root": 43,
+        "tune": 1202.4,
+        "lo": 39,
+        "hi": 46,
+        "loopStart": 23610,
+        "loopEnd": 35589
+      },
+      {
+        "file": "SF/lo_fi_drama/06_C3.ogg",
+        "root": 48,
+        "tune": 1201.6,
+        "lo": 47,
+        "hi": 52
+      },
+      {
+        "file": "SF/lo_fi_drama/07_F3.ogg",
+        "root": 53,
+        "tune": -1195.4,
+        "lo": 52,
+        "hi": 55,
+        "loopStart": 29000,
+        "loopEnd": 39565
+      },
+      {
+        "file": "SF/lo_fi_drama/08_Fs3.ogg",
+        "root": 54,
+        "tune": 1207.6,
+        "lo": 53,
+        "hi": 57
+      },
+      {
+        "file": "SF/lo_fi_drama/09_C4.ogg",
+        "root": 60,
+        "tune": -1196.7,
+        "lo": 58,
+        "hi": 59,
+        "loopStart": 28649,
+        "loopEnd": 35660
+      },
+      {
+        "file": "SF/lo_fi_drama/10_C4.ogg",
+        "root": 60,
+        "tune": 1203.9,
+        "lo": 58,
+        "hi": 63
+      },
+      {
+        "file": "SF/lo_fi_drama/11_F4.ogg",
+        "root": 65,
+        "tune": 1205.1,
+        "lo": 64,
+        "hi": 68
+      },
+      {
+        "file": "SF/lo_fi_drama/12_G4.ogg",
+        "root": 67,
+        "tune": -1197.6,
+        "lo": 65,
+        "hi": 70,
+        "loopStart": 23610,
+        "loopEnd": 35589
+      },
+      {
+        "file": "SF/lo_fi_drama/13_B4.ogg",
+        "root": 71,
+        "tune": 1199.8,
+        "lo": 69,
+        "hi": 70
+      },
+      {
+        "file": "SF/lo_fi_drama/14_C5.ogg",
+        "root": 72,
+        "tune": -1198.4,
+        "lo": 71,
+        "hi": 76
+      },
+      {
+        "file": "SF/lo_fi_drama/15_F5.ogg",
+        "root": 77,
+        "tune": 3.2,
+        "lo": 76,
+        "hi": 79
+      },
+      {
+        "file": "SF/lo_fi_drama/16_G5.ogg",
+        "root": 79,
+        "tune": 1202.5,
+        "lo": 80,
+        "hi": 82
+      },
+      {
+        "file": "SF/lo_fi_drama/17_C6.ogg",
+        "root": 84,
+        "tune": -1196.1,
+        "lo": 82,
+        "hi": 87
+      },
+      {
+        "file": "SF/lo_fi_drama/18_B5.ogg",
+        "root": 83,
+        "tune": 1204.9,
+        "lo": 85,
+        "hi": 88,
+        "loopStart": 14602,
+        "loopEnd": 14833
+      },
+      {
+        "file": "SF/lo_fi_drama/19_F6.ogg",
+        "root": 89,
+        "tune": -1194.9,
+        "lo": 88,
+        "hi": 92
+      },
+      {
+        "file": "SF/lo_fi_drama/20_B6.ogg",
+        "root": 95,
+        "tune": -1200.2,
+        "lo": 93,
+        "hi": 94
+      },
+      {
+        "file": "SF/lo_fi_drama/21_B6.ogg",
+        "root": 95,
+        "tune": -1200.2,
+        "lo": 95,
+        "hi": 99
+      },
+      {
+        "file": "SF/lo_fi_drama/22_F7.ogg",
+        "root": 101,
+        "tune": 3.2,
+        "lo": 100,
+        "hi": 103
+      },
+      {
+        "file": "SF/lo_fi_drama/23_G7.ogg",
+        "root": 103,
+        "tune": -1197.5,
+        "lo": 104,
+        "hi": 106
+      }
+    ]
+  },
+  "params": {
+    "amp.attack": 1,
+    "amp.decay": 4000,
+    "amp.sustain": 0.2,
+    "amp.release": 650,
+    "voice.mode": "poly",
+    "reverb.mix": 0.14,
+    "filter": 3000,
+    "drive.on": true,
+    "drive.gain": 0.3,
+    "drive.mix": 0.35,
+    "chorus.on": true,
+    "chorus.mix": 0.2
+  }
+}

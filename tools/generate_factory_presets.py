@@ -320,6 +320,15 @@ for _p in P:
     if _p["category"] == "Synth" and _kind == "pad": _p["category"] = "Pads"
     if _p["category"] == "Synth" and _kind == "lead": _p["category"] = "Leads"
 
+# v0.5.0 : instruments à base d'échantillons (one-shots + soundfonts) — fabriqués par tools/build_sample_library.py
+_SAMPLES = os.path.join(os.path.dirname(__file__), "sample_presets.json")
+if os.path.exists(_SAMPLES):
+    with open(_SAMPLES, encoding="utf-8") as _f:
+        P += json.load(_f)
+# son de remplacement pour l'aperçu en ligne (le navigateur ne charge pas les échantillons)
+PREVIEW = {"Piano": "felt", "Suitcase": "ep", "Organ": "hammond", "Bass": "fbass", "808": "808", "Sub": "sub", "Strings": "strings",
+           "Brass": "brass", "Winds": "flute", "Chords": "kspluck", "Synth": "pluck", "Leads": "lead", "Mallets": "marimba", "Pads": "pad"}
+
 def slug(s):
     return re.sub(r"[^a-z0-9]+", "_", s.lower()).strip("_")
 
@@ -334,5 +343,11 @@ if __name__ == "__main__":
     ui = os.path.join(os.path.dirname(__file__), "..", "ui", "presets.js")
     with open(ui, "w", encoding="utf-8") as f:
         f.write("// Généré par tools/generate_factory_presets.py — ne pas modifier à la main\n")
-        f.write("window.TG_FACTORY=" + json.dumps(P, ensure_ascii=False) + ";\n")
+        UI = []
+        for p in P:
+            q = dict(p); q["sound"] = {k: v for k, v in p["sound"].items() if k != "zones"}
+            if not q["sound"]["source"].startswith("factory"):
+                q["sound"]["source"] = "factory:" + PREVIEW.get(p["category"], "ep") + ":0"; q["sample"] = True
+            UI.append(q)
+        f.write("window.TG_FACTORY=" + json.dumps(UI, ensure_ascii=False) + ";\n")
     print(len(P), "presets")

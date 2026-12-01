@@ -1,0 +1,133 @@
+{
+  "name": "Brass - Section Studio",
+  "category": "Brass",
+  "group": "Sections",
+  "tags": [
+    "brass",
+    "soundfont",
+    "multi"
+  ],
+  "sound": {
+    "source": "multi",
+    "rootNote": -1,
+    "transpose": 0,
+    "zones": [
+      {
+        "file": "SF/section_studio/00_C3.ogg",
+        "root": 48,
+        "tune": -6.1,
+        "lo": 12,
+        "hi": 52,
+        "loopStart": 26024,
+        "loopEnd": 100424
+      },
+      {
+        "file": "SF/section_studio/01_C4.ogg",
+        "root": 60,
+        "tune": -6.1,
+        "lo": 24,
+        "hi": 64,
+        "loopStart": 26024,
+        "loopEnd": 100424
+      },
+      {
+        "file": "SF/section_studio/02_G3.ogg",
+        "root": 55,
+        "tune": 1198.5,
+        "lo": 53,
+        "hi": 58,
+        "loopStart": 20098,
+        "loopEnd": 75980
+      },
+      {
+        "file": "SF/section_studio/03_C4.ogg",
+        "root": 60,
+        "tune": 1200.5,
+        "lo": 59,
+        "hi": 61,
+        "loopStart": 12470,
+        "loopEnd": 75565
+      },
+      {
+        "file": "SF/section_studio/04_E4.ogg",
+        "root": 64,
+        "tune": 1197.5,
+        "lo": 62,
+        "hi": 65,
+        "loopStart": 27625,
+        "loopEnd": 77692
+      },
+      {
+        "file": "SF/section_studio/05_G4.ogg",
+        "root": 67,
+        "tune": -1.5,
+        "lo": 65,
+        "hi": 70,
+        "loopStart": 20098,
+        "loopEnd": 75980
+      },
+      {
+        "file": "SF/section_studio/06_G4.ogg",
+        "root": 67,
+        "tune": 1199.3,
+        "lo": 66,
+        "hi": 70,
+        "loopStart": 19482,
+        "loopEnd": 67169
+      },
+      {
+        "file": "SF/section_studio/07_C5.ogg",
+        "root": 72,
+        "tune": 0.5,
+        "lo": 71,
+        "hi": 73,
+        "loopStart": 12470,
+        "loopEnd": 75565
+      },
+      {
+        "file": "SF/section_studio/08_C5.ogg",
+        "root": 72,
+        "tune": 1200.1,
+        "lo": 71,
+        "hi": 96,
+        "loopStart": 22580,
+        "loopEnd": 62046
+      },
+      {
+        "file": "SF/section_studio/09_E5.ogg",
+        "root": 76,
+        "tune": -2.5,
+        "lo": 74,
+        "hi": 77,
+        "loopStart": 27625,
+        "loopEnd": 77692
+      },
+      {
+        "file": "SF/section_studio/10_G5.ogg",
+        "root": 79,
+        "tune": -0.7,
+        "lo": 78,
+        "hi": 82,
+        "loopStart": 19482,
+        "loopEnd": 67169
+      },
+      {
+        "file": "SF/section_studio/11_C6.ogg",
+        "root": 84,
+        "tune": 0.1,
+        "lo": 83,
+        "hi": 108,
+        "loopStart": 22580,
+        "loopEnd": 62046
+      }
+    ]
+  },
+  "params": {
+    "amp.attack": 8,
+    "amp.decay": 400,
+    "amp.sustain": 1.0,
+    "amp.release": 280,
+    "voice.mode": "poly",
+    "reverb.mix": 0.12
+  }
+}

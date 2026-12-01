@@ -14,6 +14,7 @@ struct SoundData
     bool loopable = false;            // son tenu (pad, sub…) : boucle possible
     bool is808 = false;
     int loopStart = -1, loopEnd = -1; // boucle de sustain (instruments tenus : cordes, cuivres…)
+    float tuneCents = 0.f;            // hauteur réelle = rootNote + tuneCents/100 (échantillons)
     juce::String name;
 };
 

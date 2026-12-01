@@ -1,0 +1,31 @@
+{
+  "name": "Mallets - Xylo Jouet 01 Dream",
+  "category": "Mallets",
+  "group": "Xylophone",
+  "tags": [
+    "xylo",
+    "xylophone",
+    "sample",
+    "dream",
+    "synthé à base d'échantillons"
+  ],
+  "sound": {
+    "source": "file:OS/xylophone/cymatics_toy_xylophone_1_Gs6.ogg",
+    "rootNote": 92,
+    "tune": 26.0,
+    "transpose": 0
+  },
+  "params": {
+    "amp.attack": 0.5,
+    "amp.decay": 4000,
+    "amp.sustain": 1.0,
+    "amp.release": 600,
+    "voice.mode": "poly",
+    "reverb.mix": 0.4,
+    "reverb.size": 0.8,
+    "delay.on": true,
+    "delay.mix": 0.18,
+    "chorus.on": true,
+    "chorus.mix": 0.25
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Synth - Synth 02",
+  "category": "Synth",
+  "group": "One-shots",
+  "tags": [
+    "synth",
+    "synth",
+    "sample"
+  ],
+  "sound": {
+    "source": "file:OS/synth/sound_1_F5.ogg",
+    "rootNote": 77,
+    "tune": -2.0,
+    "transpose": 0
+  },
+  "params": {
+    "amp.attack": 1,
+    "amp.decay": 4000,
+    "amp.sustain": 1.0,
+    "amp.release": 500,
+    "voice.mode": "poly"
+  }
+}

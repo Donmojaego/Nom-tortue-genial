@@ -1,0 +1,24 @@
+{
+  "name": "Brass - Cuivres Hit Ensemble 03",
+  "category": "Brass",
+  "group": "One-shots",
+  "tags": [
+    "cuivres",
+    "cuivres brass",
+    "sample"
+  ],
+  "sound": {
+    "source": "file:OS/cuivres_brass/ls_hhi_brass_ensemble_hits_3_C5.ogg",
+    "rootNote": 72,
+    "tune": 6.0,
+    "transpose": 0
+  },
+  "params": {
+    "amp.attack": 8,
+    "amp.decay": 400,
+    "amp.sustain": 1.0,
+    "amp.release": 280,
+    "voice.mode": "poly",
+    "reverb.mix": 0.12
+  }
+}

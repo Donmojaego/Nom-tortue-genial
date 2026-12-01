@@ -1,0 +1,68 @@
+{
+  "name": "Winds - Sax Solo Multi",
+  "category": "Winds",
+  "group": "Bois à anche",
+  "tags": [
+    "sax",
+    "saxophone",
+    "sample",
+    "multi"
+  ],
+  "sound": {
+    "source": "multi",
+    "rootNote": -1,
+    "transpose": 0,
+    "zones": [
+      {
+        "file": "OS/saxophone_ls_hhi_saxophone_solo/A3.ogg",
+        "root": 57,
+        "tune": -4.0,
+        "lo": 45,
+        "hi": 62
+      },
+      {
+        "file": "OS/saxophone_ls_hhi_saxophone_solo/G4.ogg",
+        "root": 67,
+        "tune": 3.0,
+        "lo": 63,
+        "hi": 68
+      },
+      {
+        "file": "OS/saxophone_ls_hhi_saxophone_solo/A4.ogg",
+        "root": 69,
+        "tune": -4.0,
+        "lo": 69,
+        "hi": 70
+      },
+      {
+        "file": "OS/saxophone_ls_hhi_saxophone_solo/C5.ogg",
+        "root": 72,
+        "tune": -32.0,
+        "lo": 71,
+        "hi": 73
+      },
+      {
+        "file": "OS/saxophone_ls_hhi_saxophone_solo/D5.ogg",
+        "root": 74,
+        "tune": -7.0,
+        "lo": 74,
+        "hi": 81
+      },
+      {
+        "file": "OS/saxophone_ls_hhi_saxophone_solo/E6.ogg",
+        "root": 88,
+        "tune": 16.0,
+        "lo": 82,
+        "hi": 100
+      }
+    ]
+  },
+  "params": {
+    "amp.attack": 8,
+    "amp.decay": 400,
+    "amp.sustain": 1.0,
+    "amp.release": 280,
+    "voice.mode": "poly",
+    "reverb.mix": 0.12
+  }
+}

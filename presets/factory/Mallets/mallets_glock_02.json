@@ -1,0 +1,24 @@
+{
+  "name": "Mallets - Glock 02",
+  "category": "Mallets",
+  "group": "Glockenspiel",
+  "tags": [
+    "glock",
+    "glockenspiel",
+    "sample"
+  ],
+  "sound": {
+    "source": "file:OS/glockenspiel/glock_2_C7.ogg",
+    "rootNote": 96,
+    "tune": 35.0,
+    "transpose": 0
+  },
+  "params": {
+    "amp.attack": 0.5,
+    "amp.decay": 4000,
+    "amp.sustain": 1.0,
+    "amp.release": 600,
+    "voice.mode": "poly",
+    "reverb.mix": 0.15
+  }
+}

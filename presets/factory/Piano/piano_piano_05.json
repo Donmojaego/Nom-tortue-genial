@@ -1,0 +1,23 @@
+{
+  "name": "Piano - Piano 05",
+  "category": "Piano",
+  "group": "One-shots",
+  "tags": [
+    "piano",
+    "piano",
+    "sample"
+  ],
+  "sound": {
+    "source": "file:OS/piano/keys_2_A1.ogg",
+    "rootNote": 33,
+    "tune": -10.0,
+    "transpose": 0
+  },
+  "params": {
+    "amp.attack": 1,
+    "amp.decay": 4000,
+    "amp.sustain": 1.0,
+    "amp.release": 500,
+    "voice.mode": "poly"
+  }
+}

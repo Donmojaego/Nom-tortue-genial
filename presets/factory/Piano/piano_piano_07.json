@@ -1,0 +1,23 @@
+{
+  "name": "Piano - Piano 07",
+  "category": "Piano",
+  "group": "One-shots",
+  "tags": [
+    "piano",
+    "piano",
+    "sample"
+  ],
+  "sound": {
+    "source": "file:OS/piano/piano_2_C4.ogg",
+    "rootNote": 60,
+    "tune": 15.0,
+    "transpose": 0
+  },
+  "params": {
+    "amp.attack": 1,
+    "amp.decay": 4000,
+    "amp.sustain": 1.0,
+    "amp.release": 500,
+    "voice.mode": "poly"
+  }
+}

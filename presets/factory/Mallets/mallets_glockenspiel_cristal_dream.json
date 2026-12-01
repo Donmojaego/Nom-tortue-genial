@@ -1,0 +1,122 @@
+{
+  "name": "Mallets - Glockenspiel Cristal Dream",
+  "category": "Mallets",
+  "group": "Glockenspiel",
+  "tags": [
+    "mallets",
+    "soundfont",
+    "multi",
+    "dream",
+    "synthé à base d'échantillons"
+  ],
+  "sound": {
+    "source": "multi",
+    "rootNote": -1,
+    "transpose": 0,
+    "zones": [
+      {
+        "file": "SF/glockenspiel_cristal/00_G5.ogg",
+        "root": 79,
+        "tune": -0.0,
+        "lo": 72,
+        "hi": 80,
+        "loopStart": 178133,
+        "loopEnd": 183553
+      },
+      {
+        "file": "SF/glockenspiel_cristal/01_A5.ogg",
+        "root": 81,
+        "tune": -0.0,
+        "lo": 81,
+        "hi": 82,
+        "loopStart": 169295,
+        "loopEnd": 173076
+      },
+      {
+        "file": "SF/glockenspiel_cristal/02_C6.ogg",
+        "root": 84,
+        "tune": -0.0,
+        "lo": 83,
+        "hi": 85,
+        "loopStart": 178338,
+        "loopEnd": 179969
+      },
+      {
+        "file": "SF/glockenspiel_cristal/03_D6.ogg",
+        "root": 86,
+        "tune": -0.0,
+        "lo": 86,
+        "hi": 87,
+        "loopStart": 143459,
+        "loopEnd": 149761
+      },
+      {
+        "file": "SF/glockenspiel_cristal/04_F6.ogg",
+        "root": 89,
+        "tune": -0.0,
+        "lo": 88,
+        "hi": 90,
+        "loopStart": 142914,
+        "loopEnd": 144481
+      },
+      {
+        "file": "SF/glockenspiel_cristal/05_G6.ogg",
+        "root": 91,
+        "tune": -0.0,
+        "lo": 91,
+        "hi": 93,
+        "loopStart": 197921,
+        "loopEnd": 200182
+      },
+      {
+        "file": "SF/glockenspiel_cristal/06_B6.ogg",
+        "root": 95,
+        "tune": -0.0,
+        "lo": 94,
+        "hi": 96,
+        "loopStart": 181324,
+        "loopEnd": 184826
+      },
+      {
+        "file": "SF/glockenspiel_cristal/07_D7.ogg",
+        "root": 98,
+        "tune": -0.0,
+        "lo": 97,
+        "hi": 100,
+        "loopStart": 178456,
+        "loopEnd": 180617
+      },
+      {
+        "file": "SF/glockenspiel_cristal/08_G7.ogg",
+        "root": 103,
+        "tune": -0.0,
+        "lo": 101,
+        "hi": 104,
+        "loopStart": 120976,
+        "loopEnd": 122134
+      },
+      {
+        "file": "SF/glockenspiel_cristal/09_B7.ogg",
+        "root": 107,
+        "tune": -0.0,
+        "lo": 105,
+        "hi": 113,
+        "loopStart": 115046,
+        "loopEnd": 116342
+      }
+    ]
+  },
+  "params": {
+    "amp.attack": 0.5,
+    "amp.decay": 4000,
+    "amp.sustain": 1.0,
+    "amp.release": 600,
+    "voice.mode": "poly",
+    "reverb.mix": 0.4,
+    "reverb.size": 0.8,
+    "delay.on": true,
+    "delay.mix": 0.18,
+    "chorus.on": true,
+    "chorus.mix": 0.25
+  }
+}

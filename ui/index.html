@@ -579,7 +579,8 @@ function toggleBtn(key,label,cls="btn"){const b=btn(label,cls,{"aria-pressed":St
 
 // Studio
 const GROUP_ORDER=["Flûtes","Bois à anche","Anches libres","Autres vents","Trompettes","Cors & bugles","Trombones & tubas","Sections","Saxophones",
- "Hammond","Orgue à tuyaux","Orgue transistor","Harpe","Banjo","Clavecin","Ukulélés","Xylophone","Vibraphone","Marimba","Kalimba","Glockenspiel"];
+ "Hammond","Orgue à tuyaux","Orgue transistor","Harpe","Banjo","Clavecin","Ukulélés","Xylophone","Vibraphone","Marimba","Kalimba","Glockenspiel",
+ "Pianos à queue","Pianos électriques","Pianos lo-fi","Guitares","Guimbarde","Koto & Sitar","Plucks","Cloches","Percussions","Boîte à musique","Multi-échantillons","One-shots"];
 function groupRank(g){if(!g)return 999;const i=GROUP_ORDER.indexOf(g);return i<0?500:i}
 // synonymes français / anglais pour la recherche
 const SYNONYMS=[["orgue","organ"],["cuivres","cuivre","brass"],["percussions mélodiques","percussion mélodique","mallets","mallet"],
@@ -746,12 +747,13 @@ function buildPhysique(){
   const modes=abs(document.createElement("div"),{left:"20px",top:"60px",display:"flex",gap:"8px"});
   [["poly","Poly"],["mono","Mono"],["legato","Legato"]].forEach(([m,l])=>{const x=btn(l,"btn",{"aria-pressed":String(choice["voice.mode"]===m),"data-choice":"voice.mode","data-value":m});x.onclick=()=>setChoice("voice.mode",m);modes.appendChild(x)});v.appendChild(modes);
   [["glide",330],["strum",450],["808.decay",570],["velocity",690],["filter",810],["filter.hp",930],["filter.res",1050]].forEach(([id,x])=>place(v,knob(id,58),x,22));
-  const hint=abs(document.createElement("div"),{left:"20px",top:"112px",fontSize:"12px",opacity:".7",width:"290px",lineHeight:"1.5"});hint.textContent="En Mono/Legato, enchaîne deux notes au clavier (Keys) pour entendre le glide de l'808.";v.appendChild(hint);
+  const hint=abs(document.createElement("div"),{left:"20px",top:"112px",fontSize:"12px",opacity:".7",width:"290px",lineHeight:"1.5"});hint.textContent="En Mono/Legato, enchaîne deux notes (clavier MIDI ou clavier de l'ordinateur) pour entendre le glide de l'808.";v.appendChild(hint);
 }
 // Attaque
 function buildAttaque(){const b=$("#att-knobs");b.innerHTML="";["transient.punch","transient.attack","transient.hold","transient.sustain","transient.mix"].forEach((id,i)=>place(b,knob(id,70),40+i*160,24))}
 // Paramètres
 let zoom=store.get("zoom",100);
+const LIC=(()=>{try{const d=window.__JUCE__&&window.__JUCE__.initialisationData&&window.__JUCE__.initialisationData.licence;return (Array.isArray(d)?d[0]:d)||{enabled:false,state:"disabled"}}catch(e){return {enabled:false,state:"disabled"}}})();
 function buildSettings(){
   const s=$("#settings");const theme=document.body.dataset.theme;const sr=A?A.ctx.sampleRate:null;
   const card=(html)=>`<div class="box" style="position:relative;padding:18px 20px;margin-bottom:12px">${html}</div>`;
@@ -772,7 +774,10 @@ function buildSettings(){
      Emplacement des banques : <code>${NATIVE&&hostInfo.installFolder?hostInfo.installFolder+'\\Samples':'C:\\Program Files\\TortueGenial\\Samples'}</code> <button class="btn" style="padding:3px 10px">Changer…</button><br>
      <button class="btn" style="padding:4px 12px">Rechercher les fichiers manquants</button>
      <div class="diag" id="diag" style="margin-top:8px"></div></div></details>`)+
-   card(`<div class="roomlabs"><div class="rl-mark">RL</div><div><b>Tortue Génial</b> v0.1 aperçu<br><span style="font-size:12px;opacity:.75">Développé par Room Labs · © 2026 · Fonctionne 100 % hors ligne, sans compte</span></div></div>`);
+   card(`<h3>🔑 Licence</h3><div style="font-size:13.5px;line-height:1.7">${LIC.enabled?(LIC.state==="activated"?"Licence activée sur cet ordinateur.":"Licence non activée."):"Version complète — aucune activation nécessaire pour le moment."}
+     <br><span style="font-size:12px;opacity:.7">L'activation Room Labs (Moonbase) arrivera dans une prochaine version : une seule fois en ligne, puis tout fonctionne hors ligne.</span>
+     <div class="rowline" style="margin-top:8px;gap:10px"><a class="btn ghost" href="https://www.7throomlabsaudio.com" target="_blank" rel="noopener">www.7throomlabsaudio.com</a><a class="btn ghost" href="https://roomlabsaudio.com/plugins" target="_blank" rel="noopener">roomlabsaudio.com/plugins</a></div></div>`)+
+   card(`<div class="roomlabs"><div class="rl-mark">RL</div><div><b>Tortue Génial</b> v${(NATIVE&&hostInfo.version)||"0.5.0"}<br><span style="font-size:12px;opacity:.75">Développé par Room Labs · © 2026 Room Labs Audio · ℗ 2026 Room Labs Audio · Fonctionne 100 % hors ligne, sans compte</span></div></div>`);
   $("#poly").onchange=e=>store.set("polyphony",+e.target.value);$("#outmode").onchange=e=>setChoice("output.mode",e.target.value);refreshChoices();
   $("#zm").onclick=()=>setZoom(zoom-10);$("#zp").onclick=()=>setZoom(zoom+10);$("#zr").onclick=()=>setZoom(100);
   s.querySelectorAll("#themes button").forEach(b=>b.onclick=()=>setTheme(b.dataset.theme));
@@ -786,7 +791,7 @@ function buildSettings(){
 }
 function diag(){const d=$("#diag");if(!d)return;
   if(NATIVE){d.innerHTML=`Moteur : plugin · ${hostInfo.sampleRate||"?"} Hz · tempo ${Math.round(hostInfo.bpm||0)} BPM<br>Voix actives : ${hostInfo.voices||0}<br>Dossier : ${hostInfo.installFolder||"—"}<br>Version : ${hostInfo.version||"?"}`;return}const mem=performance.memory?Math.round(performance.memory.usedJSHeapSize/1048576)+" Mo (navigateur)":"—";
-  d.innerHTML=`Moteur : ${A?"Web Audio actif · "+A.ctx.sampleRate+" Hz · latence "+Math.round((A.ctx.baseLatency||0)*1000)+" ms":"inactif (touche un pad)"}<br>Mémoire : ${mem}<br>Voix actives : —<br>Version interface : 0.1.0-preview`}
+  d.innerHTML=`Moteur : ${A?"Web Audio actif · "+A.ctx.sampleRate+" Hz · latence "+Math.round((A.ctx.baseLatency||0)*1000)+" ms":"inactif (touche un pad)"}<br>Mémoire : ${mem}<br>Voix actives : —<br>Version interface : 0.5.0-preview`}
 
 /* =============== Navigation, thèmes, zoom =============== */
 const TAB_LABEL={studio:"Studio",session:"Session",carapace:"Carapace",effets:"Effets",physique:"Physique",attaque:"Attaque",parametres:"Paramètres"};

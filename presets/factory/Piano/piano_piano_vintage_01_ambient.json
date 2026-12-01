@@ -1,0 +1,29 @@
+{
+  "name": "Piano - Piano Vintage 01 Ambient",
+  "category": "Piano",
+  "group": "One-shots",
+  "tags": [
+    "piano",
+    "piano",
+    "sample",
+    "ambient",
+    "synthé à base d'échantillons"
+  ],
+  "sound": {
+    "source": "file:OS/piano/piano_vintage_1_C4.ogg",
+    "rootNote": 60,
+    "tune": 12.0,
+    "transpose": 0
+  },
+  "params": {
+    "amp.attack": 180,
+    "amp.decay": 4000,
+    "amp.sustain": 1.0,
+    "amp.release": 2200,
+    "voice.mode": "poly",
+    "reverb.mix": 0.45,
+    "reverb.size": 0.85,
+    "reverb.decay": 4.5,
+    "width": 1.4
+  }
+}

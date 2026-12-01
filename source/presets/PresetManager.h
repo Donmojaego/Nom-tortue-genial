@@ -13,6 +13,8 @@ struct Preset
     juce::String source;      // "factory:808:2", "factory-kit:0", "file:Bass/finger_A1.flac"
     int rootNote = -1;        // -1 : celle du son
     int transpose = 0;
+    float tuneCents = 0.f;    // justesse de l'échantillon (one-shots analysés)
+    juce::var zones;          // source "multi" : [{file, root, tune, lo, hi, loopStart, loopEnd}]
     juce::var params;         // objet { "amp.attack": 2, "delay.on": true, "voice.mode": "legato", ... }
     juce::File file;          // vide pour les presets d'usine embarqués
     juce::String bank = "Usine";
@@ -53,6 +55,7 @@ public:
 private:
     SoundPtr factorySound (const juce::String& kind, int variant);
     SoundPtr loadFile (const juce::File& f);
+    std::shared_ptr<SoundData> readFile (const juce::File& f);
     void addFromJson (const juce::String& json, const juce::File& file);
     void scanBank (const juce::File& folder);
     juce::StringArray loadBankFolders() const;

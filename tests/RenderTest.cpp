@@ -497,6 +497,96 @@ int main (int argc, char** argv)
                juce::String (juce::CharPointer_UTF8 ("Ancien preset de la v0.1 rappelé et joué (Suitcase - Roshi Warm Rhodes)")));
     }
 
+    // ---------- v0.5.0 : bibliothèque d'échantillons (one-shots + soundfonts en Ogg), niveau −2 dB, RAM ----------
+    report.add (juce::String (juce::CharPointer_UTF8 ("\n## v0.5.0 — échantillons, niveau de sortie, mémoire")));
+    {
+        TortueGenialProcessor proc;
+        proc.setRateAndBufferSizeDetails (sr, block);
+        proc.prepareToPlay (sr, block);
+        int samplePresets = 0, loaded = 0, base = 0, inTune = 0;
+        size_t maxBytes = 0, sumBytes = 0; juce::String biggest;
+        juce::StringArray missing, offPitch;
+        const auto& all = proc.presets.all();
+        for (size_t i = 0; i < all.size(); ++i)
+        {
+            const auto& pr = all[i];
+            const bool multi = pr.source == "multi";
+            if (! multi && ! pr.source.startsWith ("file:")) continue;
+            ++samplePresets;
+            auto inst = proc.presets.buildInstrument (pr);
+            size_t bytes = 0;
+            bool ok = false;
+            if (multi)
+            {
+                const int expected = pr.zones.getArray() != nullptr ? pr.zones.getArray()->size() : 0;
+                ok = expected > 0 && (int) inst->zones.size() == expected;
+                for (auto& z : inst->zones) bytes += (size_t) z.sound->audio.getNumChannels() * (size_t) z.sound->audio.getNumSamples() * sizeof (float);
+            }
+            else
+            {
+                ok = inst->main != nullptr && pr.source.contains (inst->main->name);
+                if (inst->main != nullptr) bytes = (size_t) inst->main->audio.getNumChannels() * (size_t) inst->main->audio.getNumSamples() * sizeof (float);
+            }
+            if (ok) ++loaded; else missing.add (pr.name);
+            sumBytes += bytes;
+            if (bytes > maxBytes) { maxBytes = bytes; biggest = pr.name; }
+
+            // justesse : presets de base seulement (les variantes utilisent les mêmes fichiers)
+            if (pr.tags.joinIntoString (",").contains (juce::CharPointer_UTF8 ("synthé à base"))) continue;
+            ++base;
+            proc.loadPreset ((int) i);
+            setParam (proc, "reverb.on", 0.f); setParam (proc, "delay.on", 0.f); setParam (proc, "chorus.on", 0.f); setParam (proc, "lfo.depth", 0.f);
+            const int note = (pr.category == "Bass" || pr.category == "808" || pr.category == "Sub") ? 48 : 60;
+            auto out = render (proc, sr, block, 0.9, { { 0, juce::MidiMessage::noteOn (1, note, (juce::uint8) 100) }, { (int) (sr * 0.8), juce::MidiMessage::noteOff (1, note) } });
+            const double expect = 440.0 * std::pow (2.0, (note - 69) / 12.0);
+            const double f0 = pitchHz (out, (int) (sr * 0.12), (int) (sr * 0.1), sr);
+            const double cents = f0 > 0 ? 1200.0 * std::log2 (f0 / expect) : 9999;
+            const double oct = std::round (cents / 1200.0);
+            if (finite (out) && std::abs (cents - 1200.0 * oct) < 35.0 && std::abs (oct) <= 2) ++inTune;
+            else offPitch.add (pr.name + " (" + (f0 > 0 ? juce::String (juce::roundToInt (cents)) + " c" : juce::String ("?")) + ")");
+        }
+        check (samplePresets >= 300 && loaded == samplePresets, juce::String (loaded) + "/" + juce::String (samplePresets)
+               + juce::String (juce::CharPointer_UTF8 (" presets à base d'échantillons chargés (tous les fichiers Ogg trouvés)"))
+               + (missing.isEmpty() ? juce::String() : " — manquants : " + missing.joinIntoString (", ")));
+        // percussions, guimbardes, sons de cloche… n'ont pas toujours une hauteur mesurable : 85 % minimum
+        check (inTune >= base * 85 / 100, juce::String (inTune) + "/" + juce::String (base)
+               + juce::String (juce::CharPointer_UTF8 (" instruments échantillonnés justes à ±35 cents (note jouée = note entendue)"))
+               + (offPitch.isEmpty() ? juce::String() : juce::String (juce::CharPointer_UTF8 (" — hauteur non mesurable ou hors tolérance : ")) + offPitch.joinIntoString (", ")));
+        report.add (juce::String (juce::CharPointer_UTF8 ("- Mémoire vive : instrument le plus lourd « ")) + biggest + juce::String (juce::CharPointer_UTF8 (" » = "))
+                    + juce::String ((double) maxBytes / 1048576.0, 1) + juce::String (juce::CharPointer_UTF8 (" Mo ; moyenne ")) + juce::String ((double) sumBytes / juce::jmax (1, samplePresets) / 1048576.0, 1)
+                    + juce::String (juce::CharPointer_UTF8 (" Mo. Seul le preset chargé est en mémoire.")));
+
+        // niveau de sortie (−2 dB) : crête et RMS d'un panel, puis Volume +6 dB toujours possible
+        const char* panel[] { "Suitcase - Roshi Warm Rhodes", "Piano - Felt Kame Night", "Piano - Grand Italien", "Brass - Section Studio",
+                              "Leads - Soft Lead", "Pads - Soft Pad", "Organ - Hammond Rock", "Mallets - Marimba Multi" };
+        float worstPeak = 0.f; juce::StringArray lv;
+        for (auto* nm : panel)
+        {
+            const int idx = proc.presets.indexOf (juce::String (juce::CharPointer_UTF8 (nm)));
+            if (idx < 0) continue;
+            proc.loadPreset (idx);
+            std::vector<std::pair<int, juce::MidiMessage>> ev;
+            for (int n : { 48, 55, 60, 64 }) ev.push_back ({ 0, juce::MidiMessage::noteOn (1, n, (juce::uint8) 110) });
+            for (int n : { 48, 55, 60, 64 }) ev.push_back ({ (int) (sr * 1.5), juce::MidiMessage::noteOff (1, n) });
+            auto out = render (proc, sr, block, 2.0, ev);
+            const float pk = out.getMagnitude (0, out.getNumSamples());
+            worstPeak = juce::jmax (worstPeak, pk);
+            lv.add (juce::String (juce::CharPointer_UTF8 (nm)) + " : crête " + juce::String (juce::Decibels::gainToDecibels (pk), 1) + " dBFS, RMS "
+                    + juce::String (juce::Decibels::gainToDecibels (rms (out, 0, (int) (sr * 1.5))), 1) + " dBFS");
+        }
+        std::printf ("%s\n", lv.joinIntoString (" | ").toRawUTF8());
+        report.add (juce::String (juce::CharPointer_UTF8 ("- Niveaux (accord de 4 notes, vélocité 110, master −2 dB) :\n  - ")) + lv.joinIntoString ("\n  - "));
+        const int idx = proc.presets.indexOf ("Suitcase - Roshi Warm Rhodes");
+        proc.loadPreset (idx);
+        auto a = render (proc, sr, block, 1.0, { { 0, juce::MidiMessage::noteOn (1, 60, (juce::uint8) 80) } });
+        proc.loadPreset (idx);
+        setParam (proc, "volume", 6.f);
+        auto b = render (proc, sr, block, 1.0, { { 0, juce::MidiMessage::noteOn (1, 60, (juce::uint8) 80) } });
+        const float gainDb = juce::Decibels::gainToDecibels (rms (b, (int) (sr * 0.2), (int) (sr * 0.5)) / juce::jmax (1e-9f, rms (a, (int) (sr * 0.2), (int) (sr * 0.5))));
+        check (worstPeak <= 1.f && gainDb > 5.f, juce::String (juce::CharPointer_UTF8 ("Sortie baissée de 2 dB (crête max du panel ")) + juce::String (juce::Decibels::gainToDecibels (worstPeak), 1)
+               + juce::String (juce::CharPointer_UTF8 (" dBFS) et le compositeur peut remonter : Volume +6 dB = ")) + juce::String (gainDb, 1) + " dB de plus");
+    }
+
     report.insert (0, juce::String (juce::CharPointer_UTF8 ("# Rapport de tests automatiques — Tortue Génial " TG_VERSION_STRING "\n\nSystème : "))
                       + juce::SystemStats::getOperatingSystemName() + juce::String (juce::CharPointer_UTF8 (" · ")) + juce::Time::getCurrentTime().toString (true, true) + "\n");
     report.add (juce::String (juce::CharPointer_UTF8 ("\nRésultat : ")) + juce::String (failures == 0 ? "tous les tests passent" : juce::String (failures) + juce::String (juce::CharPointer_UTF8 (" échec(s)"))));

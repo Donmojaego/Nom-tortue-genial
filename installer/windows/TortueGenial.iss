@@ -41,7 +41,7 @@ Name: "perso"; Description: "Installation personnalisée"; Flags: iscustom
 [Components]
 Name: "vst3"; Description: "Plugin VST3 (FL Studio, Ableton Live…)"; Types: complet perso; Flags: fixed
 Name: "standalone"; Description: "Application autonome (sans DAW)"; Types: complet perso
-Name: "contenu"; Description: "Presets, documentation et licences"; Types: complet perso; Flags: fixed
+Name: "contenu"; Description: "Presets, échantillons (Ogg), documentation et licences"; Types: complet perso; Flags: fixed
 
 [Dirs]
 Name: "{app}\Samples"
@@ -52,6 +52,7 @@ Name: "{app}\Presets"
 Source: "{#BuildDir}\VST3\TortueGenial.vst3\*"; DestDir: "{commonpf64}\Common Files\VST3\TortueGenial.vst3"; Components: vst3; Flags: ignoreversion recursesubdirs createallsubdirs
 Source: "{#BuildDir}\Standalone\TortueGenial.exe"; DestDir: "{app}"; Components: standalone; Flags: ignoreversion
 Source: "..\..\presets\factory\*"; DestDir: "{app}\Presets\Usine"; Components: contenu; Flags: ignoreversion recursesubdirs createallsubdirs
+Source: "..\..\samples\*"; DestDir: "{app}\Samples"; Components: contenu; Flags: ignoreversion recursesubdirs createallsubdirs
 Source: "..\..\docs\LISEZ-MOI.txt"; DestDir: "{app}\Documentation"; Components: contenu; Flags: ignoreversion isreadme
 Source: "..\..\docs\LICENCES.txt"; DestDir: "{app}\Licenses"; Components: contenu; Flags: ignoreversion
 

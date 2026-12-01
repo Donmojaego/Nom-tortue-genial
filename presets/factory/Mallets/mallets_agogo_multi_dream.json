@@ -1,0 +1,96 @@
+{
+  "name": "Mallets - Agogo Multi Dream",
+  "category": "Mallets",
+  "group": "Percussions",
+  "tags": [
+    "agogo",
+    "bells",
+    "sample",
+    "multi",
+    "dream",
+    "synthé à base d'échantillons"
+  ],
+  "sound": {
+    "source": "multi",
+    "rootNote": -1,
+    "transpose": 0,
+    "zones": [
+      {
+        "file": "OS/bells_lpsp_agogo/B1.ogg",
+        "root": 35,
+        "tune": -17.0,
+        "lo": 23,
+        "hi": 46
+      },
+      {
+        "file": "OS/bells_lpsp_agogo/As3.ogg",
+        "root": 58,
+        "tune": 22.0,
+        "lo": 47,
+        "hi": 59
+      },
+      {
+        "file": "OS/bells_lpsp_agogo/C4.ogg",
+        "root": 60,
+        "tune": 2.0,
+        "lo": 60,
+        "hi": 65
+      },
+      {
+        "file": "OS/bells_lpsp_agogo/B4.ogg",
+        "root": 71,
+        "tune": -25.0,
+        "lo": 66,
+        "hi": 71
+      },
+      {
+        "file": "OS/bells_lpsp_agogo/C5.ogg",
+        "root": 72,
+        "tune": 9.0,
+        "lo": 72,
+        "hi": 78
+      },
+      {
+        "file": "OS/bells_lpsp_agogo/C6.ogg",
+        "root": 84,
+        "tune": 10.0,
+        "lo": 79,
+        "hi": 86
+      },
+      {
+        "file": "OS/bells_lpsp_agogo/E6.ogg",
+        "root": 88,
+        "tune": 12.0,
+        "lo": 87,
+        "hi": 88
+      },
+      {
+        "file": "OS/bells_lpsp_agogo/F6.ogg",
+        "root": 89,
+        "tune": 2.0,
+        "lo": 89,
+        "hi": 89
+      },
+      {
+        "file": "OS/bells_lpsp_agogo/Fs6.ogg",
+        "root": 90,
+        "tune": 28.0,
+        "lo": 90,
+        "hi": 102
+      }
+    ]
+  },
+  "params": {
+    "amp.attack": 0.5,
+    "amp.decay": 4000,
+    "amp.sustain": 1.0,
+    "amp.release": 600,
+    "voice.mode": "poly",
+    "reverb.mix": 0.4,
+    "reverb.size": 0.8,
+    "delay.on": true,
+    "delay.mix": 0.18,
+    "chorus.on": true,
+    "chorus.mix": 0.25
+  }
+}

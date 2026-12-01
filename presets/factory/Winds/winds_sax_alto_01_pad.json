@@ -1,0 +1,30 @@
+{
+  "name": "Winds - Sax Alto 01 Pad",
+  "category": "Winds",
+  "group": "Bois à anche",
+  "tags": [
+    "sax",
+    "saxophone",
+    "sample",
+    "pad",
+    "synthé à base d'échantillons"
+  ],
+  "sound": {
+    "source": "file:OS/saxophone/alto_sax_1_Ds5.ogg",
+    "rootNote": 75,
+    "tune": 39.0,
+    "transpose": 0
+  },
+  "params": {
+    "amp.attack": 450,
+    "amp.decay": 400,
+    "amp.sustain": 1.0,
+    "amp.release": 1800,
+    "voice.mode": "poly",
+    "reverb.mix": 0.4,
+    "filter": 4200,
+    "reverb.size": 0.8,
+    "chorus.on": true,
+    "chorus.mix": 0.3
+  }
+}

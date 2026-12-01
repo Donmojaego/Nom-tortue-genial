@@ -1,0 +1,31 @@
+{
+  "name": "Synth - Synth 02 Lo-Fi",
+  "category": "Synth",
+  "group": "One-shots",
+  "tags": [
+    "synth",
+    "synth",
+    "sample",
+    "lo-fi",
+    "synthé à base d'échantillons"
+  ],
+  "sound": {
+    "source": "file:OS/synth/sound_1_F5.ogg",
+    "rootNote": 77,
+    "tune": -2.0,
+    "transpose": 0
+  },
+  "params": {
+    "amp.attack": 1,
+    "amp.decay": 4000,
+    "amp.sustain": 1.0,
+    "amp.release": 500,
+    "voice.mode": "poly",
+    "filter": 3200,
+    "drive.on": true,
+    "drive.gain": 0.3,
+    "drive.mix": 0.35,
+    "chorus.on": true,
+    "chorus.mix": 0.2
+  }
+}

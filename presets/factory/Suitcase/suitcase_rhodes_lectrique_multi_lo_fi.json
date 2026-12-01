@@ -1,0 +1,201 @@
+{
+  "name": "Suitcase - Rhodes Électrique Multi Lo-Fi",
+  "category": "Suitcase",
+  "group": "Multi-échantillons",
+  "tags": [
+    "rhodes",
+    "rhodes epiano",
+    "sample",
+    "multi",
+    "lo-fi",
+    "synthé à base d'échantillons"
+  ],
+  "sound": {
+    "source": "multi",
+    "rootNote": -1,
+    "transpose": 0,
+    "zones": [
+      {
+        "file": "OS/rhodes_epiano_ls_hhi_electric_piano/C2.ogg",
+        "root": 36,
+        "tune": -3.0,
+        "lo": 24,
+        "hi": 37
+      },
+      {
+        "file": "OS/rhodes_epiano_ls_hhi_electric_piano/Ds2.ogg",
+        "root": 39,
+        "tune": 0.0,
+        "lo": 38,
+        "hi": 40
+      },
+      {
+        "file": "OS/rhodes_epiano_ls_hhi_electric_piano/Fs2.ogg",
+        "root": 42,
+        "tune": -1.0,
+        "lo": 41,
+        "hi": 45
+      },
+      {
+        "file": "OS/rhodes_epiano_ls_hhi_electric_piano/C3.ogg",
+        "root": 48,
+        "tune": -1.0,
+        "lo": 46,
+        "hi": 49
+      },
+      {
+        "file": "OS/rhodes_epiano_ls_hhi_electric_piano/D3.ogg",
+        "root": 50,
+        "tune": 2.0,
+        "lo": 50,
+        "hi": 51
+      },
+      {
+        "file": "OS/rhodes_epiano_ls_hhi_electric_piano/E3.ogg",
+        "root": 52,
+        "tune": 1.0,
+        "lo": 52,
+        "hi": 53
+      },
+      {
+        "file": "OS/rhodes_epiano_ls_hhi_electric_piano/G3.ogg",
+        "root": 55,
+        "tune": 2.0,
+        "lo": 54,
+        "hi": 57
+      },
+      {
+        "file": "OS/rhodes_epiano_ls_hhi_electric_piano/C4.ogg",
+        "root": 60,
+        "tune": 0.0,
+        "lo": 58,
+        "hi": 62
+      },
+      {
+        "file": "OS/rhodes_epiano_ls_hhi_electric_piano/F4.ogg",
+        "root": 65,
+        "tune": 5.0,
+        "lo": 63,
+        "hi": 66
+      },
+      {
+        "file": "OS/rhodes_epiano_ls_hhi_electric_piano/G4.ogg",
+        "root": 67,
+        "tune": 1.0,
+        "lo": 67,
+        "hi": 67
+      },
+      {
+        "file": "OS/rhodes_epiano_ls_hhi_electric_piano/Gs4.ogg",
+        "root": 68,
+        "tune": 5.0,
+        "lo": 68,
+        "hi": 70
+      },
+      {
+        "file": "OS/rhodes_epiano_ls_hhi_electric_piano/Cs5.ogg",
+        "root": 73,
+        "tune": 0.0,
+        "lo": 71,
+        "hi": 74
+      },
+      {
+        "file": "OS/rhodes_epiano_ls_hhi_electric_piano/Ds5.ogg",
+        "root": 75,
+        "tune": 23.0,
+        "lo": 75,
+        "hi": 75
+      },
+      {
+        "file": "OS/rhodes_epiano_ls_hhi_electric_piano/E5.ogg",
+        "root": 76,
+        "tune": 1.0,
+        "lo": 76,
+        "hi": 77
+      },
+      {
+        "file": "OS/rhodes_epiano_ls_hhi_electric_piano/Fs5.ogg",
+        "root": 78,
+        "tune": 9.0,
+        "lo": 78,
+        "hi": 78
+      },
+      {
+        "file": "OS/rhodes_epiano_ls_hhi_electric_piano/G5.ogg",
+        "root": 79,
+        "tune": 0.0,
+        "lo": 79,
+        "hi": 81
+      },
+      {
+        "file": "OS/rhodes_epiano_ls_hhi_electric_piano/B5.ogg",
+        "root": 83,
+        "tune": 5.0,
+        "lo": 82,
+        "hi": 83
+      },
+      {
+        "file": "OS/rhodes_epiano_ls_hhi_electric_piano/C6.ogg",
+        "root": 84,
+        "tune": 10.0,
+        "lo": 84,
+        "hi": 84
+      },
+      {
+        "file": "OS/rhodes_epiano_ls_hhi_electric_piano/Cs6.ogg",
+        "root": 85,
+        "tune": 25.0,
+        "lo": 85,
+        "hi": 86
+      },
+      {
+        "file": "OS/rhodes_epiano_ls_hhi_electric_piano/E6.ogg",
+        "root": 88,
+        "tune": 2.0,
+        "lo": 87,
+        "hi": 88
+      },
+      {
+        "file": "OS/rhodes_epiano_ls_hhi_electric_piano/F6.ogg",
+        "root": 89,
+        "tune": 2.0,
+        "lo": 89,
+        "hi": 90
+      },
+      {
+        "file": "OS/rhodes_epiano_ls_hhi_electric_piano/G6.ogg",
+        "root": 91,
+        "tune": 0.0,
+        "lo": 91,
+        "hi": 91
+      },
+      {
+        "file": "OS/rhodes_epiano_ls_hhi_electric_piano/Gs6.ogg",
+        "root": 92,
+        "tune": 5.0,
+        "lo": 92,
+        "hi": 94
+      },
+      {
+        "file": "OS/rhodes_epiano_ls_hhi_electric_piano/C7.ogg",
+        "root": 96,
+        "tune": 1.0,
+        "lo": 95,
+        "hi": 108
+      }
+    ]
+  },
+  "params": {
+    "amp.attack": 1,
+    "amp.decay": 4000,
+    "amp.sustain": 1.0,
+    "amp.release": 500,
+    "voice.mode": "poly",
+    "filter": 3200,
+    "drive.on": true,
+    "drive.gain": 0.3,
+    "drive.mix": 0.35,
+    "chorus.on": true,
+    "chorus.mix": 0.2
+  }
+}

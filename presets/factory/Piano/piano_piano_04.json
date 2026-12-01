@@ -1,0 +1,23 @@
+{
+  "name": "Piano - Piano 04",
+  "category": "Piano",
+  "group": "One-shots",
+  "tags": [
+    "piano",
+    "piano",
+    "sample"
+  ],
+  "sound": {
+    "source": "file:OS/piano/keys_1_F2.ogg",
+    "rootNote": 41,
+    "tune": -49.0,
+    "transpose": 0
+  },
+  "params": {
+    "amp.attack": 1,
+    "amp.decay": 4000,
+    "amp.sustain": 1.0,
+    "amp.release": 500,
+    "voice.mode": "poly"
+  }
+}

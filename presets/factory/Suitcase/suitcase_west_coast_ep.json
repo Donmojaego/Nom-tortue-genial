@@ -1,0 +1,128 @@
+{
+  "name": "Suitcase - West Coast EP",
+  "category": "Suitcase",
+  "group": "Pianos électriques",
+  "tags": [
+    "suitcase",
+    "soundfont",
+    "multi"
+  ],
+  "sound": {
+    "source": "multi",
+    "rootNote": -1,
+    "transpose": 0,
+    "zones": [
+      {
+        "file": "SF/west_coast_ep/00_Fs2.ogg",
+        "root": 42,
+        "tune": -11.7,
+        "lo": 0,
+        "hi": 41,
+        "loopStart": 2556,
+        "loopEnd": 3036
+      },
+      {
+        "file": "SF/west_coast_ep/01_Fs3.ogg",
+        "root": 54,
+        "tune": -11.7,
+        "lo": 42,
+        "hi": 51,
+        "loopStart": 1837,
+        "loopEnd": 2077
+      },
+      {
+        "file": "SF/west_coast_ep/02_Fs4.ogg",
+        "root": 66,
+        "tune": -11.7,
+        "lo": 52,
+        "hi": 56,
+        "loopStart": 1444,
+        "loopEnd": 1564
+      },
+      {
+        "file": "SF/west_coast_ep/03_Fs4.ogg",
+        "root": 66,
+        "tune": -11.7,
+        "lo": 57,
+        "hi": 61,
+        "loopStart": 1444,
+        "loopEnd": 1564
+      },
+      {
+        "file": "SF/west_coast_ep/04_C5.ogg",
+        "root": 72,
+        "tune": -14.6,
+        "lo": 62,
+        "hi": 65,
+        "loopStart": 1477,
+        "loopEnd": 1562
+      },
+      {
+        "file": "SF/west_coast_ep/05_C5.ogg",
+        "root": 72,
+        "tune": -14.6,
+        "lo": 66,
+        "hi": 70,
+        "loopStart": 1477,
+        "loopEnd": 1562
+      },
+      {
+        "file": "SF/west_coast_ep/06_A5.ogg",
+        "root": 81,
+        "tune": -31.0,
+        "lo": 66,
+        "hi": 68
+      },
+      {
+        "file": "SF/west_coast_ep/07_As5.ogg",
+        "root": 82,
+        "tune": 47.0,
+        "lo": 69,
+        "hi": 78
+      },
+      {
+        "file": "SF/west_coast_ep/08_Fs5.ogg",
+        "root": 78,
+        "tune": -44.0,
+        "lo": 71,
+        "hi": 78
+      },
+      {
+        "file": "SF/west_coast_ep/09_Fs5.ogg",
+        "root": 78,
+        "tune": -44.0,
+        "lo": 79,
+        "hi": 91
+      },
+      {
+        "file": "SF/west_coast_ep/10_As5.ogg",
+        "root": 82,
+        "tune": 46.0,
+        "lo": 79,
+        "hi": 90
+      },
+      {
+        "file": "SF/west_coast_ep/11_As7.ogg",
+        "root": 106,
+        "tune": -28.0,
+        "lo": 91,
+        "hi": 108
+      },
+      {
+        "file": "SF/west_coast_ep/12_G7.ogg",
+        "root": 103,
+        "tune": 4.0,
+        "lo": 92,
+        "hi": 108
+      }
+    ]
+  },
+  "params": {
+    "amp.attack": 1,
+    "amp.decay": 4000,
+    "amp.sustain": 0.2,
+    "amp.release": 650,
+    "voice.mode": "poly",
+    "reverb.mix": 0.14
+  }
+}

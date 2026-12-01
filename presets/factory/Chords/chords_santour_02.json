@@ -1,0 +1,23 @@
+{
+  "name": "Chords - Santour 02",
+  "category": "Chords",
+  "group": "Koto & Sitar",
+  "tags": [
+    "santour",
+    "cordes",
+    "sample"
+  ],
+  "sound": {
+    "source": "file:OS/cordes/santur_2_B1.ogg",
+    "rootNote": 35,
+    "tune": 14.0,
+    "transpose": 0
+  },
+  "params": {
+    "amp.attack": 0.5,
+    "amp.decay": 4000,
+    "amp.sustain": 1.0,
+    "amp.release": 250,
+    "voice.mode": "poly"
+  }
+}

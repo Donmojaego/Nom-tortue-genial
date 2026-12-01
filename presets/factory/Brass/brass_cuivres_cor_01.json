@@ -1,0 +1,24 @@
+{
+  "name": "Brass - Cuivres Cor 01",
+  "category": "Brass",
+  "group": "One-shots",
+  "tags": [
+    "cuivres",
+    "cuivres brass",
+    "sample"
+  ],
+  "sound": {
+    "source": "file:OS/cuivres_brass/horn_tring_1_Gs1.ogg",
+    "rootNote": 32,
+    "tune": 11.0,
+    "transpose": 0
+  },
+  "params": {
+    "amp.attack": 8,
+    "amp.decay": 400,
+    "amp.sustain": 1.0,
+    "amp.release": 280,
+    "voice.mode": "poly",
+    "reverb.mix": 0.12
+  }
+}

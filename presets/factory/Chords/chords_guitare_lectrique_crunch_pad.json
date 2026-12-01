@@ -1,0 +1,247 @@
+{
+  "name": "Chords - Guitare Électrique Crunch Pad",
+  "category": "Chords",
+  "group": "Guitares",
+  "tags": [
+    "chords",
+    "soundfont",
+    "multi",
+    "pad",
+    "synthé à base d'échantillons"
+  ],
+  "sound": {
+    "source": "multi",
+    "rootNote": -1,
+    "transpose": 0,
+    "zones": [
+      {
+        "file": "SF/guitare_electrique_crunch/00_G3.ogg",
+        "root": 55,
+        "tune": 1178.0,
+        "lo": 17,
+        "hi": 47,
+        "loopStart": 13488,
+        "loopEnd": 26423
+      },
+      {
+        "file": "SF/guitare_electrique_crunch/01_A3.ogg",
+        "root": 57,
+        "tune": 1176.4,
+        "lo": 20,
+        "hi": 42,
+        "loopStart": 20739,
+        "loopEnd": 33989
+      },
+      {
+        "file": "SF/guitare_electrique_crunch/02_B3.ogg",
+        "root": 59,
+        "tune": 1181.8,
+        "lo": 43,
+        "hi": 45,
+        "loopStart": 19966,
+        "loopEnd": 30414
+      },
+      {
+        "file": "SF/guitare_electrique_crunch/03_Cs4.ogg",
+        "root": 61,
+        "tune": 1174.8,
+        "lo": 46,
+        "hi": 48,
+        "loopStart": 18076,
+        "loopEnd": 27038
+      },
+      {
+        "file": "SF/guitare_electrique_crunch/04_G3.ogg",
+        "root": 55,
+        "tune": 1178.0,
+        "lo": 48,
+        "hi": 51,
+        "loopStart": 13488,
+        "loopEnd": 26423
+      },
+      {
+        "file": "SF/guitare_electrique_crunch/05_E4.ogg",
+        "root": 64,
+        "tune": 1180.7,
+        "lo": 49,
+        "hi": 50,
+        "loopStart": 17893,
+        "loopEnd": 32542
+      },
+      {
+        "file": "SF/guitare_electrique_crunch/06_Fs4.ogg",
+        "root": 66,
+        "tune": 1176.3,
+        "lo": 51,
+        "hi": 53,
+        "loopStart": 21210,
+        "loopEnd": 33924
+      },
+      {
+        "file": "SF/guitare_electrique_crunch/07_A3.ogg",
+        "root": 57,
+        "tune": 1176.4,
+        "lo": 52,
+        "hi": 54,
+        "loopStart": 20739,
+        "loopEnd": 33989
+      },
+      {
+        "file": "SF/guitare_electrique_crunch/08_A4.ogg",
+        "root": 69,
+        "tune": 1175.8,
+        "lo": 54,
+        "hi": 56,
+        "loopStart": 15102,
+        "loopEnd": 26597
+      },
+      {
+        "file": "SF/guitare_electrique_crunch/09_B3.ogg",
+        "root": 59,
+        "tune": 1181.8,
+        "lo": 55,
+        "hi": 57,
+        "loopStart": 19966,
+        "loopEnd": 30414
+      },
+      {
+        "file": "SF/guitare_electrique_crunch/10_C5.ogg",
+        "root": 72,
+        "tune": 1173.0,
+        "lo": 57,
+        "hi": 59,
+        "loopStart": 18528,
+        "loopEnd": 31147
+      },
+      {
+        "file": "SF/guitare_electrique_crunch/11_Cs4.ogg",
+        "root": 61,
+        "tune": 1174.8,
+        "lo": 58,
+        "hi": 60,
+        "loopStart": 18076,
+        "loopEnd": 27038
+      },
+      {
+        "file": "SF/guitare_electrique_crunch/12_Ds5.ogg",
+        "root": 75,
+        "tune": 1177.0,
+        "lo": 60,
+        "hi": 62,
+        "loopStart": 16924,
+        "loopEnd": 28767
+      },
+      {
+        "file": "SF/guitare_electrique_crunch/13_E4.ogg",
+        "root": 64,
+        "tune": 1180.7,
+        "lo": 61,
+        "hi": 62,
+        "loopStart": 17893,
+        "loopEnd": 32542
+      },
+      {
+        "file": "SF/guitare_electrique_crunch/14_Fs4.ogg",
+        "root": 66,
+        "tune": 1176.3,
+        "lo": 63,
+        "hi": 65,
+        "loopStart": 21210,
+        "loopEnd": 33924
+      },
+      {
+        "file": "SF/guitare_electrique_crunch/15_A4.ogg",
+        "root": 69,
+        "tune": 1175.8,
+        "lo": 66,
+        "hi": 68,
+        "loopStart": 15102,
+        "loopEnd": 26597
+      },
+      {
+        "file": "SF/guitare_electrique_crunch/16_C5.ogg",
+        "root": 72,
+        "tune": 1173.0,
+        "lo": 69,
+        "hi": 71,
+        "loopStart": 18528,
+        "loopEnd": 31147
+      },
+      {
+        "file": "SF/guitare_electrique_crunch/17_Ds5.ogg",
+        "root": 75,
+        "tune": 1177.0,
+        "lo": 72,
+        "hi": 74,
+        "loopStart": 16924,
+        "loopEnd": 28767
+      },
+      {
+        "file": "SF/guitare_electrique_crunch/18_Fs5.ogg",
+        "root": 78,
+        "tune": 1179.5,
+        "lo": 75,
+        "hi": 77,
+        "loopStart": 17301,
+        "loopEnd": 30443
+      },
+      {
+        "file": "SF/guitare_electrique_crunch/19_A5.ogg",
+        "root": 81,
+        "tune": 1176.6,
+        "lo": 78,
+        "hi": 80,
+        "loopStart": 9807,
+        "loopEnd": 19602
+      },
+      {
+        "file": "SF/guitare_electrique_crunch/20_C6.ogg",
+        "root": 84,
+        "tune": 1180.3,
+        "lo": 81,
+        "hi": 83,
+        "loopStart": 15316,
+        "loopEnd": 20968
+      },
+      {
+        "file": "SF/guitare_electrique_crunch/21_C6.ogg",
+        "root": 84,
+        "tune": 1180.3,
+        "lo": 84,
+        "hi": 86,
+        "loopStart": 15316,
+        "loopEnd": 20968
+      },
+      {
+        "file": "SF/guitare_electrique_crunch/22_Fs5.ogg",
+        "root": 78,
+        "tune": 1179.5,
+        "lo": 87,
+        "hi": 89,
+        "loopStart": 17301,
+        "loopEnd": 30443
+      },
+      {
+        "file": "SF/guitare_electrique_crunch/23_A5.ogg",
+        "root": 81,
+        "tune": 1176.6,
+        "lo": 90,
+        "hi": 96,
+        "loopStart": 9807,
+        "loopEnd": 19602
+      }
+    ]
+  },
+  "params": {
+    "amp.attack": 450,
+    "amp.decay": 400,
+    "amp.sustain": 1.0,
+    "amp.release": 1800,
+    "voice.mode": "poly",
+    "reverb.mix": 0.4,
+    "filter": 4200,
+    "reverb.size": 0.8,
+    "chorus.on": true,
+    "chorus.mix": 0.3
+  }
+}

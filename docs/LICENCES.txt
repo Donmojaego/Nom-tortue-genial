@@ -7,3 +7,8 @@ les conditions de la licence JUCE 8 choisie par Room Labs.
 VST est une marque déposée de Steinberg Media Technologies GmbH.
 
 Les licences des banques de sons tierces éventuelles seront listées ici.
+
+ÉCHANTILLONS (v0.5.0)
+Les one-shots et soundfonts de la bibliothèque « Samples » ont été fournis par Room Labs Audio
+(Ghislain Paluku Bwamandege), qui en garantit les droits de redistribution dans ce plugin.
+Ils sont convertis en Ogg Vorbis (format libre, bibliothèque libvorbis — licence BSD).

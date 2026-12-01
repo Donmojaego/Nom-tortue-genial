@@ -1,0 +1,24 @@
+{
+  "name": "Winds - Flûte Souffle 02",
+  "category": "Winds",
+  "group": "Flûtes",
+  "tags": [
+    "flûte",
+    "flute",
+    "sample"
+  ],
+  "sound": {
+    "source": "file:OS/flute/spitflutee_1_E5.ogg",
+    "rootNote": 76,
+    "tune": 32.0,
+    "transpose": 0
+  },
+  "params": {
+    "amp.attack": 8,
+    "amp.decay": 400,
+    "amp.sustain": 1.0,
+    "amp.release": 280,
+    "voice.mode": "poly",
+    "reverb.mix": 0.12
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Mallets - Cloche Église 01",
+  "category": "Mallets",
+  "group": "Cloches",
+  "tags": [
+    "cloche",
+    "bells",
+    "sample"
+  ],
+  "sound": {
+    "source": "file:OS/bells/mb_church_bell_1_F4.ogg",
+    "rootNote": 65,
+    "tune": 17.0,
+    "transpose": 0
+  },
+  "params": {
+    "amp.attack": 0.5,
+    "amp.decay": 4000,
+    "amp.sustain": 1.0,
+    "amp.release": 600,
+    "voice.mode": "poly",
+    "reverb.mix": 0.15
+  }
+}

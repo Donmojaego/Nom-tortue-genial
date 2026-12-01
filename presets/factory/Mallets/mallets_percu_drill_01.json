@@ -1,0 +1,24 @@
+{
+  "name": "Mallets - Percu Drill 01",
+  "category": "Mallets",
+  "group": "Percussions",
+  "tags": [
+    "triangle",
+    "bells",
+    "sample"
+  ],
+  "sound": {
+    "source": "file:OS/bells/drill_triangle_v_1_Fs6.ogg",
+    "rootNote": 90,
+    "tune": 48.0,
+    "transpose": 0
+  },
+  "params": {
+    "amp.attack": 0.5,
+    "amp.decay": 4000,
+    "amp.sustain": 1.0,
+    "amp.release": 600,
+    "voice.mode": "poly",
+    "reverb.mix": 0.15
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "name": "Suitcase - Tec Piano Lo-Fi",
+  "category": "Suitcase",
+  "group": "Pianos électriques",
+  "tags": [
+    "suitcase",
+    "soundfont",
+    "multi",
+    "lo-fi",
+    "synthé à base d'échantillons"
+  ],
+  "sound": {
+    "source": "multi",
+    "rootNote": -1,
+    "transpose": 0,
+    "zones": [
+      {
+        "file": "SF/tec_piano/00_D1.ogg",
+        "root": 26,
+        "tune": -6.0,
+        "lo": 0,
+        "hi": 31,
+        "loopStart": 68352,
+        "loopEnd": 129536
+      },
+      {
+        "file": "SF/tec_piano/01_A1.ogg",
+        "root": 33,
+        "tune": 10.5,
+        "lo": 32,
+        "hi": 37,
+        "loopStart": 52016,
+        "loopEnd": 121904
+      },
+      {
+        "file": "SF/tec_piano/02_D2.ogg",
+        "root": 38,
+        "tune": -3.0,
+        "lo": 38,
+        "hi": 42,
+        "loopStart": 60928,
+        "loopEnd": 106752
+      },
+      {
+        "file": "SF/tec_piano/03_G2.ogg",
+        "root": 43,
+        "tune": 0.3,
+        "lo": 43,
+        "hi": 47,
+        "loopStart": 65280,
+        "loopEnd": 113408
+      },
+      {
+        "file": "SF/tec_piano/04_D3.ogg",
+        "root": 50,
+        "tune": 5.1,
+        "lo": 48,
+        "hi": 54,
+        "loopStart": 53248,
+        "loopEnd": 109313
+      },
+      {
+        "file": "SF/tec_piano/05_G3.ogg",
+        "root": 55,
+        "tune": 4.7,
+        "lo": 55,
+        "hi": 59,
+        "loopStart": 55552,
+        "loopEnd": 108800
+      },
+      {
+        "file": "SF/tec_piano/06_D4.ogg",
+        "root": 62,
+        "tune": 9.8,
+        "lo": 60,
+        "hi": 66,
+        "loopStart": 36096,
+        "loopEnd": 91648
+      },
+      {
+        "file": "SF/tec_piano/07_G4.ogg",
+        "root": 67,
+        "tune": 8.0,
+        "lo": 67,
+        "hi": 71,
+        "loopStart": 59648,
+        "loopEnd": 100608
+      },
+      {
+        "file": "SF/tec_piano/08_D5.ogg",
+        "root": 74,
+        "tune": 12.2,
+        "lo": 72,
+        "hi": 78,
+        "loopStart": 40320,
+        "loopEnd": 70913
+      },
+      {
+        "file": "SF/tec_piano/09_G5.ogg",
+        "root": 79,
+        "tune": 9.6,
+        "lo": 79,
+        "hi": 83,
+        "loopStart": 43392,
+        "loopEnd": 77313
+      },
+      {
+        "file": "SF/tec_piano/10_D6.ogg",
+        "root": 86,
+        "tune": 13.6,
+        "lo": 84,
+        "hi": 90,
+        "loopStart": 37376,
+        "loopEnd": 66945
+      },
+      {
+        "file": "SF/tec_piano/11_G6.ogg",
+        "root": 91,
+        "tune": 12.3,
+        "lo": 91,
+        "hi": 126,
+        "loopStart": 50432,
+        "loopEnd": 86529
+      },
+      {
+        "file": "SF/tec_piano/12_G6.ogg",
+        "root": 91,
+        "tune": 10.0,
+        "lo": 91,
+        "hi": 127,
+        "loopStart": 50432,
+        "loopEnd": 86529
+      }
+    ]
+  },
+  "params": {
+    "amp.attack": 1,
+    "amp.decay": 4000,
+    "amp.sustain": 0.2,
+    "amp.release": 650,
+    "voice.mode": "poly",
+    "reverb.mix": 0.14,
+    "filter": 3000,
+    "drive.on": true,
+    "drive.gain": 0.3,
+    "drive.mix": 0.35,
+    "chorus.on": true,
+    "chorus.mix": 0.2
+  }
+}

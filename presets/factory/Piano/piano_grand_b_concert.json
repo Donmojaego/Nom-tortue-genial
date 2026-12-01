@@ -1,0 +1,171 @@
+{
+  "name": "Piano - Grand B Concert",
+  "category": "Piano",
+  "group": "Pianos à queue",
+  "tags": [
+    "piano",
+    "soundfont",
+    "multi"
+  ],
+  "sound": {
+    "source": "multi",
+    "rootNote": -1,
+    "transpose": 0,
+    "zones": [
+      {
+        "file": "SF/grand_b_concert/00_C2.ogg",
+        "root": 36,
+        "tune": 2.9,
+        "lo": 0,
+        "hi": 38
+      },
+      {
+        "file": "SF/grand_b_concert/01_Ds2.ogg",
+        "root": 39,
+        "tune": -0.6,
+        "lo": 39,
+        "hi": 41
+      },
+      {
+        "file": "SF/grand_b_concert/02_Fs2.ogg",
+        "root": 42,
+        "tune": -1.7,
+        "lo": 42,
+        "hi": 44
+      },
+      {
+        "file": "SF/grand_b_concert/03_A2.ogg",
+        "root": 45,
+        "tune": 6.8,
+        "lo": 45,
+        "hi": 47
+      },
+      {
+        "file": "SF/grand_b_concert/04_C3.ogg",
+        "root": 48,
+        "tune": 4.2,
+        "lo": 48,
+        "hi": 50
+      },
+      {
+        "file": "SF/grand_b_concert/05_Ds3.ogg",
+        "root": 51,
+        "tune": 5.2,
+        "lo": 51,
+        "hi": 53
+      },
+      {
+        "file": "SF/grand_b_concert/06_Fs3.ogg",
+        "root": 54,
+        "tune": 5.5,
+        "lo": 54,
+        "hi": 56
+      },
+      {
+        "file": "SF/grand_b_concert/07_A3.ogg",
+        "root": 57,
+        "tune": 5.3,
+        "lo": 57,
+        "hi": 59
+      },
+      {
+        "file": "SF/grand_b_concert/08_C4.ogg",
+        "root": 60,
+        "tune": 4.3,
+        "lo": 60,
+        "hi": 62
+      },
+      {
+        "file": "SF/grand_b_concert/09_Ds4.ogg",
+        "root": 63,
+        "tune": 8.1,
+        "lo": 63,
+        "hi": 65
+      },
+      {
+        "file": "SF/grand_b_concert/10_Fs4.ogg",
+        "root": 66,
+        "tune": 3.5,
+        "lo": 66,
+        "hi": 68
+      },
+      {
+        "file": "SF/grand_b_concert/11_A4.ogg",
+        "root": 69,
+        "tune": 10.5,
+        "lo": 69,
+        "hi": 71
+      },
+      {
+        "file": "SF/grand_b_concert/12_C5.ogg",
+        "root": 72,
+        "tune": 6.3,
+        "lo": 72,
+        "hi": 74
+      },
+      {
+        "file": "SF/grand_b_concert/13_Ds5.ogg",
+        "root": 75,
+        "tune": 4.8,
+        "lo": 75,
+        "hi": 77
+      },
+      {
+        "file": "SF/grand_b_concert/14_Fs5.ogg",
+        "root": 78,
+        "tune": 6.4,
+        "lo": 78,
+        "hi": 80
+      },
+      {
+        "file": "SF/grand_b_concert/15_A5.ogg",
+        "root": 81,
+        "tune": 5.9,
+        "lo": 81,
+        "hi": 83
+      },
+      {
+        "file": "SF/grand_b_concert/16_C6.ogg",
+        "root": 84,
+        "tune": 6.9,
+        "lo": 84,
+        "hi": 86
+      },
+      {
+        "file": "SF/grand_b_concert/17_Ds6.ogg",
+        "root": 87,
+        "tune": 5.8,
+        "lo": 87,
+        "hi": 89
+      },
+      {
+        "file": "SF/grand_b_concert/18_Fs6.ogg",
+        "root": 90,
+        "tune": 7.8,
+        "lo": 90,
+        "hi": 92
+      },
+      {
+        "file": "SF/grand_b_concert/19_A6.ogg",
+        "root": 93,
+        "tune": 7.3,
+        "lo": 93,
+        "hi": 95
+      },
+      {
+        "file": "SF/grand_b_concert/20_C7.ogg",
+        "root": 96,
+        "tune": 12.5,
+        "lo": 96,
+        "hi": 127
+      }
+    ]
+  },
+  "params": {
+    "amp.attack": 1,
+    "amp.decay": 4000,
+    "amp.sustain": 1.0,
+    "amp.release": 500,
+    "voice.mode": "poly"
+  }
+}

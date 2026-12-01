@@ -1,0 +1,34 @@
+{
+  "name": "Leads - Squarish",
+  "category": "Leads",
+  "group": "Multi-échantillons",
+  "tags": [
+    "leads",
+    "soundfont",
+    "multi"
+  ],
+  "sound": {
+    "source": "multi",
+    "rootNote": -1,
+    "transpose": 0,
+    "zones": [
+      {
+        "file": "SF/squarish/00_D5.ogg",
+        "root": 74,
+        "tune": 0.4,
+        "lo": 21,
+        "hi": 98,
+        "loopStart": 65,
+        "loopEnd": 131
+      }
+    ]
+  },
+  "params": {
+    "amp.attack": 8,
+    "amp.decay": 400,
+    "amp.sustain": 1.0,
+    "amp.release": 280,
+    "voice.mode": "poly",
+    "reverb.mix": 0.12
+  }
+}

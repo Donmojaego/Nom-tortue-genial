@@ -13,6 +13,7 @@ cp -R "$REL/VST3/TortueGenial.vst3" "$PKGROOT/Library/Audio/Plug-Ins/VST3/"
 cp -R "$REL/AU/TortueGenial.component" "$PKGROOT/Library/Audio/Plug-Ins/Components/"
 cp -R "$REL/Standalone/TortueGenial.app" "$PKGROOT/Applications/"
 cp -R "$ROOT/presets/factory/." "$CONTENT/Presets/Usine/"
+cp -R "$ROOT/samples/." "$CONTENT/Samples/"
 cp "$ROOT/docs/LISEZ-MOI.txt" "$CONTENT/Documentation/"
 cp "$ROOT/docs/LICENCES.txt" "$CONTENT/Licenses/"
 
@@ -52,7 +53,7 @@ Fichiers installés :
 - /Library/Audio/Plug-Ins/Components/TortueGenial.component (AU)
 - /Library/Audio/Plug-Ins/VST3/TortueGenial.vst3
 - /Applications/TortueGenial.app (version autonome)
-- /Library/Application Support/Room Labs/Tortue Genial (presets, documentation)
+- /Library/Application Support/Room Labs/Tortue Genial (presets, échantillons, documentation)
 TXT
 
 OUT="$ROOT/TortueGenial-macOS-${VERSION}.dmg"

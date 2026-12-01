@@ -1,0 +1,115 @@
+{
+  "name": "Brass - Ensemble Stéréo",
+  "category": "Brass",
+  "group": "Sections",
+  "tags": [
+    "brass",
+    "soundfont",
+    "multi"
+  ],
+  "sound": {
+    "source": "multi",
+    "rootNote": -1,
+    "transpose": 0,
+    "zones": [
+      {
+        "file": "SF/ensemble_stereo/00_E1.ogg",
+        "root": 28,
+        "tune": -10.3,
+        "lo": 0,
+        "hi": 48,
+        "loopStart": 100000,
+        "loopEnd": 265000
+      },
+      {
+        "file": "SF/ensemble_stereo/01_E3.ogg",
+        "root": 52,
+        "tune": -0.0,
+        "lo": 49,
+        "hi": 52,
+        "loopStart": 100000,
+        "loopEnd": 265000
+      },
+      {
+        "file": "SF/ensemble_stereo/02_G3.ogg",
+        "root": 55,
+        "tune": -1.2,
+        "lo": 53,
+        "hi": 56,
+        "loopStart": 100000,
+        "loopEnd": 265000
+      },
+      {
+        "file": "SF/ensemble_stereo/03_C4.ogg",
+        "root": 60,
+        "tune": -0.0,
+        "lo": 57,
+        "hi": 60,
+        "loopStart": 100000,
+        "loopEnd": 265000
+      },
+      {
+        "file": "SF/ensemble_stereo/04_E4.ogg",
+        "root": 64,
+        "tune": -1200.7,
+        "lo": 61,
+        "hi": 64,
+        "loopStart": 100000,
+        "loopEnd": 265000
+      },
+      {
+        "file": "SF/ensemble_stereo/05_G4.ogg",
+        "root": 67,
+        "tune": -1198.4,
+        "lo": 65,
+        "hi": 68,
+        "loopStart": 100000,
+        "loopEnd": 265000
+      },
+      {
+        "file": "SF/ensemble_stereo/06_C5.ogg",
+        "root": 72,
+        "tune": -1198.8,
+        "lo": 69,
+        "hi": 72,
+        "loopStart": 100000,
+        "loopEnd": 265000
+      },
+      {
+        "file": "SF/ensemble_stereo/07_E5.ogg",
+        "root": 76,
+        "tune": -1199.9,
+        "lo": 73,
+        "hi": 76,
+        "loopStart": 100000,
+        "loopEnd": 265000
+      },
+      {
+        "file": "SF/ensemble_stereo/08_G5.ogg",
+        "root": 79,
+        "tune": -0.0,
+        "lo": 77,
+        "hi": 80,
+        "loopStart": 10000,
+        "loopEnd": 265000
+      },
+      {
+        "file": "SF/ensemble_stereo/09_C6.ogg",
+        "root": 84,
+        "tune": -0.0,
+        "lo": 81,
+        "hi": 108,
+        "loopStart": 100000,
+        "loopEnd": 265000
+      }
+    ]
+  },
+  "params": {
+    "amp.attack": 8,
+    "amp.decay": 400,
+    "amp.sustain": 1.0,
+    "amp.release": 280,
+    "voice.mode": "poly",
+    "reverb.mix": 0.12
+  }
+}

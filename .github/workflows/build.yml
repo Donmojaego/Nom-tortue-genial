@@ -128,6 +128,7 @@ jobs:
           Copy-Item "$rel/VST3/TortueGenial.vst3" $d -Recurse
           Copy-Item "$rel/Standalone/TortueGenial.exe" $d
           Copy-Item presets/factory/* "$d/Presets/Usine" -Recurse
+          Copy-Item samples "$d/Samples" -Recurse
           (Get-Content docs/LIVRAISON-WINDOWS.md -Raw -Encoding UTF8).Replace('{{VERSION}}', $v) | Set-Content "$d/README.md" -Encoding UTF8
           Copy-Item docs/A-FAIRE.md, docs/LISEZ-MOI.txt, docs/LICENCES.txt $d
           if (Test-Path RAPPORT-TESTS.md) { Copy-Item RAPPORT-TESTS.md $d } else { Set-Content "$d/RAPPORT-TESTS.md" "Tests non exécutés" }
@@ -136,8 +137,10 @@ jobs:
           $missing = $need | Where-Object { -not (Test-Path $_) }
           $presetCount = (Get-ChildItem "$d/Presets/Usine" -Recurse -Filter *.json).Count
           if ($missing) { Write-Output "::error title=Livraison::Fichiers manquants : $missing"; exit 1 }
+          $oggCount = (Get-ChildItem "$d/Samples" -Recurse -Filter *.ogg).Count
+          if ($oggCount -lt 700) { Write-Output "::error title=Livraison::Seulement $oggCount échantillons Ogg"; exit 1 }
           if ($presetCount -lt 100) { Write-Output "::error title=Livraison::Seulement $presetCount presets"; exit 1 }
-          Write-Output "::notice title=Livraison::$d complet ($presetCount presets, VST3, Standalone, README, rapport, A-FAIRE)"
+          Write-Output "::notice title=Livraison::$d complet ($presetCount presets, $oggCount échantillons Ogg, VST3, Standalone, README, rapport, A-FAIRE)"
           Compress-Archive -Path $d -DestinationPath "$d.zip" -Force
           Compress-Archive -Path "$rel/VST3/TortueGenial.vst3" -DestinationPath "TortueGenial-VST3-Windows-$v.zip" -Force
 

@@ -1,0 +1,174 @@
+{
+  "name": "Piano - Lo-Fi Grand Ambient",
+  "category": "Piano",
+  "group": "Pianos lo-fi",
+  "tags": [
+    "piano",
+    "soundfont",
+    "multi",
+    "ambient",
+    "synthé à base d'échantillons"
+  ],
+  "sound": {
+    "source": "multi",
+    "rootNote": -1,
+    "transpose": 0,
+    "zones": [
+      {
+        "file": "SF/lo_fi_grand/00_E1.ogg",
+        "root": 28,
+        "tune": 5.6,
+        "lo": 0,
+        "hi": 28,
+        "loopStart": 24977,
+        "loopEnd": 36705
+      },
+      {
+        "file": "SF/lo_fi_grand/01_A1.ogg",
+        "root": 33,
+        "tune": -0.0,
+        "lo": 29,
+        "hi": 34,
+        "loopStart": 26317,
+        "loopEnd": 39132
+      },
+      {
+        "file": "SF/lo_fi_grand/02_D2.ogg",
+        "root": 38,
+        "tune": -0.0,
+        "lo": 35,
+        "hi": 38,
+        "loopStart": 20534,
+        "loopEnd": 34108
+      },
+      {
+        "file": "SF/lo_fi_grand/03_Fs2.ogg",
+        "root": 42,
+        "tune": -3.9,
+        "lo": 39,
+        "hi": 44,
+        "loopStart": 28896,
+        "loopEnd": 43832
+      },
+      {
+        "file": "SF/lo_fi_grand/04_Cs3.ogg",
+        "root": 49,
+        "tune": 8.2,
+        "lo": 45,
+        "hi": 51,
+        "loopStart": 26994,
+        "loopEnd": 40563
+      },
+      {
+        "file": "SF/lo_fi_grand/05_Gs3.ogg",
+        "root": 56,
+        "tune": 9.4,
+        "lo": 52,
+        "hi": 57,
+        "loopStart": 27197,
+        "loopEnd": 38484
+      },
+      {
+        "file": "SF/lo_fi_grand/06_Cs4.ogg",
+        "root": 61,
+        "tune": 4.8,
+        "lo": 58,
+        "hi": 63,
+        "loopStart": 25394,
+        "loopEnd": 38382
+      },
+      {
+        "file": "SF/lo_fi_grand/07_Gs4.ogg",
+        "root": 68,
+        "tune": 4.3,
+        "lo": 64,
+        "hi": 68,
+        "loopStart": 31290,
+        "loopEnd": 34761
+      },
+      {
+        "file": "SF/lo_fi_grand/08_Cs5.ogg",
+        "root": 73,
+        "tune": 4.3,
+        "lo": 69,
+        "hi": 74,
+        "loopStart": 27218,
+        "loopEnd": 34433
+      },
+      {
+        "file": "SF/lo_fi_grand/09_Fs5.ogg",
+        "root": 78,
+        "tune": 5.4,
+        "lo": 75,
+        "hi": 78,
+        "loopStart": 18662,
+        "loopEnd": 21364
+      },
+      {
+        "file": "SF/lo_fi_grand/10_Fs5.ogg",
+        "root": 78,
+        "tune": 5.4,
+        "lo": 79,
+        "hi": 79,
+        "loopStart": 18662,
+        "loopEnd": 21364
+      },
+      {
+        "file": "SF/lo_fi_grand/11_C6.ogg",
+        "root": 84,
+        "tune": 4.1,
+        "lo": 80,
+        "hi": 86,
+        "loopStart": 28976,
+        "loopEnd": 29358
+      },
+      {
+        "file": "SF/lo_fi_grand/12_Fs6.ogg",
+        "root": 90,
+        "tune": 8.3,
+        "lo": 87,
+        "hi": 90,
+        "loopStart": 21833,
+        "loopEnd": 23130
+      },
+      {
+        "file": "SF/lo_fi_grand/13_Gs6.ogg",
+        "root": 92,
+        "tune": 6.3,
+        "lo": 91,
+        "hi": 94,
+        "loopStart": 28175,
+        "loopEnd": 28790
+      },
+      {
+        "file": "SF/lo_fi_grand/14_C7.ogg",
+        "root": 96,
+        "tune": 4.5,
+        "lo": 95,
+        "hi": 99,
+        "loopStart": 20751,
+        "loopEnd": 22002
+      },
+      {
+        "file": "SF/lo_fi_grand/15_Fs7.ogg",
+        "root": 102,
+        "tune": -1193.0,
+        "lo": 100,
+        "hi": 108,
+        "loopStart": 16937,
+        "loopEnd": 18658
+      }
+    ]
+  },
+  "params": {
+    "amp.attack": 160,
+    "amp.decay": 4000,
+    "amp.sustain": 0.5,
+    "amp.release": 2400,
+    "voice.mode": "poly",
+    "reverb.mix": 0.45,
+    "reverb.size": 0.85,
+    "reverb.decay": 4.5,
+    "width": 1.4
+  }
+}

@@ -1,0 +1,241 @@
+{
+  "name": "Piano - GM Rack",
+  "category": "Piano",
+  "group": "Pianos à queue",
+  "tags": [
+    "piano",
+    "soundfont",
+    "multi"
+  ],
+  "sound": {
+    "source": "multi",
+    "rootNote": -1,
+    "transpose": 0,
+    "zones": [
+      {
+        "file": "SF/gm_rack/00_C1.ogg",
+        "root": 24,
+        "tune": 1.4,
+        "lo": 0,
+        "hi": 24,
+        "loopStart": 65055,
+        "loopEnd": 78641
+      },
+      {
+        "file": "SF/gm_rack/01_C1.ogg",
+        "root": 24,
+        "tune": 1.4,
+        "lo": 25,
+        "hi": 30,
+        "loopStart": 65055,
+        "loopEnd": 78641
+      },
+      {
+        "file": "SF/gm_rack/02_C2.ogg",
+        "root": 36,
+        "tune": 14.7,
+        "lo": 31,
+        "hi": 35,
+        "loopStart": 76525,
+        "loopEnd": 86677
+      },
+      {
+        "file": "SF/gm_rack/03_C2.ogg",
+        "root": 36,
+        "tune": 14.7,
+        "lo": 36,
+        "hi": 40,
+        "loopStart": 76525,
+        "loopEnd": 86677
+      },
+      {
+        "file": "SF/gm_rack/04_Fs2.ogg",
+        "root": 42,
+        "tune": 11.4,
+        "lo": 41,
+        "hi": 43,
+        "loopStart": 105542,
+        "loopEnd": 110315
+      },
+      {
+        "file": "SF/gm_rack/05_A2.ogg",
+        "root": 45,
+        "tune": 3.3,
+        "lo": 44,
+        "hi": 46,
+        "loopStart": 90101,
+        "loopEnd": 97334
+      },
+      {
+        "file": "SF/gm_rack/06_E3.ogg",
+        "root": 52,
+        "tune": 4.8,
+        "lo": 47,
+        "hi": 51,
+        "loopStart": 63023,
+        "loopEnd": 67847
+      },
+      {
+        "file": "SF/gm_rack/07_E3.ogg",
+        "root": 52,
+        "tune": 4.8,
+        "lo": 52,
+        "hi": 52,
+        "loopStart": 63023,
+        "loopEnd": 67847
+      },
+      {
+        "file": "SF/gm_rack/08_A3.ogg",
+        "root": 57,
+        "tune": 6.7,
+        "lo": 53,
+        "hi": 55,
+        "loopStart": 68072,
+        "loopEnd": 75897
+      },
+      {
+        "file": "SF/gm_rack/09_A3.ogg",
+        "root": 57,
+        "tune": 6.7,
+        "lo": 56,
+        "hi": 58,
+        "loopStart": 68072,
+        "loopEnd": 75897
+      },
+      {
+        "file": "SF/gm_rack/10_C4.ogg",
+        "root": 60,
+        "tune": 6.6,
+        "lo": 59,
+        "hi": 62,
+        "loopStart": 59450,
+        "loopEnd": 63834
+      },
+      {
+        "file": "SF/gm_rack/11_E4.ogg",
+        "root": 64,
+        "tune": 7.9,
+        "lo": 63,
+        "hi": 66,
+        "loopStart": 36732,
+        "loopEnd": 40212
+      },
+      {
+        "file": "SF/gm_rack/12_Gs4.ogg",
+        "root": 68,
+        "tune": 4.7,
+        "lo": 67,
+        "hi": 71,
+        "loopStart": 58118,
+        "loopEnd": 62260
+      },
+      {
+        "file": "SF/gm_rack/13_C5.ogg",
+        "root": 72,
+        "tune": 4.9,
+        "lo": 72,
+        "hi": 73,
+        "loopStart": 57335,
+        "loopEnd": 60623
+      },
+      {
+        "file": "SF/gm_rack/14_C5.ogg",
+        "root": 72,
+        "tune": 4.9,
+        "lo": 74,
+        "hi": 75,
+        "loopStart": 57335,
+        "loopEnd": 60623
+      },
+      {
+        "file": "SF/gm_rack/15_E5.ogg",
+        "root": 76,
+        "tune": 3.2,
+        "lo": 76,
+        "hi": 78,
+        "loopStart": 38365,
+        "loopEnd": 42178
+      },
+      {
+        "file": "SF/gm_rack/16_Gs5.ogg",
+        "root": 80,
+        "tune": 3.8,
+        "lo": 79,
+        "hi": 80,
+        "loopStart": 38665,
+        "loopEnd": 40788
+      },
+      {
+        "file": "SF/gm_rack/17_Gs5.ogg",
+        "root": 80,
+        "tune": 3.8,
+        "lo": 81,
+        "hi": 83,
+        "loopStart": 38665,
+        "loopEnd": 40788
+      },
+      {
+        "file": "SF/gm_rack/18_C6.ogg",
+        "root": 84,
+        "tune": 7.4,
+        "lo": 84,
+        "hi": 85,
+        "loopStart": 40992,
+        "loopEnd": 42676
+      },
+      {
+        "file": "SF/gm_rack/19_E6.ogg",
+        "root": 88,
+        "tune": 6.9,
+        "lo": 86,
+        "hi": 88,
+        "loopStart": 30378,
+        "loopEnd": 31647
+      },
+      {
+        "file": "SF/gm_rack/20_E6.ogg",
+        "root": 88,
+        "tune": 6.9,
+        "lo": 89,
+        "hi": 90,
+        "loopStart": 30378,
+        "loopEnd": 31647
+      },
+      {
+        "file": "SF/gm_rack/21_Gs6.ogg",
+        "root": 92,
+        "tune": 5.4,
+        "lo": 91,
+        "hi": 92,
+        "loopStart": 44368,
+        "loopEnd": 47148
+      },
+      {
+        "file": "SF/gm_rack/22_Gs6.ogg",
+        "root": 92,
+        "tune": 5.4,
+        "lo": 93,
+        "hi": 95,
+        "loopStart": 44368,
+        "loopEnd": 47148
+      },
+      {
+        "file": "SF/gm_rack/23_C7.ogg",
+        "root": 96,
+        "tune": 7.8,
+        "lo": 96,
+        "hi": 100,
+        "loopStart": 19359,
+        "loopEnd": 21878
+      }
+    ]
+  },
+  "params": {
+    "amp.attack": 1,
+    "amp.decay": 4000,
+    "amp.sustain": 0.2,
+    "amp.release": 650,
+    "voice.mode": "poly",
+    "reverb.mix": 0.14
+  }
+}

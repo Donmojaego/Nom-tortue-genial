@@ -1,0 +1,31 @@
+{
+  "name": "Piano - Piano Vintage 01 Lo-Fi",
+  "category": "Piano",
+  "group": "One-shots",
+  "tags": [
+    "piano",
+    "piano",
+    "sample",
+    "lo-fi",
+    "synthé à base d'échantillons"
+  ],
+  "sound": {
+    "source": "file:OS/piano/piano_vintage_1_C4.ogg",
+    "rootNote": 60,
+    "tune": 12.0,
+    "transpose": 0
+  },
+  "params": {
+    "amp.attack": 1,
+    "amp.decay": 4000,
+    "amp.sustain": 1.0,
+    "amp.release": 500,
+    "voice.mode": "poly",
+    "filter": 3200,
+    "drive.on": true,
+    "drive.gain": 0.3,
+    "drive.mix": 0.35,
+    "chorus.on": true,
+    "chorus.mix": 0.2
+  }
+}

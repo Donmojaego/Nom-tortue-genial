@@ -1,0 +1,95 @@
+{
+  "name": "Piano - Grand Japonais Lo-Fi",
+  "category": "Piano",
+  "group": "Pianos à queue",
+  "tags": [
+    "piano",
+    "soundfont",
+    "multi",
+    "lo-fi",
+    "synthé à base d'échantillons"
+  ],
+  "sound": {
+    "source": "multi",
+    "rootNote": -1,
+    "transpose": 0,
+    "zones": [
+      {
+        "file": "SF/grand_japonais/00_C2.ogg",
+        "root": 36,
+        "tune": -1.1,
+        "lo": 24,
+        "hi": 40,
+        "loopStart": 152300,
+        "loopEnd": 165669
+      },
+      {
+        "file": "SF/grand_japonais/01_G2.ogg",
+        "root": 43,
+        "tune": 1191.5,
+        "lo": 41,
+        "hi": 47,
+        "loopStart": 182316,
+        "loopEnd": 200089
+      },
+      {
+        "file": "SF/grand_japonais/02_C3.ogg",
+        "root": 48,
+        "tune": 1195.3,
+        "lo": 48,
+        "hi": 54,
+        "loopStart": 142096,
+        "loopEnd": 183218
+      },
+      {
+        "file": "SF/grand_japonais/03_G3.ogg",
+        "root": 55,
+        "tune": 1190.8,
+        "lo": 55,
+        "hi": 59
+      },
+      {
+        "file": "SF/grand_japonais/04_C4.ogg",
+        "root": 60,
+        "tune": 1197.6,
+        "lo": 60,
+        "hi": 65
+      },
+      {
+        "file": "SF/grand_japonais/05_G4.ogg",
+        "root": 67,
+        "tune": 1198.2,
+        "lo": 66,
+        "hi": 71
+      },
+      {
+        "file": "SF/grand_japonais/06_C5.ogg",
+        "root": 72,
+        "tune": 1207.0,
+        "lo": 72,
+        "hi": 77
+      },
+      {
+        "file": "SF/grand_japonais/07_G5.ogg",
+        "root": 79,
+        "tune": 16.0,
+        "lo": 78,
+        "hi": 96
+      }
+    ]
+  },
+  "params": {
+    "amp.attack": 1,
+    "amp.decay": 4000,
+    "amp.sustain": 0.2,
+    "amp.release": 650,
+    "voice.mode": "poly",
+    "reverb.mix": 0.14,
+    "filter": 3000,
+    "drive.on": true,
+    "drive.gain": 0.3,
+    "drive.mix": 0.35,
+    "chorus.on": true,
+    "chorus.mix": 0.2
+  }
+}

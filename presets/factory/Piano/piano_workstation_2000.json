@@ -1,0 +1,136 @@
+{
+  "name": "Piano - Workstation 2000",
+  "category": "Piano",
+  "group": "Pianos à queue",
+  "tags": [
+    "piano",
+    "soundfont",
+    "multi"
+  ],
+  "sound": {
+    "source": "multi",
+    "rootNote": -1,
+    "transpose": 0,
+    "zones": [
+      {
+        "file": "SF/workstation_2000/00_C4.ogg",
+        "root": 60,
+        "tune": -3608.6,
+        "lo": 0,
+        "hi": 29
+      },
+      {
+        "file": "SF/workstation_2000/01_C4.ogg",
+        "root": 60,
+        "tune": -2890.6,
+        "lo": 30,
+        "hi": 35
+      },
+      {
+        "file": "SF/workstation_2000/02_C4.ogg",
+        "root": 60,
+        "tune": -2395.1,
+        "lo": 36,
+        "hi": 40,
+        "loopStart": 77504,
+        "loopEnd": 107071
+      },
+      {
+        "file": "SF/workstation_2000/03_C4.ogg",
+        "root": 60,
+        "tune": -1882.6,
+        "lo": 41,
+        "hi": 49,
+        "loopStart": 85140,
+        "loopEnd": 103324
+      },
+      {
+        "file": "SF/workstation_2000/04_C4.ogg",
+        "root": 60,
+        "tune": -984.7,
+        "lo": 50,
+        "hi": 52,
+        "loopStart": 79690,
+        "loopEnd": 84061
+      },
+      {
+        "file": "SF/workstation_2000/05_C4.ogg",
+        "root": 60,
+        "tune": -679.1,
+        "lo": 53,
+        "hi": 58,
+        "loopStart": 102485,
+        "loopEnd": 105513
+      },
+      {
+        "file": "SF/workstation_2000/06_C4.ogg",
+        "root": 60,
+        "tune": -90.1,
+        "lo": 59,
+        "hi": 64,
+        "loopStart": 118575,
+        "loopEnd": 120362
+      },
+      {
+        "file": "SF/workstation_2000/07_C4.ogg",
+        "root": 60,
+        "tune": 507.6,
+        "lo": 65,
+        "hi": 70,
+        "loopStart": 71959,
+        "loopEnd": 76250
+      },
+      {
+        "file": "SF/workstation_2000/08_C4.ogg",
+        "root": 60,
+        "tune": 1113.6,
+        "lo": 71,
+        "hi": 75,
+        "loopStart": 67356,
+        "loopEnd": 78075
+      },
+      {
+        "file": "SF/workstation_2000/09_C4.ogg",
+        "root": 60,
+        "tune": 1615.4,
+        "lo": 76,
+        "hi": 80,
+        "loopStart": 43843,
+        "loopEnd": 49121
+      },
+      {
+        "file": "SF/workstation_2000/10_C4.ogg",
+        "root": 60,
+        "tune": 2106.6,
+        "lo": 81,
+        "hi": 83,
+        "loopStart": 45693,
+        "loopEnd": 55472
+      },
+      {
+        "file": "SF/workstation_2000/11_C4.ogg",
+        "root": 60,
+        "tune": 2409.3,
+        "lo": 84,
+        "hi": 87,
+        "loopStart": 58247,
+        "loopEnd": 62679
+      },
+      {
+        "file": "SF/workstation_2000/12_C4.ogg",
+        "root": 60,
+        "tune": 2809.3,
+        "lo": 88,
+        "hi": 127
+      }
+    ]
+  },
+  "params": {
+    "amp.attack": 1,
+    "amp.decay": 4000,
+    "amp.sustain": 0.2,
+    "amp.release": 650,
+    "voice.mode": "poly",
+    "reverb.mix": 0.14
+  }
+}

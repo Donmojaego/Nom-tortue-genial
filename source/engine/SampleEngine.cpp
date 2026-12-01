@@ -41,6 +41,20 @@ const SoundData* SampleEngine::soundFor (const Instrument& inst, int note, int& 
         root = note; // pas de transposition sur un kit
         return s;
     }
+    if (! inst.zones.empty())
+    {
+        const Instrument::Zone* best = &inst.zones.front();
+        int dist = 1000;
+        for (auto& z : inst.zones)
+        {
+            if (note >= z.lo && note <= z.hi) { best = &z; dist = 0; break; }
+            const int d = note < z.lo ? z.lo - note : note - z.hi;
+            if (d < dist) { dist = d; best = &z; }
+        }
+        if (best->sound == nullptr) return nullptr;
+        root = best->sound->rootNote;
+        return best->sound.get();
+    }
     if (inst.main == nullptr) return nullptr;
     root = inst.main->rootNote;
     return inst.main.get();
@@ -59,7 +73,7 @@ void SampleEngine::startNote (int note, float vel, const VoiceParams& p)
     auto* snd = soundFor (*current, note, root);
     if (snd == nullptr) return;
 
-    const double baseInc = std::pow (2.0, (note - root + (current->isKit ? 0.0 : p.pitch) + current->transpose) / 12.0)
+    const double baseInc = std::pow (2.0, (note - root - snd->tuneCents / 100.0 + (current->isKit ? 0.0 : p.pitch) + current->transpose) / 12.0)
                          * snd->sampleRate / sr;
     held[note & 127] = true;
 

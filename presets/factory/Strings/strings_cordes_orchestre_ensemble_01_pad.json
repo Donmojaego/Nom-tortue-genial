@@ -1,0 +1,30 @@
+{
+  "name": "Strings - Cordes Orchestre Ensemble 01 Pad",
+  "category": "Strings",
+  "group": "One-shots",
+  "tags": [
+    "cordes",
+    "cordes",
+    "sample",
+    "pad",
+    "synthé à base d'échantillons"
+  ],
+  "sound": {
+    "source": "file:OS/cordes/ls_hhi_orchestral_ensemble_1_A4.ogg",
+    "rootNote": 69,
+    "tune": 7.0,
+    "transpose": 0
+  },
+  "params": {
+    "amp.attack": 450,
+    "amp.decay": 400,
+    "amp.sustain": 1.0,
+    "amp.release": 1800,
+    "voice.mode": "poly",
+    "reverb.mix": 0.4,
+    "filter": 4200,
+    "reverb.size": 0.8,
+    "chorus.on": true,
+    "chorus.mix": 0.3
+  }
+}

@@ -1,0 +1,221 @@
+{
+  "name": "Piano - Lo-Fi Stéréo",
+  "category": "Piano",
+  "group": "Pianos lo-fi",
+  "tags": [
+    "piano",
+    "soundfont",
+    "multi"
+  ],
+  "sound": {
+    "source": "multi",
+    "rootNote": -1,
+    "transpose": 0,
+    "zones": [
+      {
+        "file": "SF/lo_fi_stereo/00_Gs1.ogg",
+        "root": 32,
+        "tune": 4.8,
+        "lo": 21,
+        "hi": 35,
+        "loopStart": 19195,
+        "loopEnd": 32233
+      },
+      {
+        "file": "SF/lo_fi_stereo/01_Gs1.ogg",
+        "root": 32,
+        "tune": 4.8,
+        "lo": 21,
+        "hi": 40,
+        "loopStart": 19195,
+        "loopEnd": 32233
+      },
+      {
+        "file": "SF/lo_fi_stereo/02_Cs2.ogg",
+        "root": 37,
+        "tune": 2.9,
+        "lo": 36,
+        "hi": 40,
+        "loopStart": 27139,
+        "loopEnd": 35787
+      },
+      {
+        "file": "SF/lo_fi_stereo/03_Cs2.ogg",
+        "root": 37,
+        "tune": 2.9,
+        "lo": 41,
+        "hi": 45,
+        "loopStart": 27139,
+        "loopEnd": 35787
+      },
+      {
+        "file": "SF/lo_fi_stereo/04_F2.ogg",
+        "root": 41,
+        "tune": 4.6,
+        "lo": 44,
+        "hi": 45,
+        "loopStart": 29000,
+        "loopEnd": 39565
+      },
+      {
+        "file": "SF/lo_fi_stereo/05_F2.ogg",
+        "root": 41,
+        "tune": 4.6,
+        "lo": 46,
+        "hi": 48,
+        "loopStart": 29000,
+        "loopEnd": 39565
+      },
+      {
+        "file": "SF/lo_fi_stereo/06_C3.ogg",
+        "root": 48,
+        "tune": 3.3,
+        "lo": 48,
+        "hi": 52,
+        "loopStart": 28649,
+        "loopEnd": 35660
+      },
+      {
+        "file": "SF/lo_fi_stereo/07_F2.ogg",
+        "root": 41,
+        "tune": 4.6,
+        "lo": 49,
+        "hi": 51,
+        "loopStart": 29000,
+        "loopEnd": 39565
+      },
+      {
+        "file": "SF/lo_fi_stereo/08_C3.ogg",
+        "root": 48,
+        "tune": 3.3,
+        "lo": 52,
+        "hi": 57,
+        "loopStart": 28649,
+        "loopEnd": 35660
+      },
+      {
+        "file": "SF/lo_fi_stereo/09_G3.ogg",
+        "root": 55,
+        "tune": 2.4,
+        "lo": 53,
+        "hi": 58,
+        "loopStart": 23610,
+        "loopEnd": 35589
+      },
+      {
+        "file": "SF/lo_fi_stereo/10_C4.ogg",
+        "root": 60,
+        "tune": 1.6,
+        "lo": 59,
+        "hi": 64
+      },
+      {
+        "file": "SF/lo_fi_stereo/11_C4.ogg",
+        "root": 60,
+        "tune": 1.6,
+        "lo": 64,
+        "hi": 69
+      },
+      {
+        "file": "SF/lo_fi_stereo/12_Fs4.ogg",
+        "root": 66,
+        "tune": 7.6,
+        "lo": 70,
+        "hi": 74
+      },
+      {
+        "file": "SF/lo_fi_stereo/13_C5.ogg",
+        "root": 72,
+        "tune": 3.9,
+        "lo": 70,
+        "hi": 75
+      },
+      {
+        "file": "SF/lo_fi_stereo/14_C5.ogg",
+        "root": 72,
+        "tune": 3.9,
+        "lo": 75,
+        "hi": 80
+      },
+      {
+        "file": "SF/lo_fi_stereo/15_B5.ogg",
+        "root": 83,
+        "tune": -0.2,
+        "lo": 81,
+        "hi": 82
+      },
+      {
+        "file": "SF/lo_fi_stereo/16_F5.ogg",
+        "root": 77,
+        "tune": 5.1,
+        "lo": 81,
+        "hi": 85
+      },
+      {
+        "file": "SF/lo_fi_stereo/17_B5.ogg",
+        "root": 83,
+        "tune": -0.2,
+        "lo": 86,
+        "hi": 90
+      },
+      {
+        "file": "SF/lo_fi_stereo/18_F6.ogg",
+        "root": 89,
+        "tune": 3.2,
+        "lo": 88,
+        "hi": 91
+      },
+      {
+        "file": "SF/lo_fi_stereo/19_F6.ogg",
+        "root": 89,
+        "tune": 3.2,
+        "lo": 91,
+        "hi": 99
+      },
+      {
+        "file": "SF/lo_fi_stereo/20_B6.ogg",
+        "root": 95,
+        "tune": 4.9,
+        "lo": 95,
+        "hi": 96,
+        "loopStart": 14602,
+        "loopEnd": 14833
+      },
+      {
+        "file": "SF/lo_fi_stereo/21_B6.ogg",
+        "root": 95,
+        "tune": 4.9,
+        "lo": 97,
+        "hi": 100,
+        "loopStart": 14602,
+        "loopEnd": 14833
+      },
+      {
+        "file": "SF/lo_fi_stereo/22_B6.ogg",
+        "root": 95,
+        "tune": 4.9,
+        "lo": 101,
+        "hi": 108,
+        "loopStart": 14602,
+        "loopEnd": 14833
+      },
+      {
+        "file": "SF/lo_fi_stereo/23_B6.ogg",
+        "root": 95,
+        "tune": 4.9,
+        "lo": 102,
+        "hi": 105,
+        "loopStart": 14602,
+        "loopEnd": 14833
+      }
+    ]
+  },
+  "params": {
+    "amp.attack": 1,
+    "amp.decay": 4000,
+    "amp.sustain": 0.2,
+    "amp.release": 650,
+    "voice.mode": "poly",
+    "reverb.mix": 0.14
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Winds - Sax 01",
+  "category": "Winds",
+  "group": "Bois à anche",
+  "tags": [
+    "sax",
+    "saxophone",
+    "sample"
+  ],
+  "sound": {
+    "source": "file:OS/saxophone/saxy_1_Fs3.ogg",
+    "rootNote": 54,
+    "tune": 22.0,
+    "transpose": 0
+  },
+  "params": {
+    "amp.attack": 8,
+    "amp.decay": 400,
+    "amp.sustain": 1.0,
+    "amp.release": 280,
+    "voice.mode": "poly",
+    "reverb.mix": 0.12
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "name": "Suitcase - Clavinet Multi",
+  "category": "Suitcase",
+  "group": "Multi-échantillons",
+  "tags": [
+    "clavinet",
+    "clavinet",
+    "sample",
+    "multi"
+  ],
+  "sound": {
+    "source": "multi",
+    "rootNote": -1,
+    "transpose": 0,
+    "zones": [
+      {
+        "file": "OS/clavinet_ls_hhi_clavi/G4.ogg",
+        "root": 67,
+        "tune": 2.0,
+        "lo": 55,
+        "hi": 70
+      },
+      {
+        "file": "OS/clavinet_ls_hhi_clavi/D5.ogg",
+        "root": 74,
+        "tune": 5.0,
+        "lo": 71,
+        "hi": 80
+      },
+      {
+        "file": "OS/clavinet_ls_hhi_clavi/Ds6.ogg",
+        "root": 87,
+        "tune": 7.0,
+        "lo": 81,
+        "hi": 87
+      },
+      {
+        "file": "OS/clavinet_ls_hhi_clavi/E6.ogg",
+        "root": 88,
+        "tune": 1.0,
+        "lo": 88,
+        "hi": 100
+      }
+    ]
+  },
+  "params": {
+    "amp.attack": 0.5,
+    "amp.decay": 4000,
+    "amp.sustain": 1.0,
+    "amp.release": 250,
+    "voice.mode": "poly"
+  }
+}

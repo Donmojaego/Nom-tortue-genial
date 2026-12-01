@@ -1,0 +1,24 @@
+{
+  "name": "Brass - Trompette 01",
+  "category": "Brass",
+  "group": "Trompettes",
+  "tags": [
+    "trompette",
+    "trompette",
+    "sample"
+  ],
+  "sound": {
+    "source": "file:OS/trompette/sf_smpl_1_G6.ogg",
+    "rootNote": 91,
+    "tune": 12.0,
+    "transpose": 0
+  },
+  "params": {
+    "amp.attack": 8,
+    "amp.decay": 400,
+    "amp.sustain": 1.0,
+    "amp.release": 280,
+    "voice.mode": "poly",
+    "reverb.mix": 0.12
+  }
+}

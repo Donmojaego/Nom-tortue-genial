@@ -146,6 +146,9 @@ void TortueGenialProcessor::processBlock (juce::AudioBuffer<float>& buffer, juce
     processChunk (buffer, midi, 0);
 }
 
+// v0.5.0 : niveau de sortie −2 dB (règle Room Labs du 01/12/2026). Le potard Volume reste libre (jusqu'à +6 dB).
+static constexpr float kMasterTrim = 0.7943282f;
+
 void TortueGenialProcessor::processChunk (juce::AudioBuffer<float>& buffer, juce::MidiBuffer& midiIn, int offset)
 {
     juce::Optional<juce::AudioPlayHead::PositionInfo> pos;
@@ -185,6 +188,7 @@ void TortueGenialProcessor::processChunk (juce::AudioBuffer<float>& buffer, juce
         engine.process (tmp, midi, readVoiceParams());
         fx.process (tmp, fxp);
         session.process (tmp, readSessionParams (fxp));
+        tmp.applyGain (kMasterTrim);
         fx.protect (tmp, fxp);
         buffer.copyFrom (0, 0, tmp, 0, 0, buffer.getNumSamples());
         buffer.addFrom (0, 0, tmp, 1, 0, buffer.getNumSamples());
@@ -195,6 +199,7 @@ void TortueGenialProcessor::processChunk (juce::AudioBuffer<float>& buffer, juce
         engine.process (buffer, midi, readVoiceParams());
         fx.process (buffer, fxp);
         session.process (buffer, readSessionParams (fxp));
+        buffer.applyGain (kMasterTrim);
         fx.protect (buffer, fxp);
         for (int ch = 2; ch < buffer.getNumChannels(); ++ch) buffer.clear (ch, 0, buffer.getNumSamples());
     }

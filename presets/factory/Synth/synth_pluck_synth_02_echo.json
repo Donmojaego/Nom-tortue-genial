@@ -1,0 +1,29 @@
+{
+  "name": "Synth - Pluck Synth 02 Echo",
+  "category": "Synth",
+  "group": "Plucks",
+  "tags": [
+    "pluck",
+    "pluck",
+    "sample",
+    "echo",
+    "synthé à base d'échantillons"
+  ],
+  "sound": {
+    "source": "file:OS/pluck/superpluck_synth_1_F4.ogg",
+    "rootNote": 65,
+    "tune": -5.0,
+    "transpose": 0
+  },
+  "params": {
+    "amp.attack": 0.5,
+    "amp.decay": 4000,
+    "amp.sustain": 1.0,
+    "amp.release": 250,
+    "voice.mode": "poly",
+    "delay.on": true,
+    "delay.mix": 0.25,
+    "delay.time": 0.375,
+    "reverb.mix": 0.2
+  }
+}

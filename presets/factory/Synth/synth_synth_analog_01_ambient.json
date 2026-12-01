@@ -1,0 +1,29 @@
+{
+  "name": "Synth - Synth Analog 01 Ambient",
+  "category": "Synth",
+  "group": "One-shots",
+  "tags": [
+    "synth",
+    "synth",
+    "sample",
+    "ambient",
+    "synthé à base d'échantillons"
+  ],
+  "sound": {
+    "source": "file:OS/synth/ls_hhi_analog_synth_1_C3.ogg",
+    "rootNote": 48,
+    "tune": 9.0,
+    "transpose": 0
+  },
+  "params": {
+    "amp.attack": 180,
+    "amp.decay": 4000,
+    "amp.sustain": 1.0,
+    "amp.release": 2200,
+    "voice.mode": "poly",
+    "reverb.mix": 0.45,
+    "reverb.size": 0.85,
+    "reverb.decay": 4.5,
+    "width": 1.4
+  }
+}

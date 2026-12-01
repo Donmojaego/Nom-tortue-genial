@@ -1,0 +1,241 @@
+{
+  "name": "Synth - Crunk Analog",
+  "category": "Synth",
+  "group": "Multi-échantillons",
+  "tags": [
+    "synth",
+    "soundfont",
+    "multi"
+  ],
+  "sound": {
+    "source": "multi",
+    "rootNote": -1,
+    "transpose": 0,
+    "zones": [
+      {
+        "file": "SF/crunk_analog/00_C3.ogg",
+        "root": 48,
+        "tune": 6.4,
+        "lo": 24,
+        "hi": 48,
+        "loopStart": 1197,
+        "loopEnd": 55419
+      },
+      {
+        "file": "SF/crunk_analog/01_Cs3.ogg",
+        "root": 49,
+        "tune": 4.2,
+        "lo": 49,
+        "hi": 49,
+        "loopStart": 318,
+        "loopEnd": 53583
+      },
+      {
+        "file": "SF/crunk_analog/02_D3.ogg",
+        "root": 50,
+        "tune": 4.5,
+        "lo": 50,
+        "hi": 51,
+        "loopStart": 2902,
+        "loopEnd": 51767
+      },
+      {
+        "file": "SF/crunk_analog/03_E3.ogg",
+        "root": 52,
+        "tune": 3.3,
+        "lo": 52,
+        "hi": 52,
+        "loopStart": 133,
+        "loopEnd": 51025
+      },
+      {
+        "file": "SF/crunk_analog/04_F3.ogg",
+        "root": 53,
+        "tune": 3.0,
+        "lo": 53,
+        "hi": 54,
+        "loopStart": 2661,
+        "loopEnd": 55515
+      },
+      {
+        "file": "SF/crunk_analog/05_G3.ogg",
+        "root": 55,
+        "tune": 2.1,
+        "lo": 55,
+        "hi": 55,
+        "loopStart": 1537,
+        "loopEnd": 54460
+      },
+      {
+        "file": "SF/crunk_analog/06_Gs3.ogg",
+        "root": 56,
+        "tune": 2.8,
+        "lo": 56,
+        "hi": 56,
+        "loopStart": 160,
+        "loopEnd": 55200
+      },
+      {
+        "file": "SF/crunk_analog/07_A3.ogg",
+        "root": 57,
+        "tune": 2.8,
+        "lo": 57,
+        "hi": 58,
+        "loopStart": 20272,
+        "loopEnd": 55449
+      },
+      {
+        "file": "SF/crunk_analog/08_B3.ogg",
+        "root": 59,
+        "tune": 1.8,
+        "lo": 59,
+        "hi": 59,
+        "loopStart": 3363,
+        "loopEnd": 45564
+      },
+      {
+        "file": "SF/crunk_analog/09_C4.ogg",
+        "root": 60,
+        "tune": 1.5,
+        "lo": 60,
+        "hi": 61,
+        "loopStart": 1766,
+        "loopEnd": 55394
+      },
+      {
+        "file": "SF/crunk_analog/10_D4.ogg",
+        "root": 62,
+        "tune": 1.6,
+        "lo": 62,
+        "hi": 62,
+        "loopStart": 5081,
+        "loopEnd": 45835
+      },
+      {
+        "file": "SF/crunk_analog/11_Ds4.ogg",
+        "root": 63,
+        "tune": 1.4,
+        "lo": 63,
+        "hi": 64,
+        "loopStart": 938,
+        "loopEnd": 54533
+      },
+      {
+        "file": "SF/crunk_analog/12_F4.ogg",
+        "root": 65,
+        "tune": 1.4,
+        "lo": 65,
+        "hi": 65,
+        "loopStart": 2123,
+        "loopEnd": 53440
+      },
+      {
+        "file": "SF/crunk_analog/13_Fs4.ogg",
+        "root": 66,
+        "tune": 1.5,
+        "lo": 66,
+        "hi": 66,
+        "loopStart": 860,
+        "loopEnd": 55680
+      },
+      {
+        "file": "SF/crunk_analog/14_G4.ogg",
+        "root": 67,
+        "tune": 1.5,
+        "lo": 67,
+        "hi": 68,
+        "loopStart": 640,
+        "loopEnd": 53120
+      },
+      {
+        "file": "SF/crunk_analog/15_A4.ogg",
+        "root": 69,
+        "tune": 1.0,
+        "lo": 69,
+        "hi": 69,
+        "loopStart": 5067,
+        "loopEnd": 53261
+      },
+      {
+        "file": "SF/crunk_analog/16_As4.ogg",
+        "root": 70,
+        "tune": 1.2,
+        "lo": 70,
+        "hi": 71,
+        "loopStart": 1318,
+        "loopEnd": 53733
+      },
+      {
+        "file": "SF/crunk_analog/17_C5.ogg",
+        "root": 72,
+        "tune": 1.0,
+        "lo": 72,
+        "hi": 72,
+        "loopStart": 59,
+        "loopEnd": 54866
+      },
+      {
+        "file": "SF/crunk_analog/18_Cs5.ogg",
+        "root": 73,
+        "tune": 0.1,
+        "lo": 73,
+        "hi": 73,
+        "loopStart": 57,
+        "loopEnd": 55491
+      },
+      {
+        "file": "SF/crunk_analog/19_D5.ogg",
+        "root": 74,
+        "tune": 0.7,
+        "lo": 74,
+        "hi": 75,
+        "loopStart": 6360,
+        "loopEnd": 46269
+      },
+      {
+        "file": "SF/crunk_analog/20_E5.ogg",
+        "root": 76,
+        "tune": 0.8,
+        "lo": 76,
+        "hi": 76,
+        "loopStart": 80,
+        "loopEnd": 52470
+      },
+      {
+        "file": "SF/crunk_analog/21_F5.ogg",
+        "root": 77,
+        "tune": 0.3,
+        "lo": 77,
+        "hi": 78,
+        "loopStart": 441,
+        "loopEnd": 55436
+      },
+      {
+        "file": "SF/crunk_analog/22_G5.ogg",
+        "root": 79,
+        "tune": 1.2,
+        "lo": 79,
+        "hi": 79,
+        "loopStart": 1619,
+        "loopEnd": 55360
+      },
+      {
+        "file": "SF/crunk_analog/23_Gs5.ogg",
+        "root": 80,
+        "tune": 0.8,
+        "lo": 80,
+        "hi": 80,
+        "loopStart": 77,
+        "loopEnd": 55040
+      }
+    ]
+  },
+  "params": {
+    "amp.attack": 8,
+    "amp.decay": 400,
+    "amp.sustain": 1.0,
+    "amp.release": 280,
+    "voice.mode": "poly",
+    "reverb.mix": 0.12
+  }
+}

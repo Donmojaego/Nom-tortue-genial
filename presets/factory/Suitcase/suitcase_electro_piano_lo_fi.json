@@ -1,0 +1,51 @@
+{
+  "name": "Suitcase - Electro Piano Lo-Fi",
+  "category": "Suitcase",
+  "group": "Pianos électriques",
+  "tags": [
+    "suitcase",
+    "soundfont",
+    "multi",
+    "lo-fi",
+    "synthé à base d'échantillons"
+  ],
+  "sound": {
+    "source": "multi",
+    "rootNote": -1,
+    "transpose": 0,
+    "zones": [
+      {
+        "file": "SF/electro_piano/00_C4.ogg",
+        "root": 60,
+        "tune": -498.7,
+        "lo": 0,
+        "hi": 67,
+        "loopStart": 61763,
+        "loopEnd": 72774
+      },
+      {
+        "file": "SF/electro_piano/01_C4.ogg",
+        "root": 60,
+        "tune": 1702.6,
+        "lo": 68,
+        "hi": 127,
+        "loopStart": 29963,
+        "loopEnd": 43853
+      }
+    ]
+  },
+  "params": {
+    "amp.attack": 1,
+    "amp.decay": 4000,
+    "amp.sustain": 0.2,
+    "amp.release": 650,
+    "voice.mode": "poly",
+    "reverb.mix": 0.14,
+    "filter": 3000,
+    "drive.on": true,
+    "drive.gain": 0.3,
+    "drive.mix": 0.35,
+    "chorus.on": true,
+    "chorus.mix": 0.2
+  }
+}
