@@ -110,6 +110,7 @@ body:not([data-theme="manga"]) #p-studio{--accent:var(--studio);--courbe:var(--s
 .pad small{position:absolute;bottom:14%;left:0;right:0;font:600 11px var(--font);letter-spacing:1px;opacity:.75;text-transform:uppercase}
 .pad:hover .shape{filter:brightness(1.18)}
 .pad{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px}
+.padnote{position:absolute;top:9px;right:22px;font:700 11.5px var(--font);letter-spacing:.5px;opacity:.85;pointer-events:none}.padnote small{font-weight:500;opacity:.7;font-size:10.5px}
 .pad .num{position:relative;font:800 26px var(--font);line-height:1;text-shadow:0 0 12px var(--glow)}
 .pad .ico{position:relative;width:30px;height:30px;color:var(--accent);opacity:.9;filter:drop-shadow(0 0 4px var(--glow))}
 .pad small{position:relative;bottom:auto;font:800 11.5px var(--font);letter-spacing:1.4px;opacity:.85}
@@ -319,7 +320,7 @@ let soundLen=4.832; const fmtPos=v=>(v*soundLen).toFixed(3)+" s";
 def("sample.start","Start",0,1,0,fmtPos); def("sample.end","End",0,1,1,fmtPos); def("sample.crossfade","Crossfade",0,1,.5,fmt.pct);
 def("transient.punch","Punch",-12,12,0,fmt.db); def("transient.attack","Attack",.1,50,12,fmt.ms,.5); def("transient.hold","Hold",0,200,80,fmt.ms,.6); def("transient.sustain","Sustain",-12,12,0,fmt.db); def("transient.mix","Mix",0,1,1,fmt.pct);
 def("glide","Glide",0,1000,120,fmt.ms,.4); def("808.decay","808 Decay",50,4000,1200,fmt.ms,.4); def("velocity","Vélocité",0,1,1,fmt.pct);
-def("macro.movement","Movement",0,1,0,fmt.pct); def("macro.space","Space",0,1,0,fmt.pct); def("macro.grit","Grit",0,1,0,fmt.pct); def("macro.rhythm","Rhythm",0,1,0,fmt.pct);
+def("macro.reverb","Reverb",0,1,0,fmt.pct); def("macro.movement","Movement",0,1,0,fmt.pct); def("macro.space","Space",0,1,0,fmt.pct); def("macro.grit","Grit",0,1,0,fmt.pct); def("macro.rhythm","Rhythm",0,1,0,fmt.pct);
 const TOGGLE_DEFAULTS={ "rotary.on":false,"eq.on":true,"drive.on":false,"chorus.on":false,"flanger.on":false,"stutter.on":false,"delay.on":false,"reverb.on":true,"sample.loop":false,"sample.reverse":false,"tortue.power":false };
 const toggles={...TOGGLE_DEFAULTS};
 // paramètres à crans (choix) affichés comme des potards : valeur = index
@@ -424,7 +425,9 @@ function eff(id){ // valeur effective avec macros
   const m=P["macro.movement"].v,s=P["macro.space"].v,gr=P["macro.grit"].v,r=P["macro.rhythm"].v,tp=toggles["tortue.power"]?1:0;
   switch(id){
     case "drive.mix": return Math.min(1,P["drive.mix"].v+gr*.6); case "drive.gain": return Math.min(1,P["drive.gain"].v+gr*.6);
-    case "reverb.mix": return Math.min(1,P["reverb.mix"].v+s*.5); case "delay.mix": return Math.min(1,P["delay.mix"].v+s*.4);
+    case "reverb.mix": return Math.min(1,P["reverb.mix"].v+s*.5+P["macro.reverb"].v*.6);
+    case "reverb.size": return Math.min(1,P["reverb.size"].v+(1-P["reverb.size"].v)*P["macro.reverb"].v*.7);
+    case "reverb.decay": return Math.min(6,P["reverb.decay"].v*(1+P["macro.reverb"].v*1.5)); case "delay.mix": return Math.min(1,P["delay.mix"].v+s*.4);
     case "lfo.depth": return Math.min(1,P["lfo.depth"].v+m*.7+tp*.25); case "chorus.mix": return Math.min(1,(toggles["chorus.on"]?P["chorus.mix"].v:0)+tp*.35);
     case "stutter.mix": return Math.min(1,(toggles["stutter.on"]?P["stutter.mix"].v:0)+r*.8+tp*.2);
   }return P[id].v;
@@ -441,8 +444,8 @@ function applyAll(){
   const div={"1/1":.25,"1/2":.5,"1/4":1,"1/8":2,"1/16":4,"1/32":8}[choice["stutter.division"]];A.stOsc.frequency.value=bpm/60*div;
   const sm=eff("stutter.mix")*P["stutter.depth"].v;set(A.stut.gain,1-sm/2);set(A.stAmt.gain,sm/2);
   const beat=60/bpm,dt=[beat/4,beat/2,beat,beat*2][Math.round(P["delay.time"].v*3)];set(A.dly.delayTime,dt);set(A.dFb.gain,P["delay.feedback"].v);set(A.dSend.gain,toggles["delay.on"]?eff("delay.mix"):0);
-  const ik=P["reverb.size"].v.toFixed(2)+P["reverb.decay"].v.toFixed(1);if(ik!==A.irKey){A.irKey=ik;A.rev.buffer=makeIR(P["reverb.decay"].v*(.5+P["reverb.size"].v))}
-  set(A.rSend.gain,toggles["reverb.on"]?eff("reverb.mix")*1.2:0);
+  const ik=eff("reverb.size").toFixed(2)+eff("reverb.decay").toFixed(1);if(ik!==A.irKey){A.irKey=ik;A.rev.buffer=makeIR(eff("reverb.decay")*(.5+eff("reverb.size")))}
+  set(A.rSend.gain,(toggles["reverb.on"]||P["macro.reverb"].v>.01||P["macro.space"].v>.01)?eff("reverb.mix")*1.2:0);
   set(A.panner.pan,P.pan.v);set(A.out.gain,dbToLin(P.volume.v)*P["fx.mix"].v+ (1-P["fx.mix"].v)*dbToLin(P.volume.v));
 }
 function makeIR(sec){const sr=A.ctx.sampleRate,len=Math.max(1,Math.floor(sr*sec)),b=A.ctx.createBuffer(2,len,sr);for(let c=0;c<2;c++){const d=b.getChannelData(c);for(let i=0;i<len;i++)d[i]=(Math.random()*2-1)*Math.pow(1-i/len,3)}return b}
@@ -568,7 +571,19 @@ function drawTransient(){
     const base=Math.exp(-ms/90);const e=Math.min(1.1,(1-mix)*base+mix*shaped*.75);const y=mid-Math.sin(ms*.9)*e*H*.9;px?c.lineTo(L+px,y):c.moveTo(L+px,y)}
   c.stroke();c.shadowBlur=0;
 }
-function loop(){drawWave("wave-studio",getComputedStyle(document.body).getPropertyValue("--studio").trim());drawWave("wave-session");drawWave("wave-carapace");requestAnimationFrame(loop)}
+// v0.6.0 : formes d'onde redessinées seulement quand il le faut (son qui joue ou réglage changé), 30 images/s max,
+// uniquement l'onglet visible ; rien quand la fenêtre est cachée.
+let waveDirty=true,waveWasLive=false,waveLast=0;
+function markWave(){waveDirty=true}
+["pointerdown","click","input","change","keydown","wheel"].forEach(ev=>document.addEventListener(ev,markWave,true));
+document.addEventListener("pointermove",e=>{if(e.buttons)markWave()},true);
+addEventListener("resize",markWave);document.addEventListener("visibilitychange",markWave);
+function loop(t){requestAnimationFrame(loop);
+  if(document.hidden||t-waveLast<33)return;
+  const live=NATIVE?!!(liveWave&&performance.now()-liveAt<400):!!(A&&performance.now()<liveUntil);
+  if(!live&&!waveWasLive&&!waveDirty)return;
+  waveWasLive=live;waveDirty=false;waveLast=t;
+  drawWave("wave-studio",getComputedStyle(document.body).getPropertyValue("--studio").trim());drawWave("wave-session");drawWave("wave-carapace")}
 
 /* =============== Construction des fenêtres =============== */
 const $=s=>document.querySelector(s);
@@ -663,23 +678,33 @@ function buildSession(){
   // barre du bas : un seul mode, MODULATION
   const bar=$("#session-modes");bar.innerHTML="";bar.style.alignItems="center";
   if(document.body.dataset.theme==="manga"){const gb=btn("← Général","btn");gb.style.minWidth="110px";gb.onclick=()=>showTab("studio");bar.appendChild(gb)}
-  const mode=btn("◉ MODULATION","btn",{"aria-pressed":"true"});mode.style.cssText+="min-width:200px;font-size:15px;letter-spacing:1.5px;cursor:default";bar.appendChild(mode);
-  const demo=btn(demoTimer?"■ Stop":"▶ Écouter","btn",{"aria-pressed":String(!!demoTimer),title:"Joue une phrase en boucle pour entendre les modulations"});demo.onclick=()=>{toggleDemo();buildSession()};bar.appendChild(demo);
-  const adv=btn("⚙ Avancé","btn",{"aria-pressed":String(sessionAdvanced)});adv.onclick=()=>{sessionAdvanced=!sessionAdvanced;buildSession()};bar.appendChild(adv);
-  if(sessionAdvanced){
-    $("#pads").style.bottom="136px";
-    const panel=document.createElement("div");panel.className="box sess-adv";panel.style.cssText="position:absolute;left:150px;right:150px;bottom:74px;height:50px;padding:0 14px;display:flex;align-items:center;gap:10px;z-index:3;font-size:12.5px;white-space:nowrap";
-    const beh=sessionBehavior();
-    panel.innerHTML=`<b>Comportement</b>
-      <button class="btn" data-beh="hold" aria-pressed="${beh==="hold"}" title="L'effet ne dure que pendant l'appui">Maintenir</button>
+  const adv=btn("⚙ Avancé","btn",{"aria-pressed":String(sessionAdvanced),title:"Comportement des pads et touches MIDI"});adv.onclick=()=>{sessionAdvanced=!sessionAdvanced;sessionLearning=false;if(NATIVE)native("sessionLearn",false);buildSession()};
+  // v0.6.0 : le mode Avancé remplace le contenu de la barre (les pads ne bougent plus)
+  if(!sessionAdvanced){
+    const mode=btn("◉ MODULATION","btn",{"aria-pressed":"true"});mode.style.cssText+="min-width:200px;font-size:15px;letter-spacing:1.5px;cursor:default";bar.appendChild(mode);
+    const demo=btn(demoTimer?"■ Stop":"▶ Écouter","btn",{"aria-pressed":String(!!demoTimer),title:"Joue une phrase en boucle pour entendre les modulations"});demo.onclick=()=>{toggleDemo();buildSession()};bar.appendChild(demo);
+    bar.appendChild(adv);
+  }else{
+    const beh=sessionBehavior(),base=sessionMidiBase();
+    const wrap=document.createElement("div");wrap.className="sess-adv";wrap.style.cssText="display:flex;align-items:center;gap:8px;font-size:12.5px;white-space:nowrap";
+    wrap.innerHTML=`<button class="btn" data-beh="hold" aria-pressed="${beh==="hold"}" title="L'effet ne dure que pendant l'appui">Maintenir</button>
       <button class="btn" data-beh="latch" aria-pressed="${beh==="latch"}" title="L'effet reste actif jusqu'à une autre touche">Verrouiller</button>
-      <span style="width:1px;height:26px;background:color-mix(in srgb,var(--trait) 80%,transparent);margin:0 4px"></span>
-      <b title="Touches 1 à 8 = 8 notes consécutives. Ces notes ne jouent pas de son.">Notes MIDI</b><select id="sessmidi" aria-label="Première note MIDI des modulations">${Array.from({length:113},(_,n)=>`<option value="${n}" ${n==sessionMidiBase()?"selected":""}>${noteName(n)} → ${noteName(n+7)} (${n}–${n+7})</option>`).join("")}</select>
-`;
-    panel.querySelectorAll("[data-beh]").forEach(b=>b.onclick=()=>{setParam("sess.behavior",b.dataset.beh==="latch"?1:0);buildSession()});
-    panel.querySelector("#sessmidi").onchange=e=>{store.set("sessionMidiBase",+e.target.value)};
-    box.appendChild(panel)}
+      <span style="width:1px;height:26px;background:color-mix(in srgb,var(--trait) 80%,transparent);margin:0 2px"></span>
+      <b title="8 notes de ton clavier MIDI déclenchent les 8 pads (touche 1 = pad 1 … touche 8 = pad 8). Ces notes ne jouent pas de son.">Touches MIDI</b>
+      <select id="sessmidi" style="max-width:270px" aria-label="Notes MIDI qui déclenchent les 8 pads" title="Pad 1 = première note, pad 8 = huitième note. Les noms entre parenthèses sont ceux de FL Studio.">${Array.from({length:113},(_,n)=>`<option value="${n}" ${n==base?"selected":""}>${midiRangeLabel(n)}</option>`).join("")}</select>
+      <button class="btn" id="sesslearn" aria-pressed="${sessionLearning}" title="${NATIVE?"Clique puis joue une note sur ton clavier : elle devient la touche du pad 1":"Disponible dans le plugin"}" ${NATIVE?"":"disabled"}>${sessionLearning?"🎹 Joue une note…":"🎹 Apprendre"}</button>`;
+    bar.appendChild(wrap);bar.appendChild(adv);
+    wrap.querySelectorAll("[data-beh]").forEach(b=>b.onclick=()=>{setParam("sess.behavior",b.dataset.beh==="latch"?1:0);buildSession()});
+    wrap.querySelector("#sessmidi").onchange=e=>{store.set("sessionMidiBase",+e.target.value);buildSession()};
+    wrap.querySelector("#sesslearn").onclick=()=>{if(!NATIVE)return;sessionLearning=!sessionLearning;native("sessionLearn",sessionLearning);buildSession()};
+    // rappel de la touche sur chaque pad
+    document.querySelectorAll("#pads .pad").forEach((p,i)=>p.insertAdjacentHTML("beforeend",`<span class="padnote">${noteStd(base+i)}<small> · FL ${noteFL(base+i)}</small></span>`));
+  }
 }
+let sessionLearning=false;
+function noteStd(n){return ["C","C#","D","D#","E","F","F#","G","G#","A","A#","B"][n%12]+(Math.floor(n/12)-2)}   // C3 = 60 (Ableton, Studio One, Pro Tools, Logic)
+function noteFL(n){return ["C","C#","D","D#","E","F","F#","G","G#","A","A#","B"][n%12]+Math.floor(n/12)}       // C5 = 60 (FL Studio)
+function midiRangeLabel(n){return `${noteStd(n)} → ${noteStd(n+7)}  (FL : ${noteFL(n)} → ${noteFL(n+7)}) · n° ${n}–${n+7}`}
 function noteName(n){return ["C","C#","D","D#","E","F","F#","G","G#","A","A#","B"][n%12]+(Math.floor(n/12)-1)}
 function sessionMidiBase(){return +store.get("sessionMidiBase",0)}
 function setSessionActive(k){
@@ -799,7 +824,7 @@ function showTab(t){document.body.dataset.tab=t;document.querySelectorAll(".pane
   document.querySelectorAll(".tab").forEach(b=>{b.setAttribute("aria-selected",String(b.dataset.tab===t));b.tabIndex=b.dataset.tab===t?0:-1});
   $("#gear").setAttribute("aria-pressed",String(t==="parametres"));$("#modelabel").textContent=TAB_LABEL[t];
   if(t==="parametres")buildSettings();if(t==="session")buildSession();store.set("tab",t);requestAnimationFrame(redraw)}
-function redraw(){drawADSR();drawTransient()}
+function redraw(){drawADSR();drawTransient();markWave()}
 listeners.add(id=>{if(id.startsWith("amp."))drawADSR();if(id.startsWith("transient."))drawTransient()});
 function setTheme(t){document.body.dataset.theme=t;store.set("theme",t);
   document.querySelectorAll("img[data-src-manga]").forEach(i=>{if(!i.dataset.srcModerne)i.dataset.srcModerne=i.getAttribute("src");i.src=t==="manga"?i.dataset.srcManga:i.dataset.srcModerne});
@@ -824,7 +849,7 @@ function esc(t){return String(t).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;","
 function applyHostState(st){if(!st)return;if(st.presets)PRESETS=st.presets.map(p=>({name:p.name,category:p.category,tags:p.tags,bank:p.bank,group:p.group||"",kind:p.category==="Drums"?"kit":"",params:{}}));
   if(st.banks)BANKS=st.banks;if(typeof st.session==="number")setSessionActive(st.session);
   if(document.body.dataset.tab==="parametres")buildSettings();
-  if(typeof st.preset==="number")curPreset=st.preset;if(st.overview)overview=st.overview;if(st.soundLength)soundLen=st.soundLength;
+  if(typeof st.preset==="number")curPreset=st.preset;if(st.overview){overview=st.overview;markWave()}if(st.soundLength)soundLen=st.soundLength;
   if(st.sampleRate)hostInfo.sampleRate=st.sampleRate;if(st.version)hostInfo.version=st.version;if(st.installFolder)hostInfo.installFolder=st.installFolder;
   applyHostParams(st.params);showPresetName()}
 function previewSessionApply(){if(NATIVE||!A||!A.session)return;const v=id=>P[id].v,r=id=>Math.round(P[id].v);
@@ -863,14 +888,15 @@ function init(){
   $("#gear").onclick=()=>showTab(document.body.dataset.tab==="parametres"?"session":"parametres");
   $("#prev").onclick=()=>{selectPreset(curPreset-1);playPreset(previewNote())};$("#next").onclick=()=>{selectPreset(curPreset+1);playPreset(previewNote())};
   $("#search").oninput=buildStudio;
-  const m=$("#macros");["macro.movement","macro.space","macro.grit","macro.rhythm"].forEach(id=>{const k=knob(id,38,{noVal:true,noTicks:true});k.style.flexDirection="row";k.style.gap="6px";k.querySelector(".lbl").style.fontSize="11px";m.appendChild(k)});
+  const m=$("#macros");["macro.reverb","macro.movement","macro.space","macro.grit","macro.rhythm"].forEach(id=>{const k=knob(id,38,{noVal:true,noTicks:true});k.style.flexDirection="row";k.style.gap="6px";k.querySelector(".lbl").style.fontSize="11px";m.appendChild(k)});
   const pw=toggleBtn("tortue.power","🐢 Tortue Power","btn power");m.appendChild(pw);
   buildStudio();buildStudioKnobs();buildSession();buildCarapace();buildFx();buildPhysique();buildAttaque();
   setTheme(store.get("theme","rose"));showTab(store.get("tab","session"));fit();addEventListener("resize",fit);
   if(NATIVE){
-    window.__JUCE__.backend.addEventListener("params",applyHostParams);
+    window.__JUCE__.backend.addEventListener("params",v=>{applyHostParams(v);markWave()});
     window.__JUCE__.backend.addEventListener("session",v=>setSessionActive(v));
-    window.__JUCE__.backend.addEventListener("presets",applyHostState);
+    window.__JUCE__.backend.addEventListener("sessionBase",o=>{nativePrefs.sessionMidiBase=o.base;sessionLearning=!!o.learning;if(document.body.dataset.tab==="session")buildSessionZone()});
+    window.__JUCE__.backend.addEventListener("presets",v=>{applyHostState(v);markWave()});
     window.__JUCE__.backend.addEventListener("live",o=>{liveWave=o.wave;liveAt=performance.now();hostInfo.voices=o.voices;hostInfo.bpm=o.bpm;hostInfo.sampleRate=o.sampleRate});
     native("getState").then(st=>{applyHostState(st);restoreCategory()});
     if((window.__JUCE__.initialisationData.tour||[])[0])startTour();

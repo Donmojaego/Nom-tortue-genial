@@ -1,0 +1,21 @@
+{
+  "name": "Mallets - Glock Étoiles",
+  "category": "Mallets",
+  "tags": [
+    "glockenspiel",
+    "reverb",
+    "étoiles",
+    "dream"
+  ],
+  "sound": {
+    "source": "factory:glock:0",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "amp.release": 1200,
+    "macro.reverb": 0.85,
+    "delay.on": true,
+    "delay.mix": 0.18
+  }
+}

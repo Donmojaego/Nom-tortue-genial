@@ -1,0 +1,21 @@
+{
+  "name": "Pads - Soft Pad Cathedral",
+  "category": "Pads",
+  "tags": [
+    "pad",
+    "reverb",
+    "cathédrale",
+    "ambient"
+  ],
+  "sound": {
+    "source": "factory:softpad:0",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "amp.attack": 900,
+    "amp.release": 3000,
+    "amp.sustain": 1,
+    "macro.reverb": 0.9
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Mallets - Vibes Lounge Hall",
+  "category": "Mallets",
+  "tags": [
+    "vibraphone",
+    "vibes",
+    "reverb",
+    "lounge"
+  ],
+  "sound": {
+    "source": "factory:vibes:0",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "amp.release": 900,
+    "macro.reverb": 0.5,
+    "chorus.on": true,
+    "chorus.mix": 0.2
+  }
+}

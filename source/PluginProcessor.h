@@ -61,7 +61,8 @@ public:
     void sessionRelease (int fx);
     int sessionActive() const noexcept { return sessionEffective.load(); }
     void flushPendingUpdates();       // applique un « Verrouiller » reçu par MIDI (thread message)
-    std::atomic<int> sessionMidiBase { 0 };   // 8 notes consécutives (par défaut 0 à 7)
+    std::atomic<int> sessionMidiBase { 0 };
+    std::atomic<bool> sessionMidiLearn { false };   // apprentissage : la prochaine note jouée devient la touche 1   // 8 notes consécutives (par défaut 0 à 7)
 
     // ---- état d'interface mémorisé dans le projet
     juce::var getProjectUi() const;

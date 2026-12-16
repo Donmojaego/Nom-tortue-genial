@@ -61,6 +61,7 @@ inline const std::vector<FloatDef>& floats()
         { "glide", "Glide", 0.f, 1000.f, 120.f, 0.4f },
         { "808.decay", "808 Decay", 50.f, 4000.f, 1200.f, 0.4f },
         { "velocity", "Velocity", 0.f, 1.f, 1.f, 1.f },
+        { "macro.reverb", "Reverb Boost", 0.f, 1.f, 0.f, 1.f },   // v0.6.0 : molette Reverb (avant Movement)
         { "macro.movement", "Movement", 0.f, 1.f, 0.f, 1.f },
         { "macro.space", "Space", 0.f, 1.f, 0.f, 1.f },
         { "macro.grit", "Grit", 0.f, 1.f, 0.f, 1.f },

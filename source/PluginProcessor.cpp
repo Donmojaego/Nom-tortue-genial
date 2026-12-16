@@ -104,9 +104,12 @@ tg::FxParams TortueGenialProcessor::readFxParams (const juce::AudioPlayHead::Pos
     p.delayTime = f ("delay.time"); p.delayFeedback = f ("delay.feedback");
     p.delayMix = juce::jmin (1.f, (b ("delay.on") ? f ("delay.mix") : 0.f) + sp * 0.4f);
 
-    p.reverbOn = b ("reverb.on") || sp > 0.01f;
-    p.reverbSize = f ("reverb.size"); p.reverbDecay = f ("reverb.decay");
-    p.reverbMix = juce::jmin (1.f, (b ("reverb.on") ? f ("reverb.mix") : 0.f) + sp * 0.5f);
+    // molette Reverb : pousse la réverbe (plus de mix, salle plus grande, queue plus longue)
+    const float rv = f ("macro.reverb");
+    p.reverbOn = b ("reverb.on") || sp > 0.01f || rv > 0.01f;
+    p.reverbSize = juce::jmin (1.f, f ("reverb.size") + (1.f - f ("reverb.size")) * rv * 0.7f);
+    p.reverbDecay = juce::jmin (6.f, f ("reverb.decay") * (1.f + rv * 1.5f));
+    p.reverbMix = juce::jmin (1.f, (b ("reverb.on") ? f ("reverb.mix") : 0.f) + sp * 0.5f + rv * 0.6f);
 
     p.width = juce::jmin (2.f, f ("width") + sp * 0.5f);
     p.pan = f ("pan"); p.volumeDb = f ("volume"); p.fxMix = f ("fx.mix");
@@ -160,11 +163,16 @@ void TortueGenialProcessor::processChunk (juce::AudioBuffer<float>& buffer, juce
 
     // Notes MIDI de Session : elles pilotent les modulations et ne jouent pas de son
     engineMidi.clear();
-    const int base = sessionMidiBase.load();
     const bool latch = c ("sess.behavior") == 1;
     for (const auto m : midiIn)
     {
         const auto msg = m.getMessage();
+        if (sessionMidiLearn.load() && msg.isNoteOn())
+        {
+            sessionMidiBase = juce::jlimit (0, 120, msg.getNoteNumber());
+            sessionMidiLearn = false;
+        }
+        const int base = sessionMidiBase.load();
         if ((msg.isNoteOn() || msg.isNoteOff()) && msg.getNoteNumber() >= base && msg.getNoteNumber() < base + 8)
         {
             const int k = msg.getNoteNumber() - base;

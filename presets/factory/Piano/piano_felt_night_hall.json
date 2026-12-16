@@ -1,0 +1,24 @@
+{
+  "name": "Piano - Felt Night Hall",
+  "category": "Piano",
+  "tags": [
+    "felt",
+    "piano",
+    "reverb",
+    "nuit"
+  ],
+  "sound": {
+    "source": "factory:felt:0",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "amp.attack": 3,
+    "amp.decay": 1800,
+    "amp.sustain": 0.35,
+    "amp.release": 900,
+    "voice.mode": "poly",
+    "macro.reverb": 0.7,
+    "filter": 4200
+  }
+}

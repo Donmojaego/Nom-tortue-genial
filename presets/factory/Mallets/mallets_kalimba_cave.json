@@ -1,0 +1,20 @@
+{
+  "name": "Mallets - Kalimba Cave",
+  "category": "Mallets",
+  "tags": [
+    "kalimba",
+    "reverb",
+    "grotte"
+  ],
+  "sound": {
+    "source": "factory:kalimba:0",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "amp.release": 700,
+    "macro.reverb": 0.8,
+    "delay.on": true,
+    "delay.mix": 0.12
+  }
+}

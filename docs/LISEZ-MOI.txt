@@ -26,3 +26,12 @@ NOUVEAU EN 0.5.0
   Seul le preset chargé occupe la mémoire vive.
 - Niveau de sortie baissé de 2 dB ; le potard Volume monte toujours jusqu'à +6 dB.
 - Paramètres : bloc « Licence » (activation Room Labs prévue dans une prochaine version, rien à faire aujourd'hui).
+
+NOUVEAU EN 0.6.0
+- Molette « Reverb » (en bas, avant Movement) : ajoute de la réverbe en plus, salle plus grande et queue plus longue.
+- Session > Avancé : les pads ne bougent plus ; la barre du bas montre Maintenir/Verrouiller, les touches MIDI
+  (noms Ableton/Studio One et FL Studio) et le bouton « Apprendre » : clique, joue une note, elle devient la touche du pad 1.
+  La note de chaque pad est affichée sur le pad.
+- Moins de CPU : formes d'onde redessinées seulement quand il le faut (30 images/s max), fenêtre jamais plus grande que l'écran,
+  zoom maximum 185 %.
+- 20 nouveaux presets « Reverb » (578 au total).

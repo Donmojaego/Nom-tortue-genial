@@ -587,6 +587,37 @@ int main (int argc, char** argv)
                + juce::String (juce::CharPointer_UTF8 (" dBFS) et le compositeur peut remonter : Volume +6 dB = ")) + juce::String (gainDb, 1) + " dB de plus");
     }
 
+    // ---------- v0.6.0 : molette Reverb, apprentissage MIDI des pads de Session ----------
+    report.add (juce::String (juce::CharPointer_UTF8 ("\n## v0.6.0 — molette Reverb, touches MIDI de Session")));
+    {
+        TortueGenialProcessor proc;
+        proc.setRateAndBufferSizeDetails (sr, block);
+        proc.prepareToPlay (sr, block);
+        auto tail = [&] (float boost)
+        {
+            proc.loadPreset (proc.presets.indexOf ("Suitcase - Roshi Warm Rhodes"));
+            setParam (proc, "macro.reverb", boost);
+            auto out = render (proc, sr, block, 3.0, { { 0, juce::MidiMessage::noteOn (1, 60, (juce::uint8) 100) }, { (int) (sr * 0.25), juce::MidiMessage::noteOff (1, 60) } });
+            return std::make_pair (rms (out, (int) (sr * 1.6), (int) (sr * 1.2)), finite (out));
+        };
+        const auto a = tail (0.f), b = tail (1.f);
+        check (b.second && b.first > a.first * 2.f, juce::String (juce::CharPointer_UTF8 ("Molette Reverb à fond : queue de réverbe ")) + juce::String (juce::Decibels::gainToDecibels (b.first / juce::jmax (1e-9f, a.first)), 1)
+               + juce::String (juce::CharPointer_UTF8 (" dB plus forte qu'à zéro, sans NaN")));
+
+        proc.loadPreset (proc.presets.indexOf ("Suitcase - Roshi Warm Rhodes"));
+        proc.sessionMidiLearn = true;
+        auto learnOut = render (proc, sr, block, 0.5, { { 0, juce::MidiMessage::noteOn (1, 48, (juce::uint8) 100) } });
+        const bool learned = proc.sessionMidiBase.load() == 48 && ! proc.sessionMidiLearn.load();
+        const bool silent = proc.activeVoices() == 0;   // la note d'apprentissage ne déclenche aucune voix
+        juce::ignoreUnused (learnOut);
+        render (proc, sr, block, 0.3, { { 0, juce::MidiMessage::noteOn (1, 51, (juce::uint8) 100) } });   // touche 4 → pad 4 (Stutter)
+        const int active = proc.sessionActive();
+        render (proc, sr, block, 0.2, { { 0, juce::MidiMessage::noteOff (1, 51) } });
+        check (learned && silent && active == 3, juce::String (juce::CharPointer_UTF8 ("Apprendre : la note jouée (48) devient la touche du pad 1, elle ne fait pas de son ; la 4e touche déclenche le pad 4 (actif = "))
+               + juce::String (active + 1) + ")");
+        proc.sessionMidiBase = 0;
+    }
+
     report.insert (0, juce::String (juce::CharPointer_UTF8 ("# Rapport de tests automatiques — Tortue Génial " TG_VERSION_STRING "\n\nSystème : "))
                       + juce::SystemStats::getOperatingSystemName() + juce::String (juce::CharPointer_UTF8 (" · ")) + juce::Time::getCurrentTime().toString (true, true) + "\n");
     report.add (juce::String (juce::CharPointer_UTF8 ("\nRésultat : ")) + juce::String (failures == 0 ? "tous les tests passent" : juce::String (failures) + juce::String (juce::CharPointer_UTF8 (" échec(s)"))));

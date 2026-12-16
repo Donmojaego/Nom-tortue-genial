@@ -320,6 +320,32 @@ for _p in P:
     if _p["category"] == "Synth" and _kind == "pad": _p["category"] = "Pads"
     if _p["category"] == "Synth" and _kind == "lead": _p["category"] = "Leads"
 
+# --- v0.6.0 : 20 presets « Reverb » (nouvelle molette macro.reverb)
+P += [
+ preset("Suitcase - Rhodes Cathedral", "Suitcase", ["ep", "rhodes", "reverb", "cathédrale"], "factory:ep:0", {**KEYS, "macro.reverb": 0.75, "chorus.on": True, "chorus.mix": 0.25}),
+ preset("Suitcase - Wurli Hall", "Suitcase", ["wurli", "reverb", "hall"], "factory:wurli:0", {**KEYS, "macro.reverb": 0.55, "filter": 5200}),
+ preset("Piano - Felt Night Hall", "Piano", ["felt", "piano", "reverb", "nuit"], "factory:felt:0", {**KEYS, "macro.reverb": 0.7, "filter": 4200, "amp.release": 900}),
+ preset("Mallets - Kalimba Cave", "Mallets", ["kalimba", "reverb", "grotte"], "factory:kalimba:0", {"amp.release": 700, "macro.reverb": 0.8, "delay.on": True, "delay.mix": 0.12}),
+ preset("Mallets - Vibes Lounge Hall", "Mallets", ["vibraphone", "vibes", "reverb", "lounge"], "factory:vibes:0", {"amp.release": 900, "macro.reverb": 0.5, "chorus.on": True, "chorus.mix": 0.2}),
+ preset("Mallets - Glock Étoiles", "Mallets", ["glockenspiel", "reverb", "étoiles", "dream"], "factory:glock:0", {"amp.release": 1200, "macro.reverb": 0.85, "delay.on": True, "delay.mix": 0.18}),
+ preset("Pads - Soft Pad Cathedral", "Pads", ["pad", "reverb", "cathédrale", "ambient"], "factory:softpad:0", {"amp.attack": 900, "amp.release": 3000, "amp.sustain": 1, "macro.reverb": 0.9}),
+ preset("Leads - Soft Lead Hall", "Leads", ["lead", "reverb", "hall"], "factory:softlead:0", {"voice.mode": "legato", "glide": 60, "amp.release": 400, "macro.reverb": 0.55, "delay.on": True, "delay.mix": 0.15}),
+ preset("Strings - Cordes Grand Hall", "Strings", ["cordes", "strings", "reverb", "hall"], "factory:strings:0", {"amp.attack": 220, "amp.release": 1400, "amp.sustain": 1, "macro.reverb": 0.65}),
+ preset("Brass - Trompette Église", "Brass", ["trompette", "trumpet", "reverb", "église"], "factory:trumpet:0", {"amp.attack": 25, "amp.release": 350, "amp.sustain": 1, "macro.reverb": 0.6}, group="Trompettes"),
+]
+_V6 = [("Piano - Grand Italien", "Piano - Grand Italien Cathédrale", 0.8), ("Piano - Grand Japonais", "Piano - Grand Japonais Hall", 0.55),
+       ("Piano - Full Grand", "Piano - Full Grand Ambient Hall", 0.7), ("Suitcase - Tine Rhodes", "Suitcase - Tine Rhodes Hall", 0.6),
+       ("Suitcase - FM Piano 80s", "Suitcase - FM Piano 80s Dream", 0.75), ("Brass - Section Studio", "Brass - Section Studio Hall", 0.5),
+       ("Mallets - Glockenspiel Cristal", "Mallets - Glockenspiel Cristal Cave", 0.85), ("Chords - Guitare Électrique Crunch", "Chords - Guitare Crunch Spring", 0.45),
+       ("Leads - Squarish", "Leads - Squarish Space", 0.6), ("Bass - Piano Bass", "Bass - Piano Bass Room", 0.25)]
+_SP = os.path.join(os.path.dirname(__file__), "sample_presets.json")
+if os.path.exists(_SP):
+    with open(_SP, encoding="utf-8") as _f:
+        _byname = {q["name"]: q for q in json.load(_f)}
+    for src, nm, rv in _V6:
+        q = _byname[src]
+        P.append({**q, "name": nm, "tags": q["tags"] + ["reverb"], "params": {**q["params"], "macro.reverb": rv}})
+
 # v0.5.0 : instruments à base d'échantillons (one-shots + soundfonts) — fabriqués par tools/build_sample_library.py
 _SAMPLES = os.path.join(os.path.dirname(__file__), "sample_presets.json")
 if os.path.exists(_SAMPLES):

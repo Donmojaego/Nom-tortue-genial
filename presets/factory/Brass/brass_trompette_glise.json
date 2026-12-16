@@ -1,0 +1,22 @@
+{
+  "name": "Brass - Trompette Église",
+  "category": "Brass",
+  "tags": [
+    "trompette",
+    "trumpet",
+    "reverb",
+    "église"
+  ],
+  "group": "Trompettes",
+  "sound": {
+    "source": "factory:trumpet:0",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "amp.attack": 25,
+    "amp.release": 350,
+    "amp.sustain": 1,
+    "macro.reverb": 0.6
+  }
+}

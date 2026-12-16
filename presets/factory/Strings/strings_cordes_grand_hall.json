@@ -1,0 +1,21 @@
+{
+  "name": "Strings - Cordes Grand Hall",
+  "category": "Strings",
+  "tags": [
+    "cordes",
+    "strings",
+    "reverb",
+    "hall"
+  ],
+  "sound": {
+    "source": "factory:strings:0",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "amp.attack": 220,
+    "amp.release": 1400,
+    "amp.sustain": 1,
+    "macro.reverb": 0.65
+  }
+}

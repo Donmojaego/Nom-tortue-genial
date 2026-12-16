@@ -1,0 +1,22 @@
+{
+  "name": "Leads - Soft Lead Hall",
+  "category": "Leads",
+  "tags": [
+    "lead",
+    "reverb",
+    "hall"
+  ],
+  "sound": {
+    "source": "factory:softlead:0",
+    "rootNote": -1,
+    "transpose": 0
+  },
+  "params": {
+    "voice.mode": "legato",
+    "glide": 60,
+    "amp.release": 400,
+    "macro.reverb": 0.55,
+    "delay.on": true,
+    "delay.mix": 0.15
+  }
+}

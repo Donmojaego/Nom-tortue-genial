@@ -27,6 +27,8 @@ public:
     static constexpr int baseW = 1216, baseH = 766;
 
 private:
+    static constexpr int kMaxZoom = 185;   // ≈ 2250×1417 (règle Room Labs : max 2560×1440)
+    int lastMidiBase = -1;
     void timerCallback() override;
     juce::var stateForUi (bool full) const;
     juce::var mergedPrefs() const;

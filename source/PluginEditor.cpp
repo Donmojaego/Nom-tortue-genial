@@ -124,6 +124,11 @@ TortueGenialEditor::TortueGenialEditor (TortueGenialProcessor& p)
             if (key == "polyphony") proc.polyphony = juce::jlimit (1, 64, (int) a[1]);
             done ({});
         })
+        .withNativeFunction ("sessionLearn", [this] (const juce::Array<juce::var>& a, WBC::NativeFunctionCompletion done)
+        {
+            proc.sessionMidiLearn = a.size() > 0 && (bool) a[0];   // la prochaine note jouée devient la touche 1
+            done (proc.sessionMidiLearn.load());
+        })
         .withNativeFunction ("sessionPress", [this] (const juce::Array<juce::var>& a, WBC::NativeFunctionCompletion done)
         {
             proc.sessionPress ((int) a[0]);
@@ -164,8 +169,16 @@ TortueGenialEditor::TortueGenialEditor (TortueGenialProcessor& p)
 
     setResizable (true, true);
     if (auto* c = getConstrainer()) c->setFixedAspectRatio ((double) baseW / baseH);
-    setResizeLimits (baseW / 2, baseH / 2, baseW * 2, baseH * 2);
-    applyZoom ((int) mergedPrefs().getProperty ("zoom", 100));
+    setResizeLimits (baseW / 2, baseH / 2, baseW * kMaxZoom / 100, baseH * kMaxZoom / 100);
+    // ouverture : jamais plus grande que l'écran (le zoom mémorisé est ramené si besoin)
+    int z = (int) mergedPrefs().getProperty ("zoom", 100);
+    if (auto* d = juce::Desktop::getInstance().getDisplays().getPrimaryDisplay())
+    {
+        const auto area = d->userBounds;
+        const int fitPct = (int) std::floor (100.0 * juce::jmin (area.getWidth() * 0.95 / baseW, area.getHeight() * 0.90 / baseH));
+        z = juce::jmin (z, juce::jmax (50, fitPct));
+    }
+    applyZoom (z);
 
     web->goToURL (WBC::getResourceProviderRoot());
     startTimerHz (30);
@@ -180,7 +193,7 @@ TortueGenialEditor::~TortueGenialEditor()
 
 void TortueGenialEditor::applyZoom (int percent)
 {
-    percent = juce::jlimit (50, 200, percent);
+    percent = juce::jlimit (50, kMaxZoom, percent);
     setSize (baseW * percent / 100, baseH * percent / 100);
 }
 
@@ -250,7 +263,8 @@ juce::var TortueGenialEditor::stateForUi (bool full) const
 void TortueGenialEditor::timerCallback()
 {
     // 1) valeurs changées par l'hôte (automation, preset de projet…) → interface
-    auto* changed = new juce::DynamicObject();
+    //    (aucune allocation tant que rien ne change)
+    juce::DynamicObject::Ptr changed;
     for (auto* p : proc.getParameters())
         if (auto* r = dynamic_cast<juce::RangedAudioParameter*> (p))
         {
@@ -259,12 +273,24 @@ void TortueGenialEditor::timerCallback()
             if (it == sent.end() || std::abs (it->second - v) > 1e-5f)
             {
                 sent[r->getParameterID()] = v;
+                if (changed == nullptr) changed = new juce::DynamicObject();
                 changed->setProperty (r->getParameterID(), v);
             }
         }
-    juce::var changedVar (changed);
-    if (! changed->getProperties().isEmpty())
-        web->emitEventIfBrowserIsVisible ("params", changedVar);
+    if (changed != nullptr)
+        web->emitEventIfBrowserIsVisible ("params", juce::var (changed.get()));
+
+    // 1 bis) note MIDI de Session apprise au clavier → interface + préférences
+    const int base = proc.sessionMidiBase.load();
+    if (base != lastMidiBase)
+    {
+        if (lastMidiBase >= 0) { prefs->file().setValue ("sessionMidiBase", base); prefs->file().saveIfNeeded(); }
+        lastMidiBase = base;
+        auto* o = new juce::DynamicObject();
+        o->setProperty ("base", base);
+        o->setProperty ("learning", proc.sessionMidiLearn.load());
+        web->emitEventIfBrowserIsVisible ("sessionBase", juce::var (o));
+    }
 
     // 2) modulation Session effectivement active (souris, MIDI, automation)
     const int sess = proc.sessionActive();
