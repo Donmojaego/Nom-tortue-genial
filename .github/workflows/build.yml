@@ -171,7 +171,7 @@ jobs:
           $t = & $st "${{ steps.tests.outcome }}"; $pv = & $st "${{ steps.pv.outcome }}"; $in = & $st "${{ steps.inst.outcome }}"
           $verdict = if ($t -eq 'OK' -and $pv -eq 'OK' -and $in -eq 'OK') { 'À tester (contrôles automatiques OK — essais DAW, écoute et Mac mini M1 à faire par Ghislain)' } else { 'Bloqué' }
           $f = "`n## Fiche de validation`n`n- Plugin : Tortue Génial $v — commit ${{ github.sha }} — $(Get-Date -Format 'yyyy-MM-dd HH:mm') UTC`n- Système : Windows Server (GitHub Actions) x64, VST3 + Standalone ; macOS : voir job Mac (VST3 + AU, universel)`n- pluginval : niveau 7`n"
-          foreach ($a in (Get-ChildItem installer/windows/output/*.exe) + (Get-ChildItem TortueGenial-*.zip)) { $f += "- SHA-256 $($a.Name) : $((Get-FileHash $a.FullName).Hash.ToLower())`n" }
+          foreach ($a in @(Get-ChildItem installer/windows/output/*.exe) + @(Get-ChildItem TortueGenial-*.zip)) { $f += "- SHA-256 $($a.Name) : $((Get-FileHash $a.FullName).Hash.ToLower())`n" }
           $f += "`n| Contrôle | Résultat |`n|---|---|`n| Tests audio (niveaux, crêtes, NaN/Inf, notes bloquées, 22–96 kHz, état, anciens projets, master −2 dB, Volume +6 dB) | $t |`n| pluginval niveau 7 (VST3 Windows) | $pv |`n| Installation réelle + binaire identique | $in |`n| Captures de l'interface (avant/après) | OK (zip Captures) |`n| Essais dans FL Studio / autres DAW, écoute | À vérifier (Ghislain) |`n| Mac mini M1 (VST3 + AU dans le DAW) | À vérifier (Ghislain) |`n| CPU/RAM comparés à la 0.5.0 dans le même projet | À vérifier (Ghislain) |`n| AAX | Sans objet (comptes Avid/PACE pas encore prêts) |`n`n**Verdict : $verdict**`n"
           Add-Content RAPPORT-TESTS.md $f
 
